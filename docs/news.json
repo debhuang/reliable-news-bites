@@ -1,10 +1,227 @@
 {
-  "generated_at": "2026-12-12T05:09:15+00:00",
+  "generated_at": "2026-12-13T03:56:40+00:00",
   "categories": [
     {
       "id": "tech",
       "label": "Tech",
       "stories": [
+        {
+          "title": "OpenAI's proof of the Extended Riemann Hypothesis passes lean checks",
+          "link": "https://math.mit.edu/~drew/erh/",
+          "source": "Hacker News",
+          "summary": "",
+          "published": "2026-12-12T22:48:46+00:00"
+        },
+        {
+          "title": "Brooklyn’s Pioneer Works says it’s ‘deeply sorry’ for hosting Palantir party",
+          "link": "https://techcrunch.com/2026/12/12/brooklyns-pioneer-works-says-its-deeply-sorry-for-hosting-palantir-party/",
+          "source": "TechCrunch",
+          "summary": "Pioneer Works continues to deal with the fallout from hosting a holiday party for Palantir.",
+          "published": "2026-12-12T22:10:44+00:00"
+        },
+        {
+          "title": "I found re-used images in Alzheimer's papers",
+          "link": "https://science.caseyhandmer.com/alzheimers/",
+          "source": "Hacker News",
+          "summary": "",
+          "published": "2026-12-12T21:44:48+00:00"
+        },
+        {
+          "title": "Zinc: An OCaml Bytecode CPU on FPGA",
+          "link": "https://www.tunbury.org/2026/12/02/zinc-fpga/",
+          "source": "Hacker News",
+          "summary": "",
+          "published": "2026-12-12T21:13:04+00:00"
+        },
+        {
+          "title": "Google may have paused its work with data labeling startup Mercor",
+          "link": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+          "source": "TechCrunch",
+          "summary": "The news is ostensibly unrelated to accusations about Mercor's business in China.",
+          "published": "2026-12-12T20:50:56+00:00"
+        },
+        {
+          "title": "Cat Petting Simulator",
+          "link": "https://pet-the-cat.pages.dev/",
+          "source": "Hacker News",
+          "summary": "",
+          "published": "2026-12-12T20:19:27+00:00"
+        },
+        {
+          "title": "Done obsessing over Spotify Wrapped? Meet the copycats",
+          "link": "https://techcrunch.com/2026/12/12/done-obsessing-over-spotify-wrapped-meet-the-copycats/",
+          "source": "TechCrunch",
+          "summary": "Once you're done obsessing over Spotify Wrapped 2026, and that mysterious audio twin of yours, here are other copycats to check out.",
+          "published": "2026-12-12T20:00:00+00:00"
+        },
+        {
+          "title": "Researchers derailed AI cyberattacks with video games",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+          "source": "The Verge",
+          "summary": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessment of a vulnerable AWS environment. But the researchers…",
+          "published": "2026-12-12T19:13:02+00:00"
+        },
+        {
+          "title": "The abc conjecture [pdf]",
+          "link": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
+          "source": "Hacker News",
+          "summary": "",
+          "published": "2026-12-12T18:11:14+00:00"
+        },
+        {
+          "title": "Can Rivian’s adventurous spirit survive the robotaxi era?",
+          "link": "https://techcrunch.com/2026/12/12/can-rivians-adventurous-spirit-survive-the-robotaxi-era/",
+          "source": "TechCrunch",
+          "summary": "Rivian's outdoorsy brand is the antithesis of it's new autonomous Uber, the D2. Here’s how it could evolve.",
+          "published": "2026-12-12T18:06:17+00:00"
+        },
+        {
+          "title": "I tested a bunch of Switch 2 screen protectors, and these are the best",
+          "link": "https://www.theverge.com/reviews/694948/best-switch-2-glass-screen-protector-glossy-matte",
+          "source": "The Verge",
+          "summary": "A glass screen protector is one of the few essentials that I strongly recommend to every Nintendo Switch 2 owner. In fact, it should be a priority to stick one onto the console’s screen as soon as possible to avoid accidental scratches. To test the candidates below, I installed…",
+          "published": "2026-12-12T18:00:00+00:00"
+        },
+        {
+          "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+          "link": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+          "source": "TechCrunch",
+          "summary": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.",
+          "published": "2026-12-12T18:00:00+00:00"
+        },
+        {
+          "title": "MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more",
+          "link": "https://www.openwall.com/lists/oss-security/2026/12/12/5",
+          "source": "Hacker News",
+          "summary": "",
+          "published": "2026-12-12T17:42:47+00:00"
+        },
+        {
+          "title": "OpenAI reportedly sees major revenue slowdown",
+          "link": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+          "source": "TechCrunch",
+          "summary": "OpenAI reportedly missed most of its revenue targets in November.",
+          "published": "2026-12-12T17:27:55+00:00"
+        },
+        {
+          "title": "OpenAI’s new water and power numbers are missing the big picture",
+          "link": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+          "source": "The Verge",
+          "summary": "OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities. In a new technical report and blog post published this week, OpenAI revealed that a single ChatGPT query uses a median 0.33 watt-hours…",
+          "published": "2026-12-12T17:24:57+00:00"
+        },
+        {
+          "title": "Ledger tells Taproot users to move funds",
+          "link": "https://www.theverge.com/tech/1055404/ledger-tells-taproot-users-to-move-funds",
+          "source": "The Verge",
+          "summary": "Crypto wallet maker Ledger has confirmed a flaw in older versions of its Bitcoin app that left users with Taproot addresses vulnerable. In a post on X, the company said: If you use Bitcoin Taproot (bc1p) and have sent bitcoin from an address using a Ledger Bitcoin app older than…",
+          "published": "2026-12-12T17:20:14+00:00"
+        },
+        {
+          "title": "Critical security update in Home Assistant 2026.12.2",
+          "link": "https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/",
+          "source": "Hacker News",
+          "summary": "https://lwn.net/Articles/1113166/ https://blog.trailofbits.com/2026/12/10/unpatched-critical-v... Comments URL: https://news.ycombinator.com/item?id=50867211 Points: 188 # Comments: 137",
+          "published": "2026-12-12T17:04:55+00:00"
+        },
+        {
+          "title": "TableTop-Beamer: Atmospheric projection mapping for tabletop board games",
+          "link": "https://github.com/McFredward/TableTop-Beamer",
+          "source": "Hacker News",
+          "summary": "",
+          "published": "2026-12-12T17:02:50+00:00"
+        },
+        {
+          "title": "The best apps for tracking your reading and discovering new books",
+          "link": "https://techcrunch.com/2026/12/12/5-best-apps-track-reading-discover-new-books/",
+          "source": "TechCrunch",
+          "summary": "There are numerous apps on the market that promise to do just that, so we’ve compiled a list of some of the best ones to help you pick the right one for you.",
+          "published": "2026-12-12T16:35:55+00:00"
+        },
+        {
+          "title": "Skylight Buddy is a kid-friendly gadget that turns chores and routines into a game",
+          "link": "https://techcrunch.com/2026/12/12/skylight-buddy-is-a-kid-friendly-gadget-that-turns-chores-and-routines-into-a-game/",
+          "source": "TechCrunch",
+          "summary": "Skylight Buddy is a new device that acts like a routine coach for kids, reminding them to brush their teeth and make the bed.",
+          "published": "2026-12-12T16:12:00+00:00"
+        },
+        {
+          "title": "Boys Noize on his tech obsessions and investing in yourself",
+          "link": "https://www.theverge.com/entertainment/1053338/alex-ridha-boys-noize-interview-questionnaire",
+          "source": "The Verge",
+          "summary": "Alex Ridha, better known as Boys Noize, has had a busy year, touring with Nine Inch Nails, releasing a collaborative album with the band called Nine Inch Noize, and dropping his sixth solo studio record, 7llvsion. Now he's out on the road, touring the world, and hitting the…",
+          "published": "2026-12-12T16:00:00+00:00"
+        },
+        {
+          "title": "Where we live, and where we don't",
+          "link": "https://wherewelive.bogachev.fr/",
+          "source": "Hacker News",
+          "summary": "",
+          "published": "2026-12-12T15:10:30+00:00"
+        },
+        {
+          "title": "Why the SpaceX-Tesla merger fell apart",
+          "link": "https://www.theverge.com/podcast/1049445/why-the-spacex-tesla-merger-fell-apart",
+          "source": "The Verge",
+          "summary": "Today, I’m talking with former superstar Verge reporter Sean O’Kane, who just joined The Wall Street Journal to cover Tesla. He’s here to talk about one of the biggest surprises in Elon Musk’s world in a while: the proposed merger between SpaceX and Tesla, which was abruptly…",
+          "published": "2026-12-12T15:00:00+00:00"
+        },
+        {
+          "title": "Ptolemy – A 3D-accelerated Mac OS 9 and X emulator for Apple Silicon",
+          "link": "https://github.com/dadanobel/ptolemy",
+          "source": "Hacker News",
+          "summary": "",
+          "published": "2026-12-12T14:46:13+00:00"
+        },
+        {
+          "title": "Ask HN: What are your favorite niche books?",
+          "link": "https://news.ycombinator.com/item?id=50865757",
+          "source": "Hacker News",
+          "summary": "In any domain, it could be learning a subject (e.g. A short history of chemistry by Asimov) or just general fiction (Ernst and Falk by Lessing) A few that I like other than the ones above are Pan by Knut Hamsun - fiction/philosohy Emilia Galotti - Play/fiction Main criteria is…",
+          "published": "2026-12-12T14:19:14+00:00"
+        },
+        {
+          "title": "Teenage Engineering’s KO-Amp is almost a knockout",
+          "link": "https://www.theverge.com/tech/1054701/teenage-engineering-ko-amp-35-review",
+          "source": "The Verge",
+          "summary": "The KO-Amp 35 is your typical Teenage Engineering product. In some ways it's much better than it has any right to be. And in others, it's a head-scratcher the way only a Teenage Engineering product can be. And, of course, it looks cool as hell. The smartest thing TE did, though…",
+          "published": "2026-12-12T14:00:00+00:00"
+        },
+        {
+          "title": "Time to get back into Fortnite",
+          "link": "https://www.theverge.com/tech/1054968/fortnite-infinite-timberlake-ink-installer",
+          "source": "The Verge",
+          "summary": "Hi, friends! Welcome to Installer No. 155, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, happy 12-12, and also you can read all the old editions at the Installer homepage.) This week, I've been reading about iShowSpeed and Meta's design…",
+          "published": "2026-12-12T13:00:00+00:00"
+        },
+        {
+          "title": "Show HN: No Slop UI",
+          "link": "https://no-slop-ui.dev/",
+          "source": "Hacker News",
+          "summary": "My frustration with sloppy UIs done by (mostly) by ai agents I use, but also by myself because I'm anything but a great UI designer, led me to create this skill. What it does exactly you can see in the slider example before/after we've built to showcase the capabilities. I'd…",
+          "published": "2026-12-12T12:34:40+00:00"
+        },
+        {
+          "title": "For sale: Custom space program, ready to launch",
+          "link": "https://arstechnica.com/space/2026/12/for-sale-custom-space-program-ready-to-launch/",
+          "source": "Ars Technica",
+          "summary": "Countries no longer need a national space program. What does that mean for geopolitics?",
+          "published": "2026-12-12T12:11:14+00:00"
+        },
+        {
+          "title": "AI fan films have none of their low-budget predecessors’ human charm",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
+          "source": "The Verge",
+          "summary": "Most of this year's bigger AI \"films\" like Odysseus: The Fall have just been pale imitations of studio blockbusters. They've been sloppy, but you could see how their creators were trying to mimic the look and feel of professionally produced, prestige features. But one of the…",
+          "published": "2026-12-12T12:00:00+00:00"
+        },
+        {
+          "title": "Astronaut, others' letters to Arthur C. Clarke need your help digitizing",
+          "link": "https://arstechnica.com/space/2026/12/astronaut-others-letters-to-arthur-c-clarke-need-your-help-digitizing/",
+          "source": "Ars Technica",
+          "summary": "95,000 pages: A transcription odyssey.",
+          "published": "2026-12-12T11:00:57+00:00"
+        },
         {
           "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
           "link": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
@@ -18,20 +235,6 @@
           "source": "The Verge",
           "summary": "Now Google's SynthID Detector can also spot C2PA content credentials, to flag more instances of AI-generated or AI-edited media, and give background on how it was made. SynthID is a Google-developed watermarking approach that can indicate if an upload was made or edited with AI…",
           "published": "2026-12-11T23:13:05+00:00"
-        },
-        {
-          "title": "Cosmopolitan v5.0",
-          "link": "https://github.com/jart/cosmopolitan/releases/tag/5.0.0",
-          "source": "Hacker News",
-          "summary": "",
-          "published": "2026-12-11T23:10:41+00:00"
-        },
-        {
-          "title": "PostHog got attacked and what we're doing about it",
-          "link": "https://posthog.com/blog/posthog-attack-dec-2026",
-          "source": "Hacker News",
-          "summary": "",
-          "published": "2026-12-11T22:46:00+00:00"
         },
         {
           "title": "As medical bills crush Americans, healthcare CEOs take home $4.3B: Report",
@@ -55,46 +258,11 @@
           "published": "2026-12-11T21:44:27+00:00"
         },
         {
-          "title": "Detecting unreported random number generation in scientific papers",
-          "link": "https://moreisdifferent.blog/p/detecting-random-number-generator",
-          "source": "Hacker News",
-          "summary": "",
-          "published": "2026-12-11T21:40:53+00:00"
-        },
-        {
-          "title": "Portable Markdown – A PDF Alternative",
-          "link": "https://portablemarkdown.com",
-          "source": "Hacker News",
-          "summary": "",
-          "published": "2026-12-11T21:32:56+00:00"
-        },
-        {
-          "title": "The best microSD Express card for the Switch 2 is the cheapest one you can find",
-          "link": "https://www.theverge.com/tech/676075/switch-2-microsd-express-cards-where-to-buy",
-          "source": "The Verge",
-          "summary": "Unlike the original Nintendo Switch, the Switch 2 uses microSD Express cards to store and play games. While physically identical to microSD cards (aside from a small, somewhat easy-to-miss “EX” emblem etched onto the front of the card, as highlighted in the image above), microSD…",
-          "published": "2026-12-11T21:30:00+00:00"
-        },
-        {
-          "title": "A kind thing more people should do",
-          "link": "https://unturnedhovel.bearblog.dev/a-really-kind-thing-more-people-should-do/",
-          "source": "Hacker News",
-          "summary": "",
-          "published": "2026-12-11T21:23:24+00:00"
-        },
-        {
           "title": "VMware now requires “entitlement-verified logins” to access support articles",
           "link": "https://arstechnica.com/information-technology/2026/12/vmware-now-requires-entitlement-verified-logins-to-access-support-articles/",
           "source": "Ars Technica",
           "summary": "This will boost \"platform security,\" Broadcom tells Ars.",
           "published": "2026-12-11T21:21:37+00:00"
-        },
-        {
-          "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
-          "link": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
-          "source": "Hacker News",
-          "summary": "",
-          "published": "2026-12-11T21:12:51+00:00"
         },
         {
           "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
@@ -104,20 +272,6 @@
           "published": "2026-12-11T20:57:05+00:00"
         },
         {
-          "title": "Matic is making a robot with arms",
-          "link": "https://www.theverge.com/tech/1055093/matic-droid-robot-tidier-teaser",
-          "source": "The Verge",
-          "summary": "The company behind my favorite robot vacuum is making a robot housekeeper. A video posted to Matic's website and social media teases a small white robot with a flat head, a camera, and two large eyes, along with the tagline \"A helping hand.\" An accompanying image reveals the…",
-          "published": "2026-12-11T20:46:00+00:00"
-        },
-        {
-          "title": "IBM banning communications about HashiCorp incident",
-          "link": "https://twitter.com/GergelyOrosz/status/2131474363119800642",
-          "source": "Hacker News",
-          "summary": "",
-          "published": "2026-12-11T20:17:24+00:00"
-        },
-        {
           "title": "Voyager 1 stopped communicating, so NASA tried turning it off and on again",
           "link": "https://arstechnica.com/space/2026/12/voyager-1-stopped-communicating-so-nasa-tried-turning-it-off-and-on-again/",
           "source": "Ars Technica",
@@ -125,165 +279,11 @@
           "published": "2026-12-11T20:07:30+00:00"
         },
         {
-          "title": "The Verge’s 2026 holiday gift guide",
-          "link": "https://www.theverge.com/gadgets/1026041/holiday-gift-guide-2026",
-          "source": "The Verge",
-          "summary": "Gift-giving isn't just about grabbing something solid under a determined spending limit. It's an expression of love, a way to show someone how well you really know them. That doesn't mean you have to do it all on your own, though. Sometimes you just need a push in the right…",
-          "published": "2026-12-11T20:00:00+00:00"
-        },
-        {
-          "title": "Resident Evil Requiem is half off for the first time for a few more hours",
-          "link": "https://www.theverge.com/gadgets/1054984/resident-evil-requiem-half-off-deal-sale-ps5-switch-2-xbox",
-          "source": "The Verge",
-          "summary": "The “I’ll wait until it’s on sale” crowd can finally get caught up with Capcom’s fantastic Resident Evil Requiem now that it’s steeply discounted until 8:00PM ET. Originally $69.99, it’s down to $34.99 on PlayStation 5, Xbox Series X, and on Nintendo Switch 2 (Game-Key Card) at…",
-          "published": "2026-12-11T20:00:00+00:00"
-        },
-        {
-          "title": "Harley-Davidson’s electric motorcycle spin-off LiveWire filed for bankruptcy",
-          "link": "https://www.theverge.com/transportation/1055143/harley-davidson-livewire-bankruptcy",
-          "source": "The Verge",
-          "summary": "Electric motorcycle company LiveWire announced it has filed for Chapter 11 bankruptcy, after saying in October there was \"substantial doubt\" it could continue. At the time, the Harley-Davidson spin-off raised concerns about \"recurring operating losses\" and \"negative cash flows,\"…",
-          "published": "2026-12-11T19:55:45+00:00"
-        },
-        {
           "title": "CDC finally reports all measles deaths after RFK Jr. deleted some from data",
           "link": "https://arstechnica.com/health/2026/12/cdc-finally-reports-all-measles-deaths-after-rfk-jr-deleted-some-from-data/",
           "source": "Ars Technica",
           "summary": "This week, state epidemiologists announced a unified definition for measles deaths.",
           "published": "2026-12-11T19:49:32+00:00"
-        },
-        {
-          "title": "Noise complaints soar as delivery drones reach more US cities, FAA data shows",
-          "link": "https://arstechnica.com/gadgets/2026/12/rise-of-us-delivery-drones-spurs-record-noise-complaints-diy-flight-trackers/",
-          "source": "Ars Technica",
-          "summary": "See where delivery drone noise is becoming a problem and how you can track it.",
-          "published": "2026-12-11T19:25:36+00:00"
-        },
-        {
-          "title": "Amazon’s newest Kindles just received their first big discount",
-          "link": "https://www.theverge.com/gadgets/1054892/amazon-kindle-paperwhite-e-reader-holiday-2026-deal-sale",
-          "source": "The Verge",
-          "summary": "Multiple versions of Amazon’s newest Kindle, which launched in October, are $30 off right now. The standard Kindle, with 16GB of storage and lockscreen ads, is down to an all-time low of $119.99 at Amazon and Best Buy. Meanwhile, the upgraded version without ads, 32GB of…",
-          "published": "2026-12-11T19:05:53+00:00"
-        },
-        {
-          "title": "Trump FCC repeal of TV ownership cap to take effect as court denies stay request",
-          "link": "https://arstechnica.com/tech-policy/2026/12/trump-fcc-repeal-of-tv-ownership-cap-to-take-effect-as-court-denies-stay-request/",
-          "source": "Ars Technica",
-          "summary": "Court says no harm is imminent but hasn't ruled on whether FCC repeal is legal.",
-          "published": "2026-12-11T19:05:47+00:00"
-        },
-        {
-          "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
-          "link": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
-          "source": "The Verge",
-          "summary": "OpenAI is rolling out GPT-6.3 Astra, its new, more efficient flagship AI model that the company says can perceive audio and video natively for the first time. Now, instead of using tools that broke motion and sound into still images and text transcripts first, GPT-6.3 Astra can…",
-          "published": "2026-12-11T19:00:00+00:00"
-        },
-        {
-          "title": "GPT-6.3 Astra",
-          "link": "https://openai.com/index/introducing-gpt-6-3-astra/",
-          "source": "Hacker News",
-          "summary": "https://x.com/ArtificialAnlys/status/2131467792155312418 Comments URL: https://news.ycombinator.com/item?id=50857431 Points: 1269 # Comments: 715",
-          "published": "2026-12-11T18:57:48+00:00"
-        },
-        {
-          "title": "Jank is being renamed to ClojureNative",
-          "link": "https://jank-lang.org/blog/2026-12-11-clojurenative/",
-          "source": "Hacker News",
-          "summary": "",
-          "published": "2026-12-11T18:53:40+00:00"
-        },
-        {
-          "title": "myQ revises terms of service after seeking “irrevocable” rights to users’ footage",
-          "link": "https://arstechnica.com/gadgets/2026/12/myq-revises-terms-of-service-after-seeking-irrevocable-rights-to-users-footage/",
-          "source": "Ars Technica",
-          "summary": "Previous terms forced users to allow their footage to be used for AI training.",
-          "published": "2026-12-11T18:41:06+00:00"
-        },
-        {
-          "title": "Anthropic co-founder Tom Brown is giving kids a piece of the AI boom",
-          "link": "https://techcrunch.com/2026/12/11/anthropic-co-founder-tom-brown-is-giving-kids-a-piece-of-the-ai-boom/",
-          "source": "TechCrunch",
-          "summary": "Every American kid born from 2022 through 2026 is about to get a share of Anthropic, courtesy of one of its founders.",
-          "published": "2026-12-11T18:35:40+00:00"
-        },
-        {
-          "title": "Why I didn’t miss CarPlay while driving the Rivian R2",
-          "link": "https://arstechnica.com/cars/2026/12/why-i-didnt-miss-carplay-while-driving-the-rivian-r2/",
-          "source": "Ars Technica",
-          "summary": "Rivian’s UI/UX impresses me, but life without CarPlay may have a cost.",
-          "published": "2026-12-11T18:13:47+00:00"
-        },
-        {
-          "title": "This is Microsoft’s new Windows 11 wallpaper",
-          "link": "https://www.theverge.com/news/1035358/microsoft-new-windows-11-wallpaper",
-          "source": "The Verge",
-          "summary": "Earlier this month I revealed that Microsoft was planning to change the default wallpaper in Windows 11, five years after the operating system first debuted. Today, Microsoft is showing off its new collection of Windows 11 wallpapers, with a series of designs replacing Bloom…",
-          "published": "2026-12-11T18:10:38+00:00"
-        },
-        {
-          "title": "MSNightmare, researcher who disclosed 14 Windows zero days, reportedly dead",
-          "link": "https://blog.projectnightcrawler.dev/posts/2026-12-10-yes-he-is-indeed-gone-and-it-is-difficult-to-process/",
-          "source": "Hacker News",
-          "summary": "https://x.com/0x0SojalSec/status/2131363096803586440 https://x.com/frenlick/status/2131201312100688370 https://cybernews.com/security/nightmare-eclipse-abdelhamid-... Comments URL: https://news.ycombinator.com/item?id=50856761 Points: 531 # Comments: 299",
-          "published": "2026-12-11T18:09:45+00:00"
-        },
-        {
-          "title": "Logitech’s Harmony remotes are unresponsive or slow due to an ongoing server issue",
-          "link": "https://www.theverge.com/tech/1054770/logitech-harmony-universal-remote-server-outage-hub-alexa-google",
-          "source": "The Verge",
-          "summary": "Over the past two days the Logitech Harmony subreddit has filled with reports from users suddenly finding their universal remotes functioning slowly, or not at all, including smart home integrations through Alexa and Google Home that no longer work. The problem appears to be…",
-          "published": "2026-12-11T18:09:24+00:00"
-        },
-        {
-          "title": "Crush v1.0",
-          "link": "https://github.com/charmbracelet/crush/releases/tag/v1.0.0",
-          "source": "Hacker News",
-          "summary": "https://github.com/charmbracelet/crush Comments URL: https://news.ycombinator.com/item?id=50856699 Points: 202 # Comments: 129",
-          "published": "2026-12-11T18:05:42+00:00"
-        },
-        {
-          "title": "Threads gets its own version of Instagram’s ‘Close Friends’",
-          "link": "https://techcrunch.com/2026/12/11/threads-gets-its-own-version-of-instagrams-close-friends/",
-          "source": "TechCrunch",
-          "summary": "Threads' new feature lets users share more personal or unfiltered posts with a select group of up to 50 people.",
-          "published": "2026-12-11T17:45:13+00:00"
-        },
-        {
-          "title": "Lean is cool, but have you heard of Dafny?",
-          "link": "https://gavinray97.github.io/blog/lean-is-cool-but-have-you-heard-of-dafny",
-          "source": "Hacker News",
-          "summary": "",
-          "published": "2026-12-11T17:42:32+00:00"
-        },
-        {
-          "title": "Want to avoid mosquito bites? Skip the beer and sleep alone.",
-          "link": "https://arstechnica.com/culture/2026/12/mosquitoes-seem-to-have-a-taste-for-people-who-party-hard/",
-          "source": "Ars Technica",
-          "summary": "\"If you intend to minimize mosquito bites, perhaps go slow on the beer and add an extra layer of sunscreen.\"",
-          "published": "2026-12-11T16:25:10+00:00"
-        },
-        {
-          "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
-          "link": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
-          "source": "TechCrunch",
-          "summary": "Karman claims that its HPU, which can move 10 megawatts of heat, can replace five conventional chillers while using 10% less power.",
-          "published": "2026-12-11T16:10:27+00:00"
-        },
-        {
-          "title": "We may have spotted the first exomoons",
-          "link": "https://arstechnica.com/science/2026/12/we-may-have-spotted-the-first-exomoons/",
-          "source": "Ars Technica",
-          "summary": "We're not sure if the planet they're orbiting orbits a star.",
-          "published": "2026-12-11T16:08:58+00:00"
-        },
-        {
-          "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
-          "link": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
-          "source": "TechCrunch",
-          "summary": "U.S. officials are exploring “soft nationalization” of AI, but foreign citizenship, drug use, and unconventional lifestyles could complicate security clearances for some of Silicon Valley’s most sought-after frontier AI researchers.",
-          "published": "2026-12-11T16:05:06+00:00"
         }
       ]
     },
@@ -292,11 +292,67 @@
       "label": "Politics",
       "stories": [
         {
+          "title": "Burnham says plan will address 'social vandalism' of austerity",
+          "link": "https://www.bbc.co.uk/news/articles/cm5y14z7rdp5o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Politics",
+          "summary": "Ahead of the release of his 10-year plan on Thursday, the prime minister gives some details in an opinion piece.",
+          "published": "2026-12-13T03:07:27+00:00"
+        },
+        {
+          "title": "Why AOC's Senate bid didn't come as a surprise to those who were watching",
+          "link": "https://www.npr.org/2026/12/12/nx-s1-6076323/why-aocs-senate-bid-didnt-come-as-a-surprise-to-those-who-were-watching",
+          "source": "NPR Politics",
+          "summary": "NPR's Felix Contreras speaks with political reporters, including the Wall Street Journal's Sabrina Rodriguez and Holly Otterbein of Axios, about the impact of Alexandria Ocasio-Cortez's Senate bid.",
+          "published": "2026-12-12T22:33:45+00:00"
+        },
+        {
+          "title": "A majority of states will soon be led by Democratic governors",
+          "link": "https://www.npr.org/2026/12/12/nx-s1-6068103/a-majority-of-states-will-soon-be-led-by-democratic-governors",
+          "source": "NPR Politics",
+          "summary": "In January, there will be more Democrats running states than Republicans after major wins up and down the ballot in the midterm election, raising questions about priorities amid divided government.",
+          "published": "2026-12-12T22:33:42+00:00"
+        },
+        {
+          "title": "BBC's enemies 'very strong', says former boss as he urges 'reasoned debate' on funding",
+          "link": "https://www.bbc.co.uk/news/articles/cvwy0lxn91ljo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Politics",
+          "summary": "Former director general Lord Hall backed proposals for a household levy to fund the corporation",
+          "published": "2026-12-12T18:40:53+00:00"
+        },
+        {
+          "title": "Senate passes stopgap bill, narrowly averting government shutdown",
+          "link": "https://www.npr.org/2026/12/12/nx-s1-6073177/senate-passes-stopgap-bill-narrowly-averting-government-shutdown",
+          "source": "NPR Politics",
+          "summary": "The federal government narrowly avoided running out funding on Friday, after the Senate voted to fund the government through mid-March.",
+          "published": "2026-12-12T12:40:42+00:00"
+        },
+        {
+          "title": "Week in Politics: Government spending bill passes; Nvidia CEO testifies to House",
+          "link": "https://www.npr.org/2026/12/12/nx-s1-6070616/week-in-politics-government-spending-bill-passes-nvidia-ceo-testifies-to-house",
+          "source": "NPR Politics",
+          "summary": "We look at the government spending bill, as well as what we know about Nvidia CEO Jensen Huang's closed-door hearing before the House Intelligence Committee this week.",
+          "published": "2026-12-12T12:40:31+00:00"
+        },
+        {
+          "title": "Chris Mason: Burnham's Manchester City dealings are about much more than football",
+          "link": "https://www.bbc.co.uk/news/articles/c60rkd0dej45o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Politics",
+          "summary": "The prime minister released a list of 54 events and meetings involving figures from the club on Friday",
+          "published": "2026-12-12T12:37:23+00:00"
+        },
+        {
           "title": "Burnham releases list of 54 events showing dealings with Manchester City",
           "link": "https://www.bbc.co.uk/news/articles/ckreglqz01e2o?at_medium=RSS&at_campaign=rss",
           "source": "BBC Politics",
           "summary": "The prime minister has insisted details of his dealings with the club will show he \"acted in the right way\".",
-          "published": "2026-12-12T03:07:50+00:00"
+          "published": "2026-12-12T08:06:20+00:00"
+        },
+        {
+          "title": "Burnham insists 10-year-plan will show he can face up to decisions",
+          "link": "https://www.bbc.co.uk/news/articles/cm5y1zypdy9no?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Politics",
+          "summary": "The prime minister is due to set out his long-term vision for the country next week.",
+          "published": "2026-12-12T06:00:06+00:00"
         },
         {
           "title": "MP Sultana quits Your Party she founded with Corbyn",
@@ -362,25 +418,11 @@
           "published": "2026-12-11T14:44:36+00:00"
         },
         {
-          "title": "NHS contract with Palantir to cost three times original estimate",
-          "link": "https://www.bbc.co.uk/news/articles/c8vg2eyxppw9o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Politics",
-          "summary": "The original estimate was £163m over five years until 2029, but the NHS now expects to spend £570m.",
-          "published": "2026-12-11T13:44:53+00:00"
-        },
-        {
           "title": "The nation’s cartoonists on the week in politics",
           "link": "https://www.politico.com/gallery/2026/12/11/the-nations-cartoonists-on-the-week-in-politics-01206157",
           "source": "Politico",
           "summary": "Every week political cartoonists throughout the country and across the political spectrum apply their ink-stained skills to capture the foibles, memes, hypocrisies and other head-slapping events in the world of politics. The fruits of these labors are hundreds of cartoons that…",
           "published": "2026-12-11T13:19:47+00:00"
-        },
-        {
-          "title": "Councillor quits Restore a day after backing party",
-          "link": "https://www.bbc.co.uk/news/articles/cmeq4d39l9ddo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Politics",
-          "summary": "Owain Clatworthy had publicly backed Restore after it emerged he had tried to defect to Reform UK.",
-          "published": "2026-12-11T13:09:53+00:00"
         },
         {
           "title": "Eisenkot becomes Israel's new PM. And, why Diane Rehm wants a physician-assisted death",
@@ -397,13 +439,6 @@
           "published": "2026-12-11T10:45:00+00:00"
         },
         {
-          "title": "UK economy stalls in October but overall growth robust",
-          "link": "https://www.bbc.co.uk/news/articles/c34gnyrvexzpo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Politics",
-          "summary": "The economy failed to grow in October, which was weaker than analysts had expected.",
-          "published": "2026-12-11T10:07:51+00:00"
-        },
-        {
           "title": "Senate passes stopgap bill to extend government funding, averting a shutdown",
           "link": "https://www.npr.org/2026/12/11/nx-s1-6071977/government-funding-shutdown-deadline-senate-vote",
           "source": "NPR Politics",
@@ -418,81 +453,11 @@
           "published": "2026-12-11T10:00:00+00:00"
         },
         {
-          "title": "I've stockpiled a lot of water in case of emergency, says Badenoch",
-          "link": "https://www.bbc.co.uk/news/articles/cxzd9e06vmvqo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Politics",
-          "summary": "Politicians have revealed what they are stockpiling as a government campaign urges households to be prepared for crises.",
-          "published": "2026-12-11T08:48:47+00:00"
-        },
-        {
           "title": "Why Volodymyr Zelenskyy is 'more frustrated than ever | Full Interview",
           "link": "https://www.politico.com/video/2026/12/11/why-volodymyr-zelenskyy-is-more-frustrated-than-ever-full-interview-2252251",
           "source": "Politico",
           "summary": "",
           "published": "2026-12-11T05:00:00+00:00"
-        },
-        {
-          "title": "Sharp questions from lawmakers on early Iranian attack that killed 6 U.S. soldiers",
-          "link": "https://www.npr.org/2026/12/10/nx-s1-6071867/sharp-questions-from-lawmakers-on-early-iranian-attack-that-killed-6-u-s-soldiers",
-          "source": "NPR Politics",
-          "summary": "During a Senate confirmation hearing for Lt. Gen. Patrick Frank, he was peppered with questions about his previous oversight role when six U.S. service members died in an Iranian attack in Kuwait.",
-          "published": "2026-12-10T23:03:18+00:00"
-        },
-        {
-          "title": "Rep. Chris Deluzio privately says he plans to run for Fetterman’s Senate seat",
-          "link": "https://www.politico.com/news/2026/12/10/chris-deluzio-fetterman-senate-seat-01205164",
-          "source": "Politico",
-          "summary": "He’s told several people he plans to launch his campaign in January.",
-          "published": "2026-12-10T21:30:09+00:00"
-        },
-        {
-          "title": "Lawmakers call Nvidia scandal 'a counterintelligence catastrophe' after hearing",
-          "link": "https://www.npr.org/2026/12/10/nx-s1-6070743/nvidia-jensen-huang-house-intelligence-hearing",
-          "source": "NPR Politics",
-          "summary": "House Intelligence Committee members said CEO Jensen Huang's latest testimony left them with more questions than answers about his company's security and compliance practices.",
-          "published": "2026-12-10T20:19:00+00:00"
-        },
-        {
-          "title": "Census Bureau report undercuts Trump's bid to limit data for protecting LGBTQ+ rights",
-          "link": "https://www.npr.org/2026/12/10/nx-s1-6070909/lgbtq-statistics-sexual-orientation-gender-identity",
-          "source": "NPR Politics",
-          "summary": "Trump officials proposed banning a census question on sexual orientation because of its \"sensitive nature.\" Newly released research shows it may not be harder to answer than common survey questions.",
-          "published": "2026-12-10T18:00:11+00:00"
-        },
-        {
-          "title": "How Nvidia has tried to influence congressional regulation",
-          "link": "https://www.npr.org/2026/12/10/nx-s1-6071580/nvidia-lobbying-congressional-regulation",
-          "source": "NPR Politics",
-          "summary": "Nvidia's embattled CEO Jensen Huang is back in Congress Thursday, testifying in a classified, closed-door hearing in front of the House intelligence committee.",
-          "published": "2026-12-10T14:13:46+00:00"
-        },
-        {
-          "title": "GOP leaders at odds on how to fund government. And, Israel to swear in a new government",
-          "link": "https://www.npr.org/2026/12/10/g-s1-158611/up-first-newsletter-government-funding-inflation-interest-rates-gadi-eisenkot-israel",
-          "source": "NPR Politics",
-          "summary": "With a Friday deadline looming, Senate and House Republicans have vastly different strategies for how they want to fund the government. And, Israel's parliament is expected to approve a new government led by Gadi Eisenkot.",
-          "published": "2026-12-10T12:19:15+00:00"
-        },
-        {
-          "title": "Democratic advisers to 2028 hopefuls meet Labour officials in London",
-          "link": "https://www.politico.com/news/2026/12/10/democrats-labour-presidential-2028-01202405",
-          "source": "Politico",
-          "summary": "The allied operatives are expected to share lessons learned from campaigning and governing at a historic moment for both center-left parties.",
-          "published": "2026-12-10T10:55:00+00:00"
-        },
-        {
-          "title": "Dems descend on Downing Street",
-          "link": "https://www.politico.com/video/2026/12/10/dems-descend-on-downing-street-2252167",
-          "source": "Politico",
-          "summary": "",
-          "published": "2026-12-10T10:45:00+00:00"
-        },
-        {
-          "title": "Republicans say ‘no amnesty.’ We asked them what that means.",
-          "link": "https://www.politico.com/news/2026/12/10/gop-amnesty-immigration-fight-01198863",
-          "source": "Politico",
-          "summary": "We asked dozens of top Republican lawmakers, former and current Trump administration officials and activists about where they draw the line on future immigration policy.",
-          "published": "2026-12-10T10:00:00+00:00"
         }
       ]
     },
@@ -501,6 +466,209 @@
       "label": "AI Regulation",
       "stories": [
         {
+          "title": "PM to shirtfront tech bosses about AI chaos ahead of Trump-dominated talks",
+          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOYkFPeVo1T09DdXdEMHdLRTlaMGY1SVljd212ak94Q2g2YjdqREp6SXp3c3dXb2d0blAtZVBEb1dtVE1YRkJUaHBVNWtRb3MtU2xxcE1wYTBkS3o3djNaUkNEeFlETXRqS1g3U1A4NXpocUtmR2p2dklYZjZvMDNOQ3pVRkxTQmdyQTQ4R2I2bEZmZDBtNG9TdVoxQkFwMkN1YTRqeTBSWDhYbWtFSGhnUjlUTVdCMUExam5HRVJHOVEzdUlnMTRaOUJxRTJ5NGNO?oc=5",
+          "source": "SMH.com.au",
+          "summary": "",
+          "published": "2026-12-12T23:55:25+00:00"
+        },
+        {
+          "title": "Microsoft’s president warns of ‘losing control’ of AI",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBNd1d6YzNOU1lRVE11M3hGNm9HNmdXV1ljNWFCOGtoUUgydWw5bG9hM1U2ai1tUGc5ZXQyc1JvZDZKdkZBVG52SGFkdVR4eno4UEJFcXhR?oc=5",
+          "source": "Fox News",
+          "summary": "",
+          "published": "2026-12-12T23:45:18+00:00"
+        },
+        {
+          "title": "‘Remain in control’: Albo lands in Miami as AI fight looms",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOeWV2VGZVam9veGg1M3hNdWVVM2lGYUtmRWtCY2pjWW5RYXRMR0d6el8yODZQTC1zOHlpU1R5QW9QMkc0R0lSNHkwUlJkQW5YRVBVSkJWam1NaktubkpaLUxuVTlYWHpUN3BXT1JPbDVRQ3hndGdSX2dERlozZUlPQ1pWazNtRUVZVVhLREdqR0lyZGZISGttbnB6YVFmWDAtTV95NGpUYUExalh4a1E2bEVMT2d4VktUWUJ3VW5faG8zdm1pVWfSAcsBQVVfeXFMT3k3QUY1QUc4RHNBc1ZTMHd4M1VOUVhmUDdiM1dWODVhVnJ2U3I2dWl6N1BlNGRqZGNQNTJBQUFmaC1VWnR4NUZpVXo0Qy1jMjVoY0YyUmFEd05RVVdxZHZ4NHBld2tZMlh1WFpVM3FEaWlyejlsNERHV3V0RjJWbm83eGI3SW03UkIwdUdJVnljWDFlVENOYzYwUkhORUpPalpiLWNiLWJNWkhhQXJzU1pZQ2Fad0d0VnhEMTl4YWpFZzdDVDEyc0NDSDQ?oc=5",
+          "source": "News24",
+          "summary": "",
+          "published": "2026-12-12T22:55:38+00:00"
+        },
+        {
+          "title": "Anthropic Captures Washington, Regulatory Panic, Open Source Targeted, Fed Hikes, Recession Risk",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1SbVBLZ09UOEpsazJ1Rl9McXRvMnVSV1d4NE5wSkRQdU9sOUUxZDdXZFRoc0RPSkhtZFh2U2xiSmhOQWdVNm1EbEc3WkxrVktHUGQ0eHNpT3ZPVFFvWW1B?oc=5",
+          "source": "BigGo Finance",
+          "summary": "",
+          "published": "2026-12-12T22:25:55+00:00"
+        },
+        {
+          "title": "Encode hires bring California AI regulation into focus",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPdXc4SU9vQjZYeWNVcTBnUlFEc1U2bFZLWkpSd2Q1SzFtZ0JLQ2llMWVUQ3pmZ2IzQ0pieDRmSnM2TkIyN1hWSFZlUTE4YzAxbjV5YUR1bGFwQmc5VHhueGppdU5SNXJKY2Y4YWdZcDBZNjN1MHYxZzRDNFR1S3E3YWVCUEFIOHREeURJSmxQajI2anVBYnYwSUFR?oc=5",
+          "source": "NeoTeo",
+          "summary": "",
+          "published": "2026-12-12T21:42:36+00:00"
+        },
+        {
+          "title": "AI in the TMT sector: from experimentation to the question of returns",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOTm5wRzFWNEFFZ2Jqblo2d2swQzB4SHJkbmVsa1ZySGNoaXR0SmRXQzI1aGRZdTFtMTdENlUzWUtJWGVjWWZiWTNoS1pZN3hkWTQxaHhGRkJOYkZ6RUhGNjFXa09FcWNscFNzdG5ZSXhGMjhva3RkMXZOR1dVMHl0REVyZWI?oc=5",
+          "source": "kpmg.com",
+          "summary": "",
+          "published": "2026-12-12T20:30:19+00:00"
+        },
+        {
+          "title": "Surgical AI Has Reached Patients, but Not Routine Practice",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOLVBXMGczdzNBV2lRRFNEbGs0RDNwWHU3VDlqNTJpRVo4cTFORUE2ZG4wVjZJOEtGQWtIVUxXN3IyR0pZeVUwU0FmbUU4cTFQemN5dE1uRnptU252YWJCMkNNTUEwU2hPNzNiTEk3cmJQNXI4Y0FXY3FZYklQX3NDNXZORW1yVmQ1Tmc?oc=5",
+          "source": "Bioengineer.org",
+          "summary": "",
+          "published": "2026-12-12T20:13:42+00:00"
+        },
+        {
+          "title": "Obama doesn't believe AI 'doomer scenarios' are a ploy to juice stock prices — but warns Democrats must act on regulation",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBUOHllVVU1aWRxYUI0bjFEQVBPZW95LUZnbzlHSExOZ2hfVUJpT1RHR0ZFQ1NIZmxiYUtyMUd0M2IzdFBXdnRUZXVMZzMyd0psM0JEaTJ5YWVMTlNoZ2xpVnpHOTkxb1V4eVh3RUMwZW0yOHRIRlAzQ3l6RDAtdXM?oc=5",
+          "source": "AOL.com",
+          "summary": "",
+          "published": "2026-12-12T18:30:00+00:00"
+        },
+        {
+          "title": "OpenAI and Anthropic: Calls for Stronger AI Regulation",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOdGhROFMwcmh3RFVWc0lNallfYzIxczhTMTBwemZfV1JPVWJzSzVzaEZBdzJmdm5HYno3bUZocFZDTzdEem5xSU1pbXpkOElCSEc2cWw5MTliX3QtVDYta05tLWI4VG9pcmE0OGxIcXc0Y3FscnpkREM3SXBQNjhUS2txcmgzaGdiSU0zanFIdE9GUE1QcVJnOEtDdVZHVGlQVWtESE14SmRhMnZvaThNeVhFcWVHNTI1SUdWYw?oc=5",
+          "source": "KarloBag.eu",
+          "summary": "",
+          "published": "2026-12-12T18:17:12+00:00"
+        },
+        {
+          "title": "Legitimise But Regulate AI Use In Legal Profession: Justice PS Narasimha At Odisha Event",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMXg0MDNvbVU2OWxtX3VyV3ZKR25BTjJGTTFZNkVOZW9GVnUzNHd4UGJ2VlVkNTc0cFZDTWtfdnNMa1pLV19QVHlUdm1PdVdfMlJRd1Y2YkhQSkp4MGFtVXJwWjZuYVZ4Znc1UTFxSTJsNlNRRWxVRWhGOWZhSTlCblBpVkYySXpuYlVKWFVqRjlMYkQ5bkw5Um92amg4eE1VVjFzUTV6S3dIemlP0gG0AUFVX3lxTE11LUJmc041T0NmYXN0d0JqakVIUVJoM29ya19YNDlMd3dnYXVWbnJieGhadThYSGxIZmU3NlJHV0Jsd3NvTHlwNnJVNXg0ei1mMzZUZ2lGbll3aWJvdHczSHhSRzk3a0JGQXphTHE2ZGV6elBlUzZacmN0MGFTOXVndC0xSHViT1dremNETXNrc3lpY1lfck1TakhaT2FXWVRRNmpZbmVNLUNlaWNEeFlDeWRtUw?oc=5",
+          "source": "NDTV",
+          "summary": "",
+          "published": "2026-12-12T17:55:57+00:00"
+        },
+        {
+          "title": "Americans want more AI regulation across party lines, Economist/YouGov poll finds",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNZG82TG0xQ1M2ZzNCY2FXc1NQVEVJNnpKSHRKekVLdS1TN0twVEhaelJ6TlJOVnNUZ3ZURHNYOUlfVHY0enJ5WHllMnBnNk9JRzk5UXBxRXo3S2ZvWGp6V2dTaDdjUmpfdEJ1Z1V5T2dyNW83R0FuS0dGNjBHel8xTVpuRmtJNWFQS1NhZmN4RURUd2VvTVBIQ291a1h5ODNSZ3dTaDN4MXY5X0RQWnBVVmc3dVA?oc=5",
+          "source": "Superpower Daily",
+          "summary": "",
+          "published": "2026-12-12T17:48:26+00:00"
+        },
+        {
+          "title": "Daily AI use doubles as Americans’ fears rise",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNWmhrZ1dHaktLTm5qTnhFTW56ZDg2cnpCZDF5UE1rVTJfSXFteUFIYjNQbVVsV094YnVhT3hDWG9CaTFxWlhjTy1pVmdscEIwcC14ZjNZcERiSXhXWHBLWXZhQmZ4aGpaOTRNelpNNFhiYVozQ0gzeVF4MXBkcTBXQXk4MF80QTAzUmpjTQ?oc=5",
+          "source": "Ticker News",
+          "summary": "",
+          "published": "2026-12-12T17:23:34+00:00"
+        },
+        {
+          "title": "Trade tensions loom over Carney’s trip to Miami for AI-focused G20 summit - National",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE8tNGNsZGRtVzE2ZzBPMGl3SmtheGMzM2xiTDhSMGdjMDk4MHV2VDYzNWlvdjBNSjFiMVFHVFNNSEhSbk1iX214U1ZDRmNvdnlYaW45Zk1YTEE1Y1ZPRF94NG5ZRFpfdzhUWEVEaG44SEZNRHN0?oc=5",
+          "source": "Global News",
+          "summary": "",
+          "published": "2026-12-12T15:46:32+00:00"
+        },
+        {
+          "title": "The AI consent gap: Four scenarios for what Pew's December 2026 survey means for leaders",
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPVTM1UGpBbGpOMjZFYzdPeHhIbXZydFVSbzZLWDlGN0hsU3hVQlZrNllqUEw3MTlSamZsZF9nR09hV1dTdUxhbkhmcHRDeXZfS00ySTFNQXdFU1NrZ0FTeGpXMHBvaE9uWHZ2eDF3NGhGN2c3Y1dfX3AtYnQyd1NEeFd2SFd0eHZPakhHMW1VcERXZS1ORGpWT04yV3hGOTdzQUlhS3QtMS1fd1lXOF9OLVd0aC1BNWVhcEk0Mi1SWm9NZWRwZFR4ZTI4OUNBNXpHLUo1Zk9n?oc=5",
+          "source": "OODA Loop",
+          "summary": "",
+          "published": "2026-12-12T15:07:29+00:00"
+        },
+        {
+          "title": "U.S. trade tensions loom over Carney's trip to Miami for AI-focused G20 summit",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOVXgxbkFnc0w1d0NBSV90dEM1U0dJb1hnRm1mOGVPd1RMaTZQejh1Snloa0pqQ3NnNDdtTmhDOWwwQVZuRmNMOTZCNUFTOE5Kb01TOXlHamQ4ekk0czZLa0laOEMtdTNqa1NoOTZzS184b05fWWh0Y0R1Tm1HeVBST3RUZXBRUEtxTFlLMjlRMldXYllBM0ZwTHh6Z2R1VUpNbTcwd1RiR1Fzel84a3JFbkp0bTdndkpvTlRhNFZR?oc=5",
+          "source": "Castanet",
+          "summary": "",
+          "published": "2026-12-12T13:35:27+00:00"
+        },
+        {
+          "title": "Jen Easterly urges binding AI safety rules and a national cyberdefense overhaul",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNT2dBSTdvTjFxWEJzVTVJV2hZQmJWalRVbU5lSVBmbUx4cEVTbDdtUTZsQ2pHR1FsYXVYb1FrajIyY1VTeDk2TkNZcjMzcVZTbGZKY0I2bVVVcng4RW44dGRQaVhUMHdyek9CSlBJSW5MN3IzSUxpRHBhY2RaYV9SMjZKZnhfOHExdjN1Zjl1VlFYYmduLXoyZXpybnpWbnRSMzItZzU2SmYwVVp6cTdXbWRVcw?oc=5",
+          "source": "Superpower Daily",
+          "summary": "",
+          "published": "2026-12-12T13:12:25+00:00"
+        },
+        {
+          "title": "AI a knife, can cut fruit or commit murder: SC judge cautions lawyers over its use",
+          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNSlZWXzBVSE01eWhsdExBLWlSalNudTlOVHoxcVk1WEI5UUNJZTBidWJWZzZsdk9TZTdvQzdVNTVsdTUtTmRKRlhUWC0wRVJaU3FfM0JSR2VxczZGbXJfZ1JaZ3JVZmZrYzZuYVdMQnlYdmVwNW5uQThLU21mamk1cUZvZU9RbVFmQmpZa0pnUG9DSkNycWpYODlZZl90VGh6QmZsNk5ZSTJGcnhWSjVRQzNwMDRkbkJWcC1WOWxDcEF2TGMzOFlGY3FVUzJyakdYOGNVSGQ4bTQ2TDZERlpv0gHkAUFVX3lxTFBHV1p5YktxV0VlaGdTNjllWC1DaFAxYzVuWDMtTjhIUmh6alJxVW9TakVLN2ZmN2pERnNmZzBocG5xbXRJdmZadnZFX0lpN014UENleC10RFFiNU9nOFJMQjg1M2xNRVM1ZjFVWnVfVUlkakM3bnRxa1ZWQTA4ZGMzR091UmhWQXFQVDI2U1dJWmFYRHVBZ09DdzIzVkFjZE1HODVVZkNLVjdpb0tPblRYUTV0dG1GVkNKbUxtU1dEcDdMODVpVEVVYTR0NS1TY1dQQjJUZ21ha2loMEJPeEN1Y1pkUg?oc=5",
+          "source": "India Today",
+          "summary": "",
+          "published": "2026-12-12T12:54:14+00:00"
+        },
+        {
+          "title": "Meditations: Beyond Guardrails: Meeting the Quandary of AI",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA5WWJMd0dNZFBtOGRYU2MwQWxKaS1JblZKdVRYYzQzV3J4eDE5ckpab01iMVBqRVJ5MVIzWUtuQTBWSWtuZm45NHhjNkY1NkIxclVWSGJBcnJsd3MyWWx3Wk9RSnFWN0piSXp3ZEN2UWFMYV9Q?oc=5",
+          "source": "Davis Vanguard",
+          "summary": "",
+          "published": "2026-12-12T12:00:00+00:00"
+        },
+        {
+          "title": "David Sacks says Amodei has 'achieved regulatory capture' of Washington",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOYlhsRnctOVVKU2oyRXd2amFwQ1dVV0JVQWJWajBiazhXVUg2SFlibDgtNkhyY05PZkJFNFAyU1JqazczeHR6Nk5KLWVXRWtFczVCcFRxX2Q5azM0eU4wZWp2YTNMTklCQVRqWnBSM0g5MER5SHVfUkpmSlpCUzJJMzl2QjlpeHpPUzl5R3dvOFkyRGVm?oc=5",
+          "source": "MLQ.ai",
+          "summary": "",
+          "published": "2026-12-12T10:32:36+00:00"
+        },
+        {
+          "title": "David Sacks Anthropic Charge: 4 AI Rules in Dispute",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOZkxhNnA4NWF1NkowMXlGQk12cFdIMGt5V3JCTUFScjVIMmpkZXBWTDZRdkFObUFrcGFMN1VyNFhCcDdfOGJ0ZlRrWU1TS0kzS1Y5S29INjMxeFRhSmtSX3hiQTFvbVJ3MEo2enBiZjdQQllZSGJsX0hwalN3aXVDQ2daZUhXRHN2cDhlMVl3?oc=5",
+          "source": "shattered.io",
+          "summary": "",
+          "published": "2026-12-12T10:20:56+00:00"
+        },
+        {
+          "title": "Anthropic’s Dario Amodei Has ‘Achieved Regulatory Capture’ Of Washington, Warns Trump’s Former AI Czar David Sacks",
+          "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxPSDNKeWVJbnNJZEdFT2dJeWZOc29YcUtkSXhjTGhGQjdsWjJVWWJSNThhWTFjOWRFRkExdkEyQjg4dVhqUXI4RjVra2VDelpOWmF2V00tTmp0UjVJVmpLWEdrNVViQ0tWdVFuX3RiWGo5YjRJbGtwR1JUMDMzdGRURlZVYTJFaTBsb1hvZjhGRWI2b0x4bVU3NVBRa0xjRlZZWjBvM0FKY21vbi1vRThCcGJhT2MxcUF2UlloQm9kVzlQb2ZyUHRjME9TdE96WGZfSU9LWkstREpXLVB3Y3hzYmV0Sy1BanNqX0xfcUhqTHVoUzV1TFl2eE96UWtBdDhSNld1Si1ydlhTM0p5MmRqWHpENkNVSW83MDZB?oc=5",
+          "source": "TradingView",
+          "summary": "",
+          "published": "2026-12-12T09:32:53+00:00"
+        },
+        {
+          "title": "AI In Courts: Supreme Court Judge PS Narasimha Flags Erosion Of Analytical Skills, Calls Decision-Making...",
+          "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNNkpTalAxeHpVVFJzSUV4WmFxalZIMHR4VUpPNHZLVHdMb3BFNmtILTdGYWlVZmx4UEJubnFoWkZrUUNvcmRHYUgzMnMtZnJyMzhaRU9rOXBtbWJQZjZJN1dlN3d1YTd1NnZCMHF0X09XdUpJbHdKSEg2WHpQTDVMQmJtVlU1bk5LMjFFZkR5eGU0VmFfcDBXU05TTV92ZktBalNBQTRCNXlQUkFuR2pmSWRoTVBKZkhxZnZRZGd5U0ZSMlVZWWZSbUJTWFYybUstOGJsekNiaXVVaGNwMnJLMWRHMnBlZVpubWfSAe8BQVVfeXFMUElobENwTmNqM1J0bEVRdEE5T1JCTG93bFl0WmtabmVyNGJ5NlVVM0k5OExRWnBPOVdsenBQWDA4WVl0VnN3TTlUYTUzaWVINUhyNjFoZldEbWxiMXBCWXoxbUEyUHVxT1F5VUJva3ktUWJFYUI2eUVnZUhvekZXQzdOWXJaNzh1ak05bXQwdGIxU29kR01XTFc3a0V5c3JDRkJhZW9VeTVRWDNReVEwV2FqeVo5am1Sd3RJRXljVXpCT2lNNUdnWkRlSE1FT1FHUEdpd2pJbDFSNVp5LXl4UmloSVNMMTFKa2xfUkNmeW8?oc=5",
+          "source": "LawBeat",
+          "summary": "",
+          "published": "2026-12-12T08:39:16+00:00"
+        },
+        {
+          "title": "Bill Gates warns AI could fuel weekly cyberattacks as technology spreads",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOVk03eEhIdURyOXE2RTY4bWZKZDlqTHBfaTVlc05VNnZ6aTFtU3U4YlJqTlR4cE1JYTR6ZFVYUjhnMEs0S3p0ZTBOZDJJbmRSODVGamJaQXhzQkdQRDZCUWRrT0ZubUVobkl5REZUZUJRbEQwYi1yeTVnV2FtQWdsWkhWbk4tUklsRy1tTG9jdDF6LVFGMXg3R2JHSEZMUnJSdjhNMktneXZBUTJrSVdQbzBxc3VKcUVPMVHSAboBQVVfeXFMTlZNN3hISHVEcjlxNkU2OG1mSmQ5akxwX2k1ZXNOVTZ2emkxbVN1OGJSak5UeHBNSWE0emRVWFI4ZzBLNEt6dGUwTmQySW5kUjg1RmpiWkF4c0JHUEQ2QlFka09Gbm1FaG5JeURGVGVCUWxEMGItcnk1Z1dhbUFnbFpIVm5OLVJJbEctbUxvY3Qxei1RRjF4N0diR0hGTFJyUnY4TTJLZ3l2QVEya0lXUG8wcXN1SnFFTzFR?oc=5",
+          "source": "Free Press Kashmir",
+          "summary": "",
+          "published": "2026-12-12T07:57:49+00:00"
+        },
+        {
+          "title": "Poll: 53% Back Assault Weapons Ban, 62% Want AI Regulation",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQY2JDTGlSbjh2cGRxRk1DMU9GR0szVzdwcXJxYWFxQ1dVTVlHRlA1eElmWGlaUGRVaDZCSkVXYmo3WV92UmVHc0tzZmtMTloxQk9uUU1mMU1tNHRNbFREbTBEYjRXOWduN3JwTHZvdW13aHhGSW11c21WNG5fUXNwWlZLUEVfQjdmNF9vOHE1NEM3UTNpZzdQcndzZm1obEdHVDk0cWNnbERuQlYwS1MzeW9JN1hsdEVG?oc=5",
+          "source": "shattered.io",
+          "summary": "",
+          "published": "2026-12-12T07:50:49+00:00"
+        },
+        {
+          "title": "Poll finds majority back assault weapons ban and AI regulation",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNelV1XzlsOGF6czNjdjVCLVVUM1l0Vk9JLWlBYnBrZS1RQTN4YTlBeEpYRVRrNnN5a3Q1WDc2MnU1bm1GeC0zLWFET3IyZWZ2bkRUaVAwLUdLRjhETkowRG1YQV9PWlNjVS01enBrQUYxUVRQTWFPUHUweU1la1FqNXBjUjBVZmpndWlCbUZR?oc=5",
+          "source": "Ticker News",
+          "summary": "",
+          "published": "2026-12-12T06:46:47+00:00"
+        },
+        {
+          "title": "U.S. worries about AI rise in 2026, Pew survey shows",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNXzhSXy1KSVEzdzhEUXhVdUJfSWU5X0E5ZjR5anVnYURPTGFqMVhCNXBJWWQtLU5NcGRhN203V2N5S0U0QzBGTk9QdlB1emFHdDdzM3VVWGs0ZkIweGFOcFBpcnk4VHUxTXdibG5GNzh0X1BCc0F0Qm5aZVhxOTBVN01GYU1ETkNJVkxZbzlPX0dQZw?oc=5",
+          "source": "Ticker News",
+          "summary": "",
+          "published": "2026-12-12T06:41:06+00:00"
+        },
+        {
+          "title": "Virginia's governor wants power to cut compute to dangerous AI models, with $1 million daily fines",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNWnpwdkl3OTdSNWpybnhnUWVZQU8zSG1oc0FIT3lTNnpVNm1pZW9wbXlheDFqNFFJdzU0bTZXVlJZc05LT0ZYU2lpTG52LVVySW50bXMtTWpKalpjLW4xazd3NVdjTWpLSXNUNndJZlRaekc0YjBtMlZNbXIyZEc1Zm5FOU9GcGp2ZlVNaFBSM0VqRDRsMGtYQTR2OEwtUnp1cFl5cmdNSnJCRjNWT2VCSVU5MUlQTDdjRmJQYVNBNmQ?oc=5",
+          "source": "Startup Fortune",
+          "summary": "",
+          "published": "2026-12-12T06:07:28+00:00"
+        },
+        {
+          "title": "AI bust would disrupt but not crush global economy, says ANZ",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOYUwtQjVWZ3hNLUY0aU03a0psOGphVWxLVVFYa3ZnWG9kbks5QnJnREZyY3BqQUtaNzgzbDBneFcxeEpZZFR6c0ZtMkIzTFE3N0hOUnE1dXZobU1IRnNVYzd5RC1GLWItZEVTT1BfUXFUal9lZmxwclVCVWEyZzdPRGVuQ19fQQ?oc=5",
+          "source": "Ticker News",
+          "summary": "",
+          "published": "2026-12-12T05:59:43+00:00"
+        },
+        {
+          "title": "Markets slide as Fed signals more hikes and AI spending weighs",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOTzJFcTh5c0otN2VHZ0lmbU1aZHZUeVpHVlFIWEJ4Y3o0bWx3aGd4QURLRDFfQm1MNnEzTmx4S2NCejBLZ2V3NWdDSHV5aHVEcEM0eTdSbU0wclhtUmdkZ01lY0V1LXB1azFpSmdUcWpyaUZYVHZlRE5faG5XZjhudmIzWGtUR1FjaWFGd29R?oc=5",
+          "source": "Ticker News",
+          "summary": "",
+          "published": "2026-12-12T05:38:17+00:00"
+        },
+        {
           "title": "Bill Gates says more cyberattacks to come if lawmakers don't pass more AI regulation",
           "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxONnB4MldYSzUteDdOdzZfQVBaUVNCSkZyUlJpVmkzb25mbUhWOEdKNW1NUnU5RDcxSXUtV2hXRjZ4STdRcFdOTzRhWlJvalI0SkZFd3lkc2gtekMzSDhBYURoX0dkVWxGN3R4OF9CeDZuRnBrUlQxTTBmZ3BqcG16VjI5Wk1tUTUxNzEwNVNNbTJZQTdGMXJraF8zei1uYWc3VTVVOHZNQWsxTnhVSzZscDI1cHpvLWRiUXd0N2hpbThDSjd6cVE?oc=5",
           "source": "NBC News",
@@ -508,11 +676,18 @@
           "published": "2026-12-12T01:00:22+00:00"
         },
         {
-          "title": "Unions Back Frontier AI Freeze Letter to Schumer (Dec 2026)",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPb3Z3M2tPdGFEUVJzQkJrM1dJLWtlcnh0aTgtSzhzWEZXUXVmUDhkU0JRUmRXRG0xMUYyeGxhZ29TTl95NWlEdzBxcHRWTlNPcDIwRjNQcG1QLTlFc3FnZF9ueURtb2M4V2hEWGMwcHZzYVkyaUhvRF9jUDFmUDJuTEhrck9RNFl2eEc5djY2Q01pSUNTbE9qNFAyMA?oc=5",
-          "source": "explainx.ai",
+          "title": "Trump Orders Civilian Agencies to Use SI for Cybersecurity",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNcktCVk5VVkJiRnlxVVQ4bGtYbXFHbzJSa05BZG5iS3N4a19tY2diXzh2T2lQTV9ySDQzYzRHTWhyb1lJb2ltQWRXV0JYMmNqdlFDRG81aDhOTXdzcVN5UVJQNkVvVkVyMHpGSjRVdURTSGlFOFgzMG14T2c2ZWl6VTI0UWRvM28?oc=5",
+          "source": "Unite.AI",
           "summary": "",
-          "published": "2026-12-12T00:00:00+00:00"
+          "published": "2026-12-12T00:22:02+00:00"
+        },
+        {
+          "title": "'Safety needs to catch up': Microsoft president urges action on AI risks",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQS3hzUDZyTnBtQk1rMi14V1Z1WjhWNlpZVUt4WVFLYzJBeENqYzIyOUI0N3FQWDNLN1pCb0MzbGw0b3N5NDM3RUdrcHBvVVBHV2RPR2hpTXZKelFETEU1WXZXOTZRQVk2VWxrZlF6aGxCNVFvdnpoZTMzaG51UEx2T0VDLW5OaG1jWWo5ZkNwRlhkejhvWXNXQ1NKSFRGWjYtX29laXd3?oc=5",
+          "source": "PBS",
+          "summary": "",
+          "published": "2026-12-11T23:50:54+00:00"
         },
         {
           "title": "AI Policy Agenda for the 120th Congress: Affordability and Accountability",
@@ -564,221 +739,11 @@
           "published": "2026-12-11T22:59:32+00:00"
         },
         {
-          "title": "AI Buildout Pushes US Trade Deficit to Post-Tariff High",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOVXF0ZFNwUnM3SE93VEZqOXBPVTd2TGxzUWc0U3hSdldfQlNrb3RaelN0UlpNd2prMDlWa1NmSXMzNV9SbUpFaWF2R2N4dEt6WkJraXFzU0dWeGk4WENBakl4S3JjaVcyS1MzN2Q0QjY3MlJJMmZrWS15VU5Xcm5QTk5OVEVmSEhYWXdDVk10b0JXMzJDYVR2Z0J6YW9TMWI4VElmYw?oc=5",
-          "source": "Global Finance Magazine",
-          "summary": "",
-          "published": "2026-12-11T22:16:58+00:00"
-        },
-        {
-          "title": "Senator Gallego Urges Senate Select Committee on AI to Fast‑Track Regulation",
-          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBQSEZ6LTlMcVpnMDJMRUZpb3ZOb1U3N1U5dS1RalB1RDZwaVN6N0JNOTVqaTd5MzZsVDJvaDdtUHBYSl82c3FWVW5tNEtJN0twX29GWms4ZDZIaWZUeWYtdUxB?oc=5",
-          "source": "Forth.News",
-          "summary": "",
-          "published": "2026-12-11T22:00:09+00:00"
-        },
-        {
-          "title": "Could California Pull the Plug on AI? Gavin Newsom Signs New Executive Order",
-          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9XQ2VUR3RUTzZMYU9zZ3BScEMzdURPZ3gzdVViWTVtdWJWZHllZk1UODBtMDdLV0laTlc5S2lZcm9OWVBhemM3ZnEtX3l5Q01qbGtrbEEzeU9SY0ZCNkozYzBhcTltNjNkV0FvcnptMWN0VThnNXc?oc=5",
-          "source": "Independent Voter News",
-          "summary": "",
-          "published": "2026-12-11T21:47:08+00:00"
-        },
-        {
-          "title": "Senate Advances Bill to Let President Appoint Copyright Chief",
-          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNbk1LU0lGb0gzeVIzYTlWZm1wdFEzVExJcDFodldZemtIREJZeGlnZ3FTWTBvWFdreVpiRFFDVkl0eEI3eWsyaGd4ZUVkUTZPT24xbmpPWWpTZVlNa2xNWkljemNKOERGa20zXzU4cWpNTkdfcURBNlFjek13WVlIV1lXOGRpSlpfLUVR?oc=5",
-          "source": "Unite.AI",
-          "summary": "",
-          "published": "2026-12-11T21:47:03+00:00"
-        },
-        {
-          "title": "Know Your Clanker? The Emerging Contours of U.S. AI Regulation",
-          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE01VEFsVThfYVBERk1vVlFoUE9tZHVJeklwMlVyUkVremJfN2VmN3g5Y3pfdkdwQk1KWm1aWmlQZkNzMlJrYXF0YmJ1Njd5WUp6T2ktVDVOcVEzRTVQRHZTZ2xJQWx6Sng5QU9oSWhlbmFWUGF2LXc?oc=5",
-          "source": "Galaxy",
-          "summary": "",
-          "published": "2026-12-11T21:14:51+00:00"
-        },
-        {
-          "title": "NAAG’s 2027 Presidential Initiative Puts AI Front and Center for State AGs",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQR3FNY1FZbjV6R0puZnlsZFA3czhNWER3MVl1MnJzZkYteHo3X1JHamxrSWlRYnhnczZTSG9NSzBaY1ZUeGVNcl9qX2k3aTdkdklUNVA4NG14SE5kdGpQMEJXZ044VkxRVjFFd1Z0bWozcjFMdnE2OGJWclVtZDM4aFA2V2VYckNHU205MUFfX2dEUGVHakd2MXdscUZYOTMxSmtRRjc4RE9YZzZQSW5hMkEwSVEzc2JibXc?oc=5",
-          "source": "Regulatory Oversight",
-          "summary": "",
-          "published": "2026-12-11T20:56:02+00:00"
-        },
-        {
-          "title": "An 'old fool's' take on AI? This reader's letter is more clear-eyed than most",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPSDdqVXBacnV2cWdZVkZCWmhrWjVKOHlaczJEMHNIaU03bU9VaWxKT05teUd2T0xncGtTQi0zcEM2NHZLZzUxSHZLd09LeFlTYnNZdFFKZ3JHZ0lLUEJhMzZublFNUlFGNTVyQlFhUXlKcWIzOTV1RUJPWEhDNHcxWVJZVjlaRzdsM3NHd0NTUWgycV9QaWt6NmVfd0hKUkdUSGhxRw?oc=5",
-          "source": "Cleveland.com",
-          "summary": "",
-          "published": "2026-12-11T20:51:00+00:00"
-        },
-        {
-          "title": "California lawmakers return to Capitol with AI regulation, cost of living on agenda",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOcmN4QXVDQUZDaFJheHludmRVTzBGVDJieW9Ubjg5MmdMVFIyX0ZzVnh0eUp4cDFSaTI5QnZRd2xCQnFQT0pOMURzdTZGMm1TcFdHUzJtVWsycnNtT0dqWHNDZW1CUUh2YTQ1aWdaMzIzVHBfaTZrcjRqRnNiZTRqellPTGhLeFJ1Z2FZeTF5T2M?oc=5",
-          "source": "Yahoo",
-          "summary": "",
-          "published": "2026-12-11T20:17:18+00:00"
-        },
-        {
-          "title": "Gov. Newsom issues executive order to strengthen AI regulation, including emergency shutoff",
-          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOODZLbHRnSm5LektpVWhEZjc5QUhhZnF0cVQwWjlDRW9CWkhxVHBqZ251MjR6aFBGeC03RVpkS1NYYkg3VDlBQWZVVEVVeWNCN0xOVnZGTThkbnR1cTRJNWl6U0lnSzJOMHdXNXJ4Z0lJYTZKLV9BbWNvNHlHVFdsTFd0V3dURWJ3WEE?oc=5",
-          "source": "Yahoo",
-          "summary": "",
-          "published": "2026-12-11T20:05:03+00:00"
-        },
-        {
-          "title": "Julian Assange Issues ‘Killer AI’ Warning: What OpenAI, Anthropic Have Said",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNRE1FZDJVQW5STno3RklkMl9PaVpGUDU1Ul9YYWRXUkpkd2VlTXFIOVE5ZDU2WkVubXpZRzE4VlhfOUgtN1dTR0RQNVFPa3VhRHFsZVRZeFdjcTlRZE5GN2E4bzZTdk1Qc1ZlV0pkR3dyaTB5aGxHSjB0dVI0c3FibzloVUhnQjczZWpxX2ZYa19KNnpySE1qRW5tM29LQXpXWWxDZVhnZWs?oc=5",
-          "source": "Newsweek",
-          "summary": "",
-          "published": "2026-12-11T19:31:00+00:00"
-        },
-        {
-          "title": "FDA tech lead focuses on scalable internal solutions, AI post-market surveillance",
-          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQNUtEODE4TXdtYVVlOHVTSWNWOVNXcWhDTlJxWU5ibDd6SmhETkQwNHZ5OHp2VHRzbXJHSXlFX1lNay1kRFdIUlNobTVCYTZhcjljQW5LRXNRaDFDcHEtNzhjd2VDRTA3cHRObGZMUjRFWXpEa1ZVa3VaVF8tQUdINHFzSUVGT2ZOYTNlWDBKSzQ0T2o2UTFuVGtIamdVUmtaT0RVMHhORGJnVGxxSVJicHpvSGlVRHJ0dy1uYTNaVlJmZ1Y1N3NCYmEyU3hwUDFSWElIelBLRl8?oc=5",
-          "source": "Nextgov/FCW",
-          "summary": "",
-          "published": "2026-12-11T19:30:00+00:00"
-        },
-        {
-          "title": "Newsom AI order: shutoff guidance, RSI metrics",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMWVPVG1vZDN0LXlQRkNDdEtab0xwbGkyQVBTV3lTS2tnR1ZJbzJNY1c4VndtOVhEV201WktPaFA4eThuQXJFRFJBMEZsb2tuck9JTnE5T0FlYXlzOUxORl9OR3huQmQtSUI2Z09XWDNib1Vwd0tvcGlMTjVCWWdnSVVWYmxacEJMbXQ0ODFab0hOWW9nWlg2d1lnelRfZw?oc=5",
-          "source": "CASRAI",
-          "summary": "",
-          "published": "2026-12-11T19:29:45+00:00"
-        },
-        {
-          "title": "Newsom executive order prepares California for tougher AI safety rules",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQNmo1OGNqb3Y1QUxwRDJPX1RqdzN5LVozbHZoMi1aZ0RzZHFwV2RDaWdJQXE5WDEzMmFoR0hfcXJRU2htWjA0Vl9IeEJwc2xxemdCYk9ORmN2SVZza0ttWjBFUVhpWHlaTk1wTEg0ZzVxa2ZZT1RncXdYenZzeFJmaXE2cTJfNlhYc2Q1dVI4Q1E5Qll3SHd3UHZn?oc=5",
-          "source": "StateScoop",
-          "summary": "",
-          "published": "2026-12-11T19:16:09+00:00"
-        },
-        {
-          "title": "Digital Faces, Real Compliance: The Legal Landscape for AI Avatars and Virtual Influencers",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOT3c4bXRBNHBnMVBEMkZlUzlSMDRhbU5vU0o4MzlPXzh3aDJ6NnllT09rZnVkR1NiNWtUVk4zNHFWZXRkZ1Z6djg1OGxGMUdUU01kZmxrOTAycTNkcmpiVF82ZUtYRW1Nc2puYVJaT2NxZkpfWVhDUkdQTXV4SUZRQm4xazIzeWlCN29ubHRzSWtNekVMVWZxTmpiSkVVRlBNUlFabEVfcXJCYVlsYkN0QzFkWdIBuAFBVV95cUxPY3F5UDJ4OWxJYmdmenVVV3hDLW41a3IxSElfUGV2VmhxM1lyYnRrWHNyUGdUVjQ3d24tTjJ6a0FMRDZzNWpucm5fSHFMWGZWRksyR2lLbDJzYzhmY2syTURLRm9iODdia3NNSWhWa2FrdEFaeDRReDU1Vm1mb3htU2phS0lqU2REOEV2WS1BS0RHME5RRlJiWERyaW1NQmVHODhEZHhfbXc5VXFSQ001ZTFnYWF3ZEhP?oc=5",
-          "source": "The National Law Review",
-          "summary": "",
-          "published": "2026-12-11T19:10:40+00:00"
-        },
-        {
-          "title": "Study Signals Signs of Waning Consumer Contentment With AI",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPVm1TMFJaa3RFdTlEZWN3YVNLZnBiZHRRSDZsNWI0OGNDSzN5X1ZsNXpzTnVZQVRtTHkwRHVJcnlDTVVNLXRxWEpKMXlXOXJvSWotU0hlRzFvOWZ6TFN3MmdSQ3VtOVA4SzJscEc4dkxScndJbjREQU0yOWRXanVlbDk3VFkwS3ZJZXotWTBhdUlQLXhKSTZrNFBBZjdvT2h5U2RpNGRJNA?oc=5",
-          "source": "HomePage News",
-          "summary": "",
-          "published": "2026-12-11T18:59:57+00:00"
-        },
-        {
-          "title": "US Explores AI 'Soft Nationalization,' Hits Clearance Snag",
-          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPTEEteU1scng4bTRSMWktbktMa0k3VndETHBoa3JJZXZuaHpRUUU2Q0ZHa3U3dS14NkJzUHVVOWo1NGZoY2ZfS2ZQdkczYURsRzBtZjVtQmhFYzhnc0VzYk93d0M4bFhNU1VpNzRUR1U0MlZuLWFRSERJZHNpR2dvajg3N0ZtLVptM3c?oc=5",
+          "title": "Stopgap Bill Hands Trump Copyright Office Appointment Power",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPRmdMUHNKVnhGVEdUTmJVRXZheHdfV3BhNXpQRzJZMTRObHZGR1pPU0RtT01qVU5CdkFEbDg4R09IUWtNNUpmUEVXeGZNQkNENGxjYXBncHVMR3ZIdEdLVS01bFRuVngzejFuRkR3Y1hhMklCY2hfYTNpbjhtSHFxdlRrWDBtTXEwemZXZW9Xbw?oc=5",
           "source": "AI Weekly",
           "summary": "",
-          "published": "2026-12-11T18:40:15+00:00"
-        },
-        {
-          "title": "AI risks need checking before tech is deployed, not after | Letters",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNeW5vNExSd3hYejlSbHlHRklBRmRETm5DVmNzOFBSUFc2Zi0yWncyenQyTDJJaTN2N0RTNUhNYkpweXEzQlhfSDRva1pZZ1ExbVlaeHVsTFBuN1dHNWlqQzJ0SjlKcnlWMHpTUjhpRGFETUt0Q0huUTRmaXlwRXhjRHFNcGNDaXVQSVNwWFVnS0E5bGRZcjllNHIzTm1ZYzlRejVMTkNQbWNCdnM?oc=5",
-          "source": "The Guardian",
-          "summary": "",
-          "published": "2026-12-11T18:36:00+00:00"
-        },
-        {
-          "title": "Anthropic co-founder Tom Brown is giving kids a piece of the AI boom",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPc0pDWGN2NjVTejN6ZkdXbnlWRnNKUXBkRm9HV1JlSEFqMHBfOU9ONE5pX1pSUk1QZEc4X2RxdU4xTDB0VWRsUHZ6dEJHS1RCdnJpZHZadjZiYnV0amw1Snl0ZXBrdUxHQWowcU1YQ0gwY0xvYWVCNm92R1N0T1F1dWdGSkU0eGQ4SnJJakVvV1NWMDUzT3BpdldfLWRJVzI5eURNX1BB?oc=5",
-          "source": "TechCrunch",
-          "summary": "",
-          "published": "2026-12-11T18:35:40+00:00"
-        },
-        {
-          "title": "SEC’s recordkeeping rule meets the 21st century and the AI age",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNUzRPRkQ2NjFlUGZWZi1UZlBvWXA3TU9nSkhNX3hoNDd2NVhNT1VwVU9vVV8xaXJ5MWZCWWV3RjU3c2pDd3JSNWRSdWZ2RW92d1RpTHk4MXliVDBiVmhWWGdDQVhSY1hNNzFkVmdZb093aGNpMkp5dVVqRnRyU1l1c0JKcnpmZUdjaUVwNVZCbTNsRlhFY0NkYi1mbw?oc=5",
-          "source": "Alternatives Watch",
-          "summary": "",
-          "published": "2026-12-11T17:42:35+00:00"
-        },
-        {
-          "title": "Congress Weighs AI Rules With No Broad Federal Law in Place",
-          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBVOVJHMl8yQ1VPcVpwRmdzeVF5eUNTR0JCblFyZ0FhZFhiYjRmOHEtQmk4MTBqTzFmVUxKcFdKYXlWWlJ3aFZiSjA2OEZHWUVKNlk4cFltV3JhZXhWUGpjMGh3a2twcUN3QWMxT0tLMlc0MHA4X3ZkZUhkRXlxdw?oc=5",
-          "source": "Legis1",
-          "summary": "",
-          "published": "2026-12-11T17:20:09+00:00"
-        },
-        {
-          "title": "‘Something happening every week’: Bill Gates warns of cyberattack surge",
-          "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxQWkNJUlU2WUYyM0dCQVU5NGRMRGoyemxYZVJybjI3YjF4RzltTkpHSXMyN3pZVkYxdm5TSUZva25BcFoyRFpaN1JsZlJ5ajhsaE5LZnRkQ2lCSzNBRS1oZUJYX25vekRVYTgwamZqeDJvQml6ek9CQVNVUmpTRnVQZHhub2FNY2R4ZGxDQXZ5ZHVUc09NTVdSY3lkanM5S05TRC0yUW9TQUVUYmhKQWd1TlY2dVdxcDdQdW05NmVrQzlVczIxLUdhS3h0cDQ1MlNfOHdua2hTUUxSeUdwLXozSFZaMlg4cWc5VExUbE5TdDR3d2hVbkxaZjZXZERwLXFLZ1JTcmlDXzdBSndWMFhyelN3eUlyQi040gGfAkFVX3lxTFBGTDdNVnFyWG44TDBfX3lWZ0IyMXNRdGVSeUVYRFl4X1dGU1luc1VlczA4aHJmRnJpVkVYZzJjSFRKRWRxOWJJQkdKckpud3RtZ01UbEw3d2ZOVFNjbFl3bDJMdkRPS3BUVURrRjhfbHV0N0txaDkzLTE1b2h4LVpiZ1otTTI1SU03M2J4V3RvNVZ0WGNnM284bHFZWnlTc3QwbUNjV2hKQ0dYNGx3bWo1YzI5RnRPQmVOSExSRkY1QkRjdzc5aWtjcElOZG1CZk5jMVFpcWNLNWdLU2dXWGxFZGJyWUJGTm52bEtoMGl2UjFFUDBzSkowMkxTYVBjXzJXaHZDeS1LNnBKSVVKRVRrZmJsOVo4WDJVZEd2Umlj?oc=5",
-          "source": "The Indian Express",
-          "summary": "",
-          "published": "2026-12-11T17:15:59+00:00"
-        },
-        {
-          "title": "Annecy's Mifa AI Think Tank Report: What It Says, What We'd Ask",
-          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOQWp1dDdUM2pnQ25WYmVPSnFQSDNPT2x1LThkMlh6VWl1bU1vSC1EWXRmZEV0dmNqbFhEMnlZYVZ3R19wZXkySEFkZF85RjI2Y3R5dHVWZE8zRE1LYk85UWM4OXUwdmg2QXRScnFxanJmcE1yWlpnVWJ6dDVMWGhOLW5tNzVIdmxfTVRmRw?oc=5",
-          "source": "Animation World Network",
-          "summary": "",
-          "published": "2026-12-11T16:45:22+00:00"
-        },
-        {
-          "title": "The EU's AI Act Delay Is Not the Reprieve Developers Think It Is",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNQkd3Z0gwVWtHeE9BWk0wREFHOFRUeWQ3WWh1MnV0cGQ3VVdubUd3SXZ1NjNuMkwzalM3eVVfN0JuOU5yYktQYkprcDFUS09ZbmRreGNFcm1CWWpaMnNFbnVIUjZhcDR3Q3lVOEo5TmJ0T0lmSmhfSmdGR0ZPaWdpdURoX3hha1Z4VHA5dWdOQQ?oc=5",
-          "source": "HackerNoon",
-          "summary": "",
-          "published": "2026-12-11T16:22:02+00:00"
-        },
-        {
-          "title": "Virginia Gov. Spanberger Seeks Emergency Power to Restrict Dangerous AI Models",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQRXZ0alExRmw1QzBtdUtFWkVPaWFkUjVELW9TRVMzN3RSYzJwVW4wel9wbWdCcjUtUkdQVVNlNGNacVU3UEwwX1ByRG1Pc01oVzZKbUVRUXJ3Y3lSNlBXZXRGUGE2aXRENTRJeUg5cjRWRVotX19Qdkx4TFNwVGhmSnlEYTI2aURmcnVTRzlIdTF0Wk9sa3JuMUV1UDRTeXpEYmFEckNnQ3o2QUF1VHM5V053?oc=5",
-          "source": "PYMNTS.com",
-          "summary": "",
-          "published": "2026-12-11T16:16:57+00:00"
-        },
-        {
-          "title": "MHRA debuts draft guidance to streamline AI-enabled medical device regulation",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPQl9OZjFhU1ZwMUl5YzVFc2ZlcENpLXdnS0lad2pfaHItV2ZxMWpoc2F5RE5zckN6VVRvMEFBWXdZZ215WXc1ZWR0WEw2QUlIckxKbF9VbGFPdFRfTFNCbUtGTmowQlRUM2xQcGFGbGxab0lfUUlZTHVRSlJuUHAyV2pSZkZfNzFQb0hpWnIzUE1COGJuNk1RczJYVnZrTGZWWFpUVGk5cjlGRzMxREhpVQ?oc=5",
-          "source": "Medical Device Network",
-          "summary": "",
-          "published": "2026-12-11T16:09:35+00:00"
-        },
-        {
-          "title": "AI regulatory compliance developer Rematiq raises $23M for US expansion",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPTlM3ejVpSU5NWXZqOG82ZXIzNGtJNHl3WGROdlFLbDZOR05YNFhsdWw1dDdkMnJtbEtrMmFoM0QzTmVhSHVLZW1TV3VESzBtckhJUklmbkNaQnpQVmtnMHloSXJLYy1qQ1VvR2I1WWNWTjQ1TzdGdUFNNGt5TGZQUVhUQlIxZmRYZWo5V3dlanJGNTZib0pZajhoYUV3QTg?oc=5",
-          "source": "MassDevice",
-          "summary": "",
-          "published": "2026-12-11T15:37:49+00:00"
-        },
-        {
-          "title": "Ad of the Day: Parents speak the lines AI chatbots really said to kids in Seismic Foundation spot",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNR3hHQVFEaG9MdWJEZmhOalNWbXFINnVwZ0h6Ymh5cnpxR0JYdEJacnNnc2hBMmxwRjJjd1dPN0doZVY0WmxqbFYwVV94b182LUdFeHZQblBmTTdrZ0dXalhrQ3FOaEdQZmFoUDZBTWtHTmVCODFIRFYxQ0JONDNLQXM5MDY2bFpVMjRWdmRXSHJPNXRFQjNHakRGNzdOX0pHQkJOWkpKRHpCdw?oc=5",
-          "source": "The Drum",
-          "summary": "",
-          "published": "2026-12-11T15:31:18+00:00"
-        },
-        {
-          "title": "Draft paper on AI regulation: Govt body may gather ‘intel’, firms can’t blame AI’s ‘probabilistic nature’",
-          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPaHcyZDFURU1rSURkNTNiT2x2bnYzZHRHLXJURlFib1BnQnlkZE5GblphU2xzd2NvWng4V2RZSXdlTF91TGNoc2o3cFBtSFFtSFdWSy1DanNvc3RqSXNLalEyc3E4anE3ejAtbFVKZDZEcE5hX1NUSjBzNjE4T3lfRWN3R3REMHdINkx3UmFWODh6eWx1VWkxTUc3LUd3b2x6anlIMzRIdXZRd2NmazBKUU1PWk9DN2RIRTNpY25oN0pmb05rcFVCMnRHcFBJTmZ0dmpGOUF2NThIQm_SAeABQVVfeXFMTktTZnl6dFBySFdsUWxDdDVKODZYS0o4eVhYLWE2VHluMHhnS21OQV9lRG5tWFZzWGJ5Q1ZMbU5yLXJCZjVRWXlGM1lnOTFaS0ZzY3dzRW0ybk4xVmVTSkFpd0EzOUdKeE5fSF90eFhLbTd2X0ctQ01kUGVOSVZPV0ZHT191SnZxaFF1R2JFZmdSWUhwNmVrOFFrbWxpR3pmeHlpZlc2SlpkS04tT1hPX0MwMDJzemREdW5Ga19fZGxPWFl1dDg3RklFSzJKUFhVc1U5MUVqVFZrTHVlMk9hR1k?oc=5",
-          "source": "ThePrint",
-          "summary": "",
-          "published": "2026-12-11T15:09:45+00:00"
-        },
-        {
-          "title": "California’s new AI bills have federal implications",
-          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOV21xVU1mdUNYZV82RzhiMERna2R0UE9JTWxmdkdNMU9xejk5aXZyVkZkVExUanVXNTZXaDRTbHZTOENFYmMzb3FpUWtKTGpoZ20wNkZPRnRYRGdNQkM1Y3prbXBXZ2JFMk84aFBGOVF3WnliQXdLZHctODRGeXhSRjhKOExKLUpLSWFlX1lKUEt2UjRfamo0QnBKX3JlbnpzZ1dwZUt1RFhRVGtmdzZ5MkRKNm5LX0U1R0VWZWdB?oc=5",
-          "source": "Transformer | Substack",
-          "summary": "",
-          "published": "2026-12-11T15:02:15+00:00"
-        },
-        {
-          "title": "Newsom Races Clock on AI Kill-Switch Rules as California Braces for AI-Driven Cyber Threats",
-          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5xV2lPenV0bXNtOHkwcUhGSWRJY282NE5jMWxGVWl4ZFVMQnlHM09xZmc2OWFzSHItV2NlVnRyRzduS1VmVnlibFdmbFZOTV9FSGNzZ2RPX2RkOHZnT1pDT0ltQS1QWWVwR1k5NDI5QTNJQzR4X1E?oc=5",
-          "source": "BigGo Finance",
-          "summary": "",
-          "published": "2026-12-11T14:35:00+00:00"
-        },
-        {
-          "title": "Opinion: The missing layer of AI infrastructure",
-          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPZEN5WGIyYmhOb3lGaGdZekFobHNHR0xyN25DTnJTbE9nN1ltX05LYnMxLWx2MXNZc2xmRDBtTmwtRS15Q2RHa3c0SHJKMmNhYXR1b2g2TmlCMzlpSWluYTQ1djAzUlcyVlJLRkdnTlhxcmhXZnRyeWNlZmpzWUhkZ0NWQk5pdw?oc=5",
-          "source": "Fierce Network",
-          "summary": "",
-          "published": "2026-12-11T14:30:00+00:00"
+          "published": "2026-12-11T22:58:29+00:00"
         }
       ]
     }
