@@ -5,32 +5,53 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Reliable News Bites</title>
   <meta name="description" content="Daily headlines from trusted sources, refreshed every morning.">
+  <meta name="color-scheme" content="light dark">
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📰</text></svg>">
+  <script>
+    // Apply the saved theme before first paint so the page doesn't flash.
+    try { const t = localStorage.getItem("theme"); if (t === "light" || t === "dark") document.documentElement.dataset.theme = t; } catch {}
+  </script>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
+  <a class="skip" href="#content">Skip to stories</a>
+
   <header class="masthead">
     <div class="wrap">
-      <h1>Reliable News Bites</h1>
-      <p class="meta" id="updated">Loading today's headlines…</p>
+      <div class="dateline">
+        <span id="today">&nbsp;</span>
+        <span class="dateline-mid">Daily edition</span>
+        <span id="updated">Loading…</span>
+      </div>
+      <h1><a href="#front">Reliable News Bites</a></h1>
+      <p class="tagline">Headlines from trusted publishers, gathered every morning. No ads, no tracking, no algorithm.</p>
     </div>
   </header>
 
-  <nav class="toolbar" aria-label="Categories">
+  <nav class="toolbar" aria-label="Sections">
     <div class="wrap toolbar-inner">
       <div class="tabs" id="tabs" role="tablist"></div>
-      <input type="search" id="search" placeholder="Filter headlines…" aria-label="Filter headlines">
+      <div class="tools">
+        <label class="search">
+          <span class="visually-hidden">Filter headlines</span>
+          <input type="search" id="search" placeholder="Filter headlines" autocomplete="off">
+          <kbd aria-hidden="true">/</kbd>
+        </label>
+        <button type="button" class="theme" id="theme" aria-label="Color theme"></button>
+      </div>
     </div>
   </nav>
 
-  <main class="wrap">
+  <main class="wrap" id="content" tabindex="-1">
     <p class="notice" id="notice" hidden></p>
-    <ol class="stories" id="stories" aria-live="polite"></ol>
-    <p class="empty" id="empty" hidden>No stories match.</p>
+    <div id="view" aria-live="polite"></div>
   </main>
 
-  <footer class="wrap footer">
-    Headlines and summaries link to the original publishers. Updated daily from public RSS feeds.
+  <footer class="footer">
+    <div class="wrap">
+      <p>Every headline links to the original publisher. Summaries come from the publishers' own RSS feeds, refreshed once a day.</p>
+      <p id="sources"></p>
+    </div>
   </footer>
 
   <script src="app.js"></script>
