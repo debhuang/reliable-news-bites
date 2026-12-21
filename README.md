@@ -28,11 +28,21 @@ Your site will be at `https://<your-username>.github.io/reliable-news-bites/`.
 
 If the workflow fails to push, go to **Settings → Actions → General → Workflow permissions** and choose *Read and write permissions*.
 
+## Use it as a phone app
+
+The site can be installed on a phone's home screen and opens full screen like an app, with its own icon.
+
+- **iPhone (Safari):** Share → **Add to Home Screen**
+- **Android (Chrome):** ⋮ menu → **Add to Home screen** or **Install app**
+
+It saves the last edition you opened, so you can read it offline, and it checks for new headlines when you come back to it. That offline support lives in `docs/sw.js`. The app's name and icon are set in `docs/manifest.webmanifest` and `docs/icons/`.
+
 ## Customizing
 
 - **Add a topic:** add a category to `feeds.json`. Any topic works with a Google News search feed:
   `https://news.google.com/rss/search?q=YOUR+TOPIC+when:2d&hl=en-US&gl=US&ceid=US:en`
 - **Change the time:** edit the `cron` line in the workflow. It's in UTC: `0 12 * * *` is 7 AM New York in winter and 8 AM in summer.
+- **Changing the design:** after editing `docs/style.css` or `docs/app.js`, bump the `?v=` number on their links in `docs/index.html`. Otherwise browsers can keep the old files for up to 10 minutes and show a broken mix of old and new.
 - **Tune the limits:** `MAX_AGE_HOURS`, `MAX_PER_CATEGORY` and `MAX_PER_SOURCE` are at the top of `scripts/fetch_news.py`.
 
 ## Run it locally
