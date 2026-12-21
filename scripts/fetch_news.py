@@ -33,6 +33,8 @@ SUMMARY_CHARS = 280
 TRACKING_PARAMS = re.compile(r"^(utm_|fbclid$|gclid$|mc_|ref$|cmpid$)", re.I)
 TAG_RE = re.compile(r"<[^>]+>")
 SPACE_RE = re.compile(r"\s+")
+HN_BOILERPLATE_RE = re.compile(r"\b(?:Article URL|Comments URL):")
+BARE_URL_RE = re.compile(r"(?:See also\s+)?https?://\S+")
 
 
 def fetch_feed(url: str) -> bytes:
@@ -97,8 +99,11 @@ def parse_entries(feed_name: str, data: bytes) -> list[dict]:
                     title = title[: -len(suffix)]
             summary = ""
 
-        # Hacker News feeds only carry "Article URL / Comments URL" boilerplate.
-        if summary.startswith("Article URL:"):
+        # Hacker News feeds append "Article URL / Comments URL / Points" boilerplate,
+        # sometimes after the text of the post. Keep only the post text, and drop it
+        # if what's left is just a bare link.
+        summary = HN_BOILERPLATE_RE.split(summary, maxsplit=1)[0].strip()
+        if BARE_URL_RE.fullmatch(summary):
             summary = ""
 
         if summary and title_key(summary).startswith(title_key(title)):
