@@ -28,6 +28,15 @@ Your site will be at `https://<your-username>.github.io/reliable-news-bites/`.
 
 If the workflow fails to push, go to **Settings → Actions → General → Workflow permissions** and choose *Read and write permissions*.
 
+## Use it as a phone app
+
+The site can be installed on a phone's home screen and opens full screen like an app, with its own icon.
+
+- **iPhone (Safari):** Share → **Add to Home Screen**
+- **Android (Chrome):** ⋮ menu → **Add to Home screen** or **Install app**
+
+It saves the last edition you opened, so you can read it offline, and it checks for new headlines when you come back to it. That offline support lives in `docs/sw.js`. The app's name and icon are set in `docs/manifest.webmanifest` and `docs/icons/`.
+
 ## Customizing
 
 - **Add a topic:** add a category to `feeds.json`. Any topic works with a Google News search feed:

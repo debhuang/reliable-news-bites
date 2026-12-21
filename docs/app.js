@@ -190,34 +190,60 @@
   // ---------- boot ----------
   els.today.textContent = new Date().toLocaleDateString(undefined, { weekday: "long", month: "long", day: "numeric", year: "numeric" });
 
-  async function load() {
+  let lastFetch = 0;
+
+  function showNotice() {
+    const generated = new Date(data.generated_at);
+    let msg = "";
+    if (!navigator.onLine) {
+      msg = "You're offline. Showing the last edition saved on this device.";
+    } else if (hoursAgo(data.generated_at) > 36) {
+      msg = `These headlines are from ${generated.toLocaleDateString(undefined, { weekday: "long", month: "long", day: "numeric" })}. Today's update hasn't run yet.`;
+    } else if (data.failed_feeds?.length) {
+      msg = `Couldn't reach today: ${data.failed_feeds.join(", ")}.`;
+    }
+    els.notice.textContent = msg;
+    els.notice.hidden = !msg;
+  }
+
+  // first: initial page load. Later calls refresh in place and keep your section and search.
+  async function load({ first = false } = {}) {
     try {
       const res = await fetch(`news.json?t=${Date.now()}`, { cache: "no-store" });
       if (!res.ok) throw new Error(res.status);
       data = await res.json();
+      lastFetch = Date.now();
     } catch {
+      if (!first) return; // keep showing what's on screen
       els.updated.textContent = "Couldn't load";
       els.view.replaceChildren(el("p", { class: "empty", text: "Couldn't load today's headlines. Try refreshing in a minute." }));
       return;
     }
 
-    const generated = new Date(data.generated_at);
     els.updated.textContent = `Updated ${timeAgo(data.generated_at)}`;
-    els.updated.title = generated.toLocaleString();
-    if (hoursAgo(data.generated_at) > 36) {
-      els.notice.textContent = `These headlines are from ${generated.toLocaleDateString(undefined, { weekday: "long", month: "long", day: "numeric" })}. Today's update hasn't run yet.`;
-      els.notice.hidden = false;
-    } else if (data.failed_feeds?.length) {
-      els.notice.textContent = `Couldn't reach today: ${data.failed_feeds.join(", ")}.`;
-      els.notice.hidden = false;
-    }
+    els.updated.title = new Date(data.generated_at).toLocaleString();
+    showNotice();
 
     const sources = [...new Set(data.categories.flatMap((c) => c.stories.map((s) => s.source)))].sort();
     els.sources.textContent = sources.length ? `Today's edition draws on ${sources.length} publisher${sources.length > 1 ? "s" : ""}.` : "";
     els.sources.title = sources.join(", ");
 
-    const initial = location.hash.slice(1) || store.get("tab") || FRONT;
-    go(initial, { scroll: false });
+    if (first) go(location.hash.slice(1) || store.get("tab") || FRONT, { scroll: false });
+    else { renderTabs(); render(); }
+  }
+
+  // An app on a phone's home screen stays open for days; check for a new edition when it comes back.
+  document.addEventListener("visibilitychange", () => {
+    if (document.visibilityState !== "visible") return;
+    els.today.textContent = new Date().toLocaleDateString(undefined, { weekday: "long", month: "long", day: "numeric", year: "numeric" });
+    if (Date.now() - lastFetch > 10 * 60 * 1000) load();
+    else if (data) els.updated.textContent = `Updated ${timeAgo(data.generated_at)}`;
+  });
+  window.addEventListener("online", () => load());
+  window.addEventListener("offline", () => data && showNotice());
+
+  if ("serviceWorker" in navigator) {
+    window.addEventListener("load", () => navigator.serviceWorker.register("sw.js").catch(() => { /* offline mode is optional */ }));
   }
 
   els.search.addEventListener("input", () => data && render());
@@ -230,5 +256,5 @@
     }
   });
 
-  load();
+  load({ first: true });
 })();

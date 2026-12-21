@@ -279,3 +279,11 @@ main:focus { outline: none; }
 @media (prefers-reduced-motion: no-preference) {
   .headline a, .tab, .theme { transition: color .15s, border-color .15s; }
 }
+
+/* ---------- Installed app (home screen) ---------- */
+button, .tab, a { -webkit-tap-highlight-color: transparent; touch-action: manipulation; }
+
+@media (display-mode: standalone) {
+  .masthead { padding-top: 10px; }
+  .footer { padding-bottom: calc(48px + env(safe-area-inset-bottom)); }
+}
