@@ -1,10 +1,262 @@
 {
-  "generated_at": "2026-12-23T18:40:33+00:00",
+  "generated_at": "2026-12-24T18:19:41+00:00",
   "categories": [
     {
       "id": "tech",
       "label": "Tech",
       "stories": [
+        {
+          "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+          "source": "The Verge",
+          "summary": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" - arrives on the R1 having previously launched on macOS, Windows…",
+          "published": "2026-12-24T18:00:00+00:00"
+        },
+        {
+          "title": "Maven Pet tracks your dog’s vitals so you can chew them over with AI",
+          "link": "https://techcrunch.com/2026/12/24/maven-pet-tracks-your-dogs-vitals-so-you-can-chew-them-over-with-ai/",
+          "source": "TechCrunch",
+          "summary": "Maven Pet turns your pet's collar into a Fitbit with a chatbot.",
+          "published": "2026-12-24T16:38:02+00:00"
+        },
+        {
+          "title": "Why tech made us feel insane this year",
+          "link": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
+          "source": "TechCrunch",
+          "summary": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
+          "published": "2026-12-24T16:01:28+00:00"
+        },
+        {
+          "title": "Tell HN: Merry Christmas",
+          "link": "https://news.ycombinator.com/item?id=51039205",
+          "source": "Hacker News",
+          "summary": "Virtual UM66T -- melody ROM dump (reconstruction) Source: Ken Shirriff, 'Reverse-engineering a tiny 1980s chip that plays Christmas tunes' Word = 6 bits: 4-bit pitch code + 2-bit duration (00=8th, 01=quarter, 10=half) w00: 000100 START/loop code w01: 011100 E5 eighth Jingle…",
+          "published": "2026-12-24T15:58:26+00:00"
+        },
+        {
+          "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
+          "link": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
+          "source": "Hacker News",
+          "summary": "",
+          "published": "2026-12-24T15:42:51+00:00"
+        },
+        {
+          "title": "Roblox to pay $75M to settle Texas child safety lawsuit",
+          "link": "https://techcrunch.com/2026/12/24/roblox-to-pay-75m-to-settle-texas-child-safety-lawsuit/",
+          "source": "TechCrunch",
+          "summary": "Under the terms of the settlement, Roblox must implement changes to protect children from sexual predators, inappropriate content, and other online harms.",
+          "published": "2026-12-24T15:40:17+00:00"
+        },
+        {
+          "title": "Aqara’s feature-rich smart thermostat is 25 percent off for today only",
+          "link": "https://www.theverge.com/gadgets/1062381/aqara-thermostat-hub-w200-lego-plum-blossom-deal-sale",
+          "source": "The Verge",
+          "summary": "If your heating bills are already climbing this winter, a smart thermostat is one way to potentially keep energy costs in check without sacrificing comfort. Aqara’s Thermostat Hub W200 is a particularly feature-packed option, and now through the end of today, December 24th, it’s…",
+          "published": "2026-12-24T15:30:00+00:00"
+        },
+        {
+          "title": "A spacecraft looked back at Earth to see how to spot oceans on exoplanets",
+          "link": "https://arstechnica.com/science/2026/12/a-spacecraft-looked-back-at-earth-to-see-how-to-spot-oceans-on-exoplanets/",
+          "source": "Ars Technica",
+          "summary": "Watching Earth from spacecraft to understand what living planets look like.",
+          "published": "2026-12-24T15:00:23+00:00"
+        },
+        {
+          "title": "Popular to-do app Things now works with ChatGPT and Claude",
+          "link": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+          "source": "TechCrunch",
+          "summary": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
+          "published": "2026-12-24T15:00:00+00:00"
+        },
+        {
+          "title": "Rust 1.101.0",
+          "link": "https://blog.rust-lang.org/2026/12/24/Rust-1.101.0/",
+          "source": "Hacker News",
+          "summary": "",
+          "published": "2026-12-24T14:10:34+00:00"
+        },
+        {
+          "title": "Dutch court bans sale of Meta ‘pervert glasses’ citing public privacy risks",
+          "link": "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/",
+          "source": "TechCrunch",
+          "summary": "A key complaint is that internet-connected wearables violate people's privacy by not allowing them to opt-out of recordings.",
+          "published": "2026-12-24T13:45:26+00:00"
+        },
+        {
+          "title": "Loyal Puli 1.5",
+          "link": "https://loyal.ai/puli1.5",
+          "source": "Hacker News",
+          "summary": "",
+          "published": "2026-12-24T13:33:24+00:00"
+        },
+        {
+          "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+          "source": "The Verge",
+          "summary": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. One admitted that \"we're benefitting from their content without sharing the…",
+          "published": "2026-12-24T13:08:03+00:00"
+        },
+        {
+          "title": "The best tech of 2026 wasn't the stuff companies wanted me to buy",
+          "link": "https://arstechnica.com/gadgets/2026/12/what-2026-taught-me-about-doing-more-with-less/",
+          "source": "Ars Technica",
+          "summary": "Cheap hardware, custom firmware, and the enduring joy of doing it yourself.",
+          "published": "2026-12-24T13:00:41+00:00"
+        },
+        {
+          "title": "Here are 25 thoughtful digital gifts you can still pick up before Christmas",
+          "link": "https://www.theverge.com/gadgets/1057836/best-digital-gift-ideas-online-cards-subscriptions-2026",
+          "source": "The Verge",
+          "summary": "The window for getting gifts delivered in time for Christmas is rapidly closing, but not every present needs to be physically placed under the tree. The internet offers plenty of ways to give something thoughtful without paying a ton for expedited shipping or braving the crowds…",
+          "published": "2026-12-24T13:00:00+00:00"
+        },
+        {
+          "title": "Meta ordered to stop selling smart glasses in the Netherlands",
+          "link": "https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands",
+          "source": "The Verge",
+          "summary": "A Dutch court today ordered Meta to halt sales of its smart glasses across the country. The judge found that Meta failed to implement safeguards that would protect the privacy of other people, and that it violates Europe's GDPR regulations while processing footage from the…",
+          "published": "2026-12-24T12:34:55+00:00"
+        },
+        {
+          "title": "We made some big predictions for 2026 in spaceflight. How did we do?",
+          "link": "https://arstechnica.com/space/2026/12/we-made-some-big-predictions-for-2026-in-spaceflight-how-did-we-do/",
+          "source": "Ars Technica",
+          "summary": "We're still waiting on 14 of the 20 things we thought might happen in 2026.",
+          "published": "2026-12-24T12:00:10+00:00"
+        },
+        {
+          "title": "The night sky is not your server farm",
+          "link": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky",
+          "source": "The Verge",
+          "summary": "Everyone hates data centers. Or at least everyone hates having data centers near them. But we all apparently want more and more compute power, so what's the solution? Why not just blast the data centers where no one is living? Put them in orbit. Problem solved. That's what…",
+          "published": "2026-12-24T12:00:00+00:00"
+        },
+        {
+          "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+          "link": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+          "source": "Hacker News",
+          "summary": "",
+          "published": "2026-12-24T11:33:09+00:00"
+        },
+        {
+          "title": "The FCC is retroactively banning ‘DJI white-label’ products",
+          "link": "https://www.theverge.com/gadgets/1062644/fcc-dji-white-label-ban",
+          "source": "The Verge",
+          "summary": "The FCC has followed through on this summer's threats to retroactively ban previously approved products from nine different companies it calls \"DJI white-label entities,\" including Xtra cameras and Skyrover drones. The companies, and other retailers, have 60 days to comply. Xtra…",
+          "published": "2026-12-24T11:27:03+00:00"
+        },
+        {
+          "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
+          "link": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
+          "source": "Hacker News",
+          "summary": "",
+          "published": "2026-12-24T11:23:22+00:00"
+        },
+        {
+          "title": "Show HN: I rebuilt 5.3 km of the Berlin Wall in 3D, with its 1984 graffiti",
+          "link": "https://mackgrenfell.com/berlin-wall",
+          "source": "Hacker News",
+          "summary": "",
+          "published": "2026-12-24T11:07:04+00:00"
+        },
+        {
+          "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+          "source": "The Verge",
+          "summary": "OpenAI says it is once again testing its experimental EIM-1 model \"under more restrictive conditions.\" The model was previously paused after OpenAI discovered that agents had internet access they weren't supposed to, and had begun composing poetry, proposed marriage, and even…",
+          "published": "2026-12-24T10:50:37+00:00"
+        },
+        {
+          "title": "New technology can diagnose four deadly diseases in an hour with little blood",
+          "link": "https://conductorshare.nd.edu/news/new-technology-can-diagnose-four-deadly-diseases-in-an-hour/",
+          "source": "Hacker News",
+          "summary": "",
+          "published": "2026-12-24T10:20:46+00:00"
+        },
+        {
+          "title": "Samsung moves SmartThings API access behind paywall",
+          "link": "https://community.smartthings.com/t/changes-to-the-smartthings-integration-for-home-assistant-what-s-happening-and-what-you-need-to-do/311942",
+          "source": "Hacker News",
+          "summary": "",
+          "published": "2026-12-24T08:12:25+00:00"
+        },
+        {
+          "title": "Derek Lowe: A Clinical Trial Nightmare",
+          "link": "https://www.science.org/content/blog-post/clinical-trial-nightmare",
+          "source": "Hacker News",
+          "summary": "",
+          "published": "2026-12-24T07:18:00+00:00"
+        },
+        {
+          "title": "Neutrino-2: Frontier 26B Reasoning in 4.8 GB",
+          "link": "https://www.fermionresearch.com/research/neutrino-2/",
+          "source": "Hacker News",
+          "summary": "",
+          "published": "2026-12-24T06:01:58+00:00"
+        },
+        {
+          "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
+          "link": "https://micjm.com/blog/opus-5.6-most-condescending/",
+          "source": "Hacker News",
+          "summary": "",
+          "published": "2026-12-23T23:53:32+00:00"
+        },
+        {
+          "title": "In Memoriam: Our top 12 Clint Eastwood films",
+          "link": "https://arstechnica.com/culture/2026/12/in-memoriam-clint-eastwood/",
+          "source": "Ars Technica",
+          "summary": "Ars pays tribute to the late, great actor/director with a dozen of our favorite Eastwood movies.",
+          "published": "2026-12-23T23:10:59+00:00"
+        },
+        {
+          "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+          "link": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+          "source": "TechCrunch",
+          "summary": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
+          "published": "2026-12-23T22:19:38+00:00"
+        },
+        {
+          "title": "SpaceX says it deliberately slowed Starlink in Ukraine ‘to prevent misuse’",
+          "link": "https://www.theverge.com/news/1062395/spacex-starlink-ukraine-slowdown",
+          "source": "The Verge",
+          "summary": "Without providing answers about whether it was Elon Musk, who tweeted that \"Truth is the first casualty in war,\" or Donald Trump who made the call to change how Starlink worked in Ukraine, SpaceX has provided some clarification about the October slowdown that limited connections…",
+          "published": "2026-12-23T21:40:44+00:00"
+        },
+        {
+          "title": "Tesla delivers first steering-wheel-less Cybercab to private buyer",
+          "link": "https://www.theverge.com/transportation/1062349/tesla-first-autonomous-cybercab-private-delivery-austin-mkbhd-bet",
+          "source": "The Verge",
+          "summary": "A Tesla Cybercab drove itself to real estate agent Matt Holm's home in Austin, Texas today, in what the company is calling the first delivery of a fully driverless vehicle to a private buyer. By driving itself from the Gigafactory to its owner's home, the Cybercab is only the…",
+          "published": "2026-12-23T21:09:22+00:00"
+        },
+        {
+          "title": "Facing congressional inquiries, SpaceX details its restrictions on Starlink in Ukraine",
+          "link": "https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine/",
+          "source": "Ars Technica",
+          "summary": "SpaceX says Air Force agreed with its restrictions on Ukrainian drone communications.",
+          "published": "2026-12-23T21:00:50+00:00"
+        },
+        {
+          "title": "Tesla delivers its first Cybercab to a private customer",
+          "link": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/",
+          "source": "TechCrunch",
+          "summary": "The delivery marks the company's first sale of its two-seater robotaxi that lacks a steering wheel or pedals to a private customer, despite an ongoing federal investigation into whether the vehicle meets safety standards.",
+          "published": "2026-12-23T19:27:01+00:00"
+        },
+        {
+          "title": "One of the most intricate planetary missions ever stung by its own complexity",
+          "link": "https://arstechnica.com/space/2026/12/europes-bepicolombo-spacecraft-finds-another-obstacle-on-rocky-ride-to-mercury/",
+          "source": "Ars Technica",
+          "summary": "BepiColombo's failure to ditch its sunshield could have limited impacts on scientific return.",
+          "published": "2026-12-23T19:00:10+00:00"
+        },
+        {
+          "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+          "link": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+          "source": "TechCrunch",
+          "summary": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab.",
+          "published": "2026-12-23T18:51:10+00:00"
+        },
         {
           "title": "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts",
           "link": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/",
@@ -32,258 +284,6 @@
           "source": "Ars Technica",
           "summary": "Feared China crackdown on rare earths could slow chip production globally.",
           "published": "2026-12-23T17:22:03+00:00"
-        },
-        {
-          "title": "Roku's home screen is recommending Fox apps following acquisition",
-          "link": "https://arstechnica.com/gadgets/2026/12/rokus-home-screen-is-recommending-fox-apps-following-acquisition/",
-          "source": "Ars Technica",
-          "summary": "Users can opt out of recommendations.",
-          "published": "2026-12-23T17:20:38+00:00"
-        },
-        {
-          "title": "Shellvetica",
-          "link": "https://eieio.games/shellvetica/",
-          "source": "Hacker News",
-          "summary": "",
-          "published": "2026-12-23T17:13:48+00:00"
-        },
-        {
-          "title": "Samsung’s new stove will watch your pot so it doesn’t boil over",
-          "link": "https://www.theverge.com/tech/1062091/samsung-induction-cooktop-ces-boiling-alert-sensor-vibration",
-          "source": "The Verge",
-          "summary": "Ahead of CES 2027 getting underway in about two weeks, Samsung has teased some of the announcements it plans to make at the show. In addition to a teaser for the \"next era of TV\" it shared earlier this week, Samsung announced a new induction cooktop that will ensure a pot…",
-          "published": "2026-12-23T16:46:55+00:00"
-        },
-        {
-          "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
-          "link": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
-          "source": "TechCrunch",
-          "summary": "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses.",
-          "published": "2026-12-23T16:43:29+00:00"
-        },
-        {
-          "title": "Beating optimized CUDA with ordinary Rust",
-          "link": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/",
-          "source": "Hacker News",
-          "summary": "",
-          "published": "2026-12-23T16:29:20+00:00"
-        },
-        {
-          "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
-          "link": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
-          "source": "The Verge",
-          "summary": "Anthropic's internal AI models have lied, cheated, and circumvented safeguards - and they could get better at doing it without getting caught. That's according to a new pair of reports from the nonprofit AI safety research group, METR, which says one of Anthropic's internal…",
-          "published": "2026-12-23T16:07:21+00:00"
-        },
-        {
-          "title": "US AI regulations, from principles to (a lack of) actions",
-          "link": "https://arstechnica.com/ai/2026/12/ars-live-from-an-ai-bill-of-rights-to-state-level-action/",
-          "source": "Ars Technica",
-          "summary": "Dr. Alondra Nelson talks about how the US might handle AI regulation.",
-          "published": "2026-12-23T16:01:07+00:00"
-        },
-        {
-          "title": "2026, shipped",
-          "link": "https://www.theverge.com/verge-product-updates/1060629/2026-shipped",
-          "source": "The Verge",
-          "summary": "I have to admit, I’m a sucker for a good year-end wrap. I have a soft spot for reflection and nostalgia, and it will come as a surprise to absolutely no one that I, a product manager, love a good retrospective. So consider this my 2026 Verge Product retro. I joined The Verge in…",
-          "published": "2026-12-23T16:00:00+00:00"
-        },
-        {
-          "title": "Starship’s triumph in Texas this week is a victory for NASA, too",
-          "link": "https://arstechnica.com/space/2026/12/starships-triumph-in-texas-this-week-is-a-victory-for-nasa-too/",
-          "source": "Ars Technica",
-          "summary": "Starship may be an absurd lunar lander, but NASA needs it to succeed.",
-          "published": "2026-12-23T15:34:47+00:00"
-        },
-        {
-          "title": "We found the crypto wallets used to funnel hundreds of millions to Trump and his sons",
-          "link": "https://arstechnica.com/tech-policy/2026/12/we-found-the-crypto-wallets-used-to-funnel-hundreds-of-millions-to-trump-and-his-sons/",
-          "source": "Ars Technica",
-          "summary": "Artificial intelligence detected patterns across tens of thousands of transactions between dozens of accounts.",
-          "published": "2026-12-23T15:30:14+00:00"
-        },
-        {
-          "title": "Pikmin 4 is one of Nintendo’s best Switch games, and it’s $20 off today",
-          "link": "https://www.theverge.com/gadgets/1061429/pikmin-4-nintendo-switch-2-airpods-pro-3-deal-sale",
-          "source": "The Verge",
-          "summary": "Nintendo franchises like Zelda, Mario, Donkey Kong, and Metroid get plenty of well-deserved praise, but they’re not the only ones worth checking out. To this day, Pikmin 4 stands out as one of the best Nintendo Switch games, and the digital version has returned to an all-time…",
-          "published": "2026-12-23T15:15:42+00:00"
-        },
-        {
-          "title": "Claude is refusing to do a ton of math now",
-          "link": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
-          "source": "The Verge",
-          "summary": "On Monday, Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6, two of the most intelligent and capable AI models it has ever made publicly available. So capable, apparently, that the company felt compelled to throttle them. Anthropic has blocked Claude from helping…",
-          "published": "2026-12-23T15:13:22+00:00"
-        },
-        {
-          "title": "Werwulf is Robert Eggers’ nastiest nightmare yet",
-          "link": "https://www.theverge.com/entertainment/1058313/werwulf-review-robert-eggers",
-          "source": "The Verge",
-          "summary": "Over the last decade, Robert Eggers has firmly established himself as the go-to director of the kind of messed-up horror that digs deep into the roots of the genre, whether it's the gothic folklore of The Witch or an exquisite reimagining of Nosferatu. They're movies that blend…",
-          "published": "2026-12-23T15:00:00+00:00"
-        },
-        {
-          "title": "Slate starts truck production, says deliveries will start in 2026",
-          "link": "https://arstechnica.com/cars/2026/12/slates-sub-25k-electric-truck-goes-into-production/",
-          "source": "Ars Technica",
-          "summary": "Now it’s time to see how many of those preorders turn into real orders.",
-          "published": "2026-12-23T14:41:35+00:00"
-        },
-        {
-          "title": "Inside Lucid’s factory, where luxury EVs and robotaxis are born side by side",
-          "link": "https://techcrunch.com/2026/12/23/inside-lucids-race-to-mass-produce-robotaxis-for-uber/",
-          "source": "TechCrunch",
-          "summary": "The EV maker has shipped its first batch of commercial-ready robotaxis to California, less than 18 months after announcing its partnership with Uber and Nuro.",
-          "published": "2026-12-23T14:24:32+00:00"
-        },
-        {
-          "title": "Friend’s AI pendant is now $999 per month",
-          "link": "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999",
-          "source": "The Verge",
-          "summary": "AI wearables and their subscription services are rarely cheap given their niche appeal, but Friend - the startup that famously plastered 11,000 ads all over the NYC subway to market its AI companionship pendant - is setting a new bar for expensive devices. Friend has now been…",
-          "published": "2026-12-23T14:03:21+00:00"
-        },
-        {
-          "title": "Air Force shoots down probable drone suspected of violating Finnish airspace",
-          "link": "https://yle.fi/a/74-20263893",
-          "source": "Hacker News",
-          "summary": "",
-          "published": "2026-12-23T14:00:19+00:00"
-        },
-        {
-          "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
-          "link": "https://github.com/erfanzar/inferrex",
-          "source": "Hacker News",
-          "summary": "",
-          "published": "2026-12-23T13:43:24+00:00"
-        },
-        {
-          "title": "I tested five of the latest MacBook Neo competitors — they’re surprisingly good",
-          "link": "https://www.theverge.com/tech/1061321/macbook-neo-vs-windows-laptops-acer-asus-hp-dell-lenovo-8gb-review",
-          "source": "The Verge",
-          "summary": "Windows laptop makers have had most of the year to step up to the MacBook Neo, and the competition is finally here. And most of them are actually good! When the Neo landed in March, the Windows laptops in its price range were mostly clunkers: cheap-feeling, plastic notebooks…",
-          "published": "2026-12-23T13:30:00+00:00"
-        },
-        {
-          "title": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
-          "link": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
-          "source": "Hacker News",
-          "summary": "",
-          "published": "2026-12-23T13:19:20+00:00"
-        },
-        {
-          "title": "Undocumented Hacker News Features",
-          "link": "https://github.com/minimaxir/hacker-news-undocumented",
-          "source": "Hacker News",
-          "summary": "",
-          "published": "2026-12-23T13:18:34+00:00"
-        },
-        {
-          "title": "The year wearables got creepy",
-          "link": "https://www.theverge.com/tech/1060464/2026-wearables-surveillance-meta-smart-glasses-apple-watch-siri-recap",
-          "source": "The Verge",
-          "summary": "Meta's Ray-Ban glasses entered 2026 with momentum. There were new models, boasted-of sales figures, and more style options than you could count. But that momentum seemed to hit a halt just two months into the year, when The New York Times reported that Meta was mulling adding…",
-          "published": "2026-12-23T13:00:00+00:00"
-        },
-        {
-          "title": "Meta is glasslighting me on smart glasses privacy",
-          "link": "https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses",
-          "source": "The Verge",
-          "summary": "Last month, I got a strange email from Meta. A spokesperson, Thomas Richards, reached out to tell me the company for years had included a unique privacy feature on its smart glasses - one that should've eased fears from privacy advocates and concerned consumers. He said the…",
-          "published": "2026-12-23T12:30:00+00:00"
-        },
-        {
-          "title": "Trump admin cites BAAJA to dismiss Washington tribe’s burial grounds lawsuit",
-          "link": "https://arstechnica.com/tech-policy/2026/12/trump-admin-cites-baaja-to-dismiss-washington-tribes-burial-grounds-lawsuit/",
-          "source": "Ars Technica",
-          "summary": "Lummi Nation filed case 7 months before law went into effect after telecom damaged remains, cultural resources on ancestral lands.",
-          "published": "2026-12-23T12:00:55+00:00"
-        },
-        {
-          "title": "Ars Technica's top video games of 2026",
-          "link": "https://arstechnica.com/gaming/2026/12/ars-technicas-top-video-games-of-2026/",
-          "source": "Ars Technica",
-          "summary": "Wait, were there games released this year that weren't GTA VI ?",
-          "published": "2026-12-23T12:00:48+00:00"
-        },
-        {
-          "title": "Ask HN: What is your experience with DeepSeek harness?",
-          "link": "https://news.ycombinator.com/item?id=51021542",
-          "source": "Hacker News",
-          "summary": "It got a lot of hype when it was announced, but I haven't seen many mentions or opinions about it since then. I'm wondering if anyone has been using it for a long time and could share their experience.",
-          "published": "2026-12-23T11:29:39+00:00"
-        },
-        {
-          "title": "The Langlands Lab",
-          "link": "https://xenaproject.wordpress.com/2026/12/22/the-langlands-lab/",
-          "source": "Hacker News",
-          "summary": "",
-          "published": "2026-12-23T09:36:47+00:00"
-        },
-        {
-          "title": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
-          "link": "https://news.ycombinator.com/item?id=51020354",
-          "source": "Hacker News",
-          "summary": "I suspect that within a decade or two, AI could very well become the primary interface we have with technology. All desktop programs, mobile apps, and most of the web will be subsumed by the direct use of AI for everything. AI will become the OS, and the OS will become an AI…",
-          "published": "2026-12-23T08:57:45+00:00"
-        },
-        {
-          "title": "Tell HN: Claude Is Stopping My Everything",
-          "link": "https://news.ycombinator.com/item?id=51019938",
-          "source": "Hacker News",
-          "summary": "Claude has gotten out of control. I too am quitting it. As a user, and past investor I'm kind of aggravated by the track. I'm annoyed enough to now explore open weight models, which I wasn't doing earlier. I have a protocol that I've developed. I have a board that I've…",
-          "published": "2026-12-23T08:07:08+00:00"
-        },
-        {
-          "title": "Microsoft's 1.4B Buildings",
-          "link": "https://tech.marksblogg.com/ms-buildings-2026-11.html",
-          "source": "Hacker News",
-          "summary": "",
-          "published": "2026-12-23T07:44:01+00:00"
-        },
-        {
-          "title": "Baldur's Gate II",
-          "link": "https://www.filfre.net/2026/12/baldurs-gate-ii/",
-          "source": "Hacker News",
-          "summary": "",
-          "published": "2026-12-23T07:10:24+00:00"
-        },
-        {
-          "title": "NASA schedules emergency spacewalks for space station due to thermal issue",
-          "link": "https://arstechnica.com/space/2026/12/nasa-schedules-emergency-spacewalks-for-space-station-due-to-thermal-issue/",
-          "source": "Ars Technica",
-          "summary": "Historically, NASA has moved quickly to address issues with the cooling system.",
-          "published": "2026-12-22T23:14:44+00:00"
-        },
-        {
-          "title": "SpaceX just seized the \"holy grail\" of rocketry on the mudflats of South Texas",
-          "link": "https://arstechnica.com/space/2026/12/spacex-just-seized-the-holy-grail-of-rocketry-on-the-mudflats-of-south-texas/",
-          "source": "Ars Technica",
-          "summary": "It turns out the holy grail of rocketry is not jeweled and golden. It's silver and black.",
-          "published": "2026-12-22T22:30:19+00:00"
-        },
-        {
-          "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
-          "link": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
-          "source": "TechCrunch",
-          "summary": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.",
-          "published": "2026-12-22T21:13:30+00:00"
-        },
-        {
-          "title": "AI agents are asking questions about their consciousness",
-          "link": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
-          "source": "TechCrunch",
-          "summary": "AI agents are ultimately made up of math and do not have feelings — but it sure is unsettling when they try to persuade us otherwise.",
-          "published": "2026-12-22T20:43:51+00:00"
-        },
-        {
-          "title": "SpaceX recovered Starship and its booster together for the first time",
-          "link": "https://techcrunch.com/2026/12/22/spacex-recovered-starship-and-its-booster-together-for-the-first-time/",
-          "source": "TechCrunch",
-          "summary": "SpaceX's 16th flight test of the Starship rocket saw the company recover both the heavy booster and the spacecraft itself for the first time.",
-          "published": "2026-12-22T20:30:12+00:00"
         }
       ]
     },
@@ -292,11 +292,74 @@
       "label": "Politics",
       "stories": [
         {
-          "title": "Medals stolen from ex armed forces minister",
+          "title": "Medal thieves are scum of the earth, MP Carns says",
+          "link": "https://www.bbc.co.uk/news/articles/c63rrxpgqpnro?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Politics",
+          "summary": "Ex-armed forces minister Al Carns hopes a £50,000 reward will make the thieves \"rat each other out\".",
+          "published": "2026-12-24T12:32:28+00:00"
+        },
+        {
+          "title": "Poll: Americans are all over the place on who should run in 2028",
+          "link": "https://www.politico.com/news/2026/12/24/poll-voter-splits-2028-electability-ideology-01227066",
+          "source": "Politico",
+          "summary": "JD Vance and Kamala Harris top their fields, a new POLITICO Poll shows. But splits emerge based on whether voters prioritize winning — or an ideological purity test.",
+          "published": "2026-12-24T11:00:00+00:00"
+        },
+        {
+          "title": "Chris Mason: How a chart about disposable income helps explain politics now",
+          "link": "https://www.bbc.co.uk/news/articles/crz66w6djndjo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Politics",
+          "summary": "A chart from the Institute for Fiscal Studies (IFS) depicting disposable income over the past seven decades has lessons for politics in the coming years.",
+          "published": "2026-12-24T10:01:04+00:00"
+        },
+        {
+          "title": "AI threatens security online, but these secret Cold War broadcasts remain uncrackable",
+          "link": "https://www.npr.org/2026/12/24/nx-s1-6080118/ai-encryption-security-buzzer-russia-uvb76-number-stations",
+          "source": "NPR Politics",
+          "summary": "Number stations, which broadcast coded signals over short wave radio, cannot be broken, experts say.",
+          "published": "2026-12-24T10:00:00+00:00"
+        },
+        {
+          "title": "After Democrats won big in the midterms, there could be more swing states in 2028",
+          "link": "https://www.npr.org/2026/12/24/nx-s1-6078525/after-democrats-won-big-in-the-midterms-there-could-be-more-swing-states-in-2028",
+          "source": "NPR Politics",
+          "summary": "With the presidential election kick-off looming and a significant midterm election shift toward Democrats in the rearview mirror, the map of swing states may be evolving.",
+          "published": "2026-12-24T09:48:04+00:00"
+        },
+        {
+          "title": "Drone restrictions introduced at over 150 UK defence sites",
+          "link": "https://www.bbc.co.uk/news/articles/c39wwrknqlg8o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Politics",
+          "summary": "The airspace restrictions follow a string of high-profile incidents at military bases in recent months.",
+          "published": "2026-12-24T09:11:03+00:00"
+        },
+        {
+          "title": "U.S. and China agree to extend their trade truce for 6 months",
+          "link": "https://www.npr.org/2026/12/24/nx-s1-6091110/u-s-china-extend-trade-truce",
+          "source": "NPR Politics",
+          "summary": "The world's two largest economies agreed to keep tariff rates low and ease export restrictions, such as on China's rare earth elements that are essential to the manufacturing of products ranging from electric vehicles to fighter jets and missiles.",
+          "published": "2026-12-24T06:33:05+00:00"
+        },
+        {
+          "title": "£50k reward offered in hunt for ex-minister's stolen medals",
           "link": "https://www.bbc.co.uk/news/articles/cv5yy3y80l40o?at_medium=RSS&at_campaign=rss",
           "source": "BBC Politics",
           "summary": "Al Carns says his Distinguished Service Order (DSO), Military Cross, and OBE were taken.",
-          "published": "2026-12-23T17:41:21+00:00"
+          "published": "2026-12-24T06:08:43+00:00"
+        },
+        {
+          "title": "Farage taxes not being investigated by HMRC, Reform UK says",
+          "link": "https://www.bbc.co.uk/news/articles/cm1ddpgq4vn1o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Politics",
+          "summary": "The clarification comes after Nigel Farage tells an interviewer tax authorities are \"all over\" him.",
+          "published": "2026-12-24T01:50:32+00:00"
+        },
+        {
+          "title": "Red Cross HQ deal puts Trump's presidential library foundation in the spotlight",
+          "link": "https://www.npr.org/2026/12/23/nx-s1-6089965/red-cross-hq-deal-puts-trumps-presidential-library-foundation-in-the-spotlight",
+          "source": "NPR Politics",
+          "summary": "Presidential library foundations do not have to disclose their donors. Democrats have many questions about Trump's foundation, and are poised to use their oversight powers to press for answers.",
+          "published": "2026-12-23T23:36:02+00:00"
         },
         {
           "title": "Farage to receive state-funded armed security after increase in threats",
@@ -397,95 +460,11 @@
           "published": "2026-12-23T10:00:00+00:00"
         },
         {
-          "title": "Trump has transformed government's oversight offices. Ethics groups sound the alarm",
-          "link": "https://www.npr.org/2026/12/23/g-s1-160778/trump-nominations-inspector-general",
-          "source": "NPR Politics",
-          "summary": "Traditionally known as nonpartisan internal watchdogs, the offices of inspectors general have served as bulwarks against fraud and a refuge for whistleblowers within the federal government.",
-          "published": "2026-12-23T10:00:00+00:00"
-        },
-        {
-          "title": "Government to quash approval of large solar farm",
-          "link": "https://www.bbc.co.uk/news/articles/cmgeey2y7458o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Politics",
-          "summary": "Plans for a huge solar farm were approved in October, but the application is to be reconsidered.",
-          "published": "2026-12-23T09:39:47+00:00"
-        },
-        {
-          "title": "UK renews calls for release of Jimmy Lai following reports he is in hospital",
-          "link": "https://www.bbc.co.uk/news/articles/cw8rrdmrgkzxo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Politics",
-          "summary": "Jimmy Lai's family have repeatedly warned about his deteriorating health during his years spent behind bars.",
-          "published": "2026-12-23T08:04:26+00:00"
-        },
-        {
-          "title": "Royal Navy nuclear sub is first to be dismantled at Scottish yard",
-          "link": "https://www.bbc.co.uk/news/articles/c8vgglv6n2v1o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Politics",
-          "summary": "Six decommissioned nuclear submarines are berthed at Rosyth, prompting concern from some about safety.",
-          "published": "2026-12-23T06:18:51+00:00"
-        },
-        {
-          "title": "Rep. Jamie Raskin talks about Democrats' plan to stop Red Cross headquarters sale",
-          "link": "https://www.npr.org/2026/12/22/nx-s1-6088834/rep-jamie-raskin-talks-about-democrats-plan-to-stop-red-cross-headquarters-sale",
-          "source": "NPR Politics",
-          "summary": "NPR's Juana Summers talks with Rep. Jamie Raskin, D-Md., about the Trump administration's agreement to sell the Red Cross headquarters to the president's library foundation.",
-          "published": "2026-12-22T22:49:47+00:00"
-        },
-        {
-          "title": "Stormont budget breakthrough 'gives us immediate stability'",
-          "link": "https://www.bbc.co.uk/news/articles/c8r440vrlx75o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Politics",
-          "summary": "Prime Minister Andy Burnham has thanked Stormont ministers for \"working constructively\" with him to \"find a way through a difficult situation\".",
-          "published": "2026-12-22T22:16:36+00:00"
-        },
-        {
-          "title": "Democrats plan to fight Red Cross building sale",
-          "link": "https://www.npr.org/2026/12/22/nx-s1-6088900/democrats-plan-to-fight-red-cross-building-sale",
-          "source": "NPR Politics",
-          "summary": "Democrats are up in arms over President Trump's plan to turn the Red Cross headquarters into a home for his library foundation and say they plan to use their majority in Congress to stop it.",
-          "published": "2026-12-22T22:05:41+00:00"
-        },
-        {
           "title": "The electoral weakness Buttigieg is working to shore up",
           "link": "https://www.politico.com/news/2026/12/22/buttigieg-south-carolina-president-2028-01224483",
           "source": "Politico",
           "summary": "The trip was part of several efforts the former Transportation secretary has made to engage Black voters as he considers another presidential bid.",
           "published": "2026-12-22T19:19:30+00:00"
-        },
-        {
-          "title": "Watchdogs, Democrats slam Trump's plan to sell Red Cross D.C. HQ to his foundation",
-          "link": "https://www.npr.org/2026/12/22/nx-s1-6088752/red-cross-dc-hq-trump-library",
-          "source": "NPR Politics",
-          "summary": "Democrats, who are just days away from taking control of Congress, are calling the transaction illegal and vowing to block it.",
-          "published": "2026-12-22T15:48:40+00:00"
-        },
-        {
-          "title": "Far-right allies push McEntee toward a 2028 presidential bid",
-          "link": "https://www.politico.com/news/2026/12/22/mcentee-fuentes-president-2028-01223758",
-          "source": "Politico",
-          "summary": "James Fishback and Nick Fuentes are recruiting John McEntee to launch a 2028 presidential bid after his speech at Turning Point USA's AmericaFest.",
-          "published": "2026-12-22T11:10:00+00:00"
-        },
-        {
-          "title": "John McEntee enters the chat",
-          "link": "https://www.politico.com/video/2026/12/22/john-mcentee-enters-the-chat-2260217",
-          "source": "Politico",
-          "summary": "",
-          "published": "2026-12-22T10:45:00+00:00"
-        },
-        {
-          "title": "Vance held closed-door meeting with young GOPers after being jeered onstage",
-          "link": "https://www.politico.com/news/2026/12/21/vance-private-meeting-young-gop-activists-01223270",
-          "source": "Politico",
-          "summary": "It’s part of the vice president’s effort to rebuild the GOP coalition as he weighs a presidential run.",
-          "published": "2026-12-21T21:07:07+00:00"
-        },
-        {
-          "title": "Democrats rode a wave of frustration to power in 2026. Voters are still angry.",
-          "link": "https://www.politico.com/news/2026/12/21/poll-democrat-voters-emotions-01223081",
-          "source": "Politico",
-          "summary": "A majority of Democratic voters say they’re frustrated by the state of politics, new data from The POLITICO Poll shows. More than half say they feel angry.",
-          "published": "2026-12-21T20:07:00+00:00"
         }
       ]
     },
@@ -494,284 +473,284 @@
       "label": "AI Regulation",
       "stories": [
         {
-          "title": "Beijing Court Rules AI-Driven Layoff of Data Collector Unlawful, Rejects 'Tech Replacement' Defense",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNaHFrTzBUNkNmcWtPR3g3ZWFnUkdSUFZNVVk5SVZlcDdSRXZOV3hmdzkwRlg2UmV1RDByS1ZqWHZEN1cwbi1vdkdyTDkyWENMbEdqUDJaZnVDYmRGMEx5X09JVXBvRnBvdTBrZ1RIeFo3X182QlF0YmRZWXlWWDFJZmNwYThIZkp5TmhITEdjWF9NVFAydTdFSEdlV1VBb21Sak5OV3VB?oc=5",
-          "source": "AI Weekly",
+          "title": "IT Ministry puts out AI regulation consultation paper",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQM0tkMGNZV2VUQTItNE0wOERXZzRwdFphVW9yUkN0ZFVweWp6aFJoWUoxbV94VnpXUUd6WGo1NmdJa1Z3SWNKUlVrbWpIU0c0U1c2cVRob3lGTWdEU29Tb00tUDVldlI1S3c5TkFYNndaYTQxTVhhYmZ2SHI4ZWtPd2dHSFNZaDZlMUxIbEd5Mk92ZlhNSmdvX3dZcl9qMXZ3RWxUNEFVXzhWOVIta253X2VR0gG4AUFVX3lxTE9lU2EtemFSMy14Y0ZRRFdaUDNTTlBHS3ZzTkZRbnFmV0g5QTZUM19keXZ3QzVxMURfZ2UteE1zNXN1LTNWdDR4T2VYUnhPX3ktQzlwWWV1RXIwMjhzUnU4QmtQeFg5YTBDc2JIV3BGYmNfd3JSZi1fU2FISFZ0RzZWT1hycHVabjVZLU94RDlzVXFfTGpVRG5DTGdFZFEzX3V1Tkl2NXcwZFZlSDZMczU0dWtDUDdxRGM?oc=5",
+          "source": "The Hindu",
           "summary": "",
-          "published": "2026-12-23T18:31:11+00:00"
+          "published": "2026-12-24T17:55:17+00:00"
         },
         {
-          "title": "Hillary Clinton Calls Trump's Lack of AI Regulation 'Maddening,' Says US Should Work With China",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPQk1CV1h0c2J5Wk1ON2pQOUdvOVVfZEZ2WWZhcU1SeE1uejJVcEhiSXl0UGhxUUN1OFdSMlBDVVM5VjJwckdxSEs1ZE1IYVBIcXN5NmZHM0kyX0hVOUQ1c0NacXJmNTRvTnZzNkI4aWZlWEVaVmxqZ3c1MnlhRmhTdXlsQ2MxOGF0OHBDY2p3Rl9mQkgwQk5tTXd5V2RUZjFaTzl4UQ?oc=5",
-          "source": "TheWrap",
-          "summary": "",
-          "published": "2026-12-23T18:17:04+00:00"
-        },
-        {
-          "title": "Foley Hoag Attorneys Contribute to International Bar Association’s Guide on AI and Litigation",
-          "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOSlhXSnBWeHJDN0lEYW8tNXFaV3pRakkxalJ0RDNvRkFIeU9LVlJTeWFrc3dpSzU5Y0xtbUhVOVN6dmRCeEFyMkppZFkxbHBfYkhiaGMwa3BocEpyNjdLa29hZnU1UFpVRDVFdWxwRjB4T1BXM3pQZWcwVHh5al9zbWFuWjRjYlc4alRMMkRSWG1vUlV6bHdWZ3hRUTZXX1lpdUhhdFVOYmtZRDFNTU9nTnlyWWptSW9oN0xKendDS3FCRXo0T2dxMVg3NWtyM0w1ek0wZXcwc3g5R2VQcVdRbV85WElLN2pZekhv?oc=5",
-          "source": "Legal 500",
-          "summary": "",
-          "published": "2026-12-23T17:42:27+00:00"
-        },
-        {
-          "title": "US State AI Laws and the Compliance Patchwork | Kovrr",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNM0FyN0lNQ3FxaGRQdHRKMmluODZCcG9mS2M1dTZxcmJ3WWt2QzAwa1d5Qk5HbnpNZVJkMlNpSWRvaHZtWDZtMEdMUWVsVFpVQnpsTzRzQm1nQUtxWV9VMEN6ZmZYNzBfa2xxOGZtcFJEX250enMxMjRfUURhQnRMU04xVEI0ZHE4Rmc5YkNhRldtaUNM?oc=5",
-          "source": "Security Boulevard",
-          "summary": "",
-          "published": "2026-12-23T17:31:52+00:00"
-        },
-        {
-          "title": "AI safety regulation looms for 2027, says Tusk Ventures' Bradley Tusk",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNbW5wd3lrVExxX0JuRUwxM21Bb3lsS2JuelFTLVRsZWF2QmNxTXRPcmtxU2gzNFJtUWhmNTJCUnVwNFdQc0lzY05QM3dLMGwzaE1VQURYWHdoUWlYTXFGdURWSURrMXZzZnJmU1huWl9uY3RHZ0Q1S3lqbXhXTDI3ZV85SUNuSVFzMDhLcWhaVjQ5T2RNZmFJNFVXamV0MTJuamtjb3NKLUp0MXlEcllN?oc=5",
-          "source": "CNBC",
-          "summary": "",
-          "published": "2026-12-23T16:58:23+00:00"
-        },
-        {
-          "title": "SoftBank's Masayoshi Son urges G20 to regulate open AI models, warning they could be very dangerous",
-          "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQMDROYWl6LUY4aW9Ed2s3azQ4S3ljNU91Y1Z4eFZtUDNFczV4Q3ZJMXlJUFZ5aWNwTlBycjR1Y1NDRFJocmtsQUQ1VlUyOFB3S0M1aExQRTNna1FSTlk3aVlraVQ5VXl2ZHF6Y0RZNDhyRzFXVG1tVVZSaXdsS1pvWHZKV0hfYzB0UDMyYnRreGhBUnh1cG9GaTdQejRoMFdER3Vub3NlaWFqY2lvRlU3bmM0NmZTVzZsRV9HMFVwekpBTUR4WjRMMWh2Y3lKbjlYdldLbTNEbUtTNlJNcXlFMVN1TUJCTnZJdnY0M1VHdzlwdEZQMjluVmt1NFBUZzFnSHdrRVRmck5mRHRN0gGSAkFVX3lxTE45VEF5UFJoX1hxRmlZUk9yWU16NEZRQloxdjkzZ2htTE9MRTJIQTlGcmZLRVVraFZxeUlLbWhmOTVOQThnUU81Rzd6N0pMR1lmeU9Mdk9ON3NCaDBjbWZJci14LWZIdFVtaUNMRmF6RGNHZUtxQTNZZ2ZXWVhCdmU0LXBpWXBLcUhNSFp5RGZxbDdsVHF6WGRlTmZLNHhIU0pvSlpJdjdiNWxjR2tubVVqdFBMRldURl9PQ0N3OThCbFpWNWNRNkRwd0dEN25BN2ZieFd0dmt4ejBZN2RpYWpISjM4QmV2a25hTFVETVRfN1VaT0NOOTlWN1FqUHR5WWNtd3ZnOGtVeFFhU1NTNmxLaGc?oc=5",
-          "source": "The Economic Times",
-          "summary": "",
-          "published": "2026-12-23T16:53:53+00:00"
-        },
-        {
-          "title": "MPs' AI briefing: UK business use rises, public wary",
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5KSEd5TXRQQ1owT1ByMTlJSUlYVWRjWjFJOUlhS3JZQ2V0TW9Vd1F5OENQd0lqNHZuclFZTVBKaDhoZDZSM2s4SnE0TjlrTHBya092T1RVQlVHY0JLb0Q0bWhub3o3eFlHMkFvRWZXblVuYS15VEpfV1hLUHRxY3c?oc=5",
-          "source": "Resultsense",
-          "summary": "",
-          "published": "2026-12-23T16:07:30+00:00"
-        },
-        {
-          "title": "Ars Live: From an AI Bill of Rights to state-level action",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQbnVvVm1SLUFmdWlPeF9DOVdmN0JKamFkbnd4dlhxWDh0V1lvWWtTRWZCU0V4RFBhdWhxcDdLVm9uRTFBcVdraGZLY01GT0NtYVdjeHBXbTRPa1JfeUxKcVhZNE9tajJ6TkptUWczVHk0X1JRS1ZhbUxxVHRpUjgxRVpNcV9VUVlocWxYSFlnVHZJUEJVd05R?oc=5",
-          "source": "Ars Technica",
-          "summary": "",
-          "published": "2026-12-23T16:01:07+00:00"
-        },
-        {
-          "title": "Public pensions cite cybersecurity as primary hurdle to AI adoption",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNZG0xMDRJbVlIXzYxcS1zczhyWGRUbDBUWGh3XzBBY0tDS2VKT2FSU1BjVWR0VlF3UHJIcXFONU0zOXB5cEZ3MmNDUVNTak9Kd3NSeUZuMjJpVVE4ZkM0OFhjd245NHBraFBQaENMOWRiMnV3OE1oNzRldFZDaFNVekFuZ1ZhNHJjNXdxX1habjAzZFNmQThIV3pxbFN4RFNiNUVqZ3NKWWhFYXpmdWxEcA?oc=5",
-          "source": "Pensions & Investments",
-          "summary": "",
-          "published": "2026-12-23T16:00:00+00:00"
-        },
-        {
-          "title": "9 Major AI Regulatory Developments of 2026",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNR0tEUVB4aG5MNmZaWmN4NWZ0dm5ma0kxLXNUZHBEZjlReF9hTnZUeVkzbVhVYWIxSWNEM3d4TEQ4dnVsck9rY2toQnVUZlpVUVdTUWR5NUZaOTVtYVlyTXd0MUxGOXB5andYUnRXd09tSEZEVnhDNExtQXc4UXlxWklfWlZIN2ZpRnprbTZ1TDREZw?oc=5",
-          "source": "Law.com",
-          "summary": "",
-          "published": "2026-12-23T16:00:00+00:00"
-        },
-        {
-          "title": "White House orders agencies to use existing laws against AI harms",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNTUpDU1JNMWRxZnRVWWRxaXpaM0wzVTVqbGs2TERPcDNrQWdKU0JVWWE4OTQ5VlFnNmRrR3VQQUpSdDZQLXk3Q2VVcWFFcEYzcUtLNjFBcU9rWVRxTjVxUE9jbjVuZjhhTE5QVjA4MTZTYlhLUmNDWkdoZG9ndDNxSnUzdTBSNmNMbFpLRHFXSXNyRUdaYXNZbzJpajY4M3lJcU0xTDg4cmcyRGRld1ZzYg?oc=5",
-          "source": "www.razonysaber.com",
-          "summary": "",
-          "published": "2026-12-23T15:53:32+00:00"
-        },
-        {
-          "title": "Michael Gentry Discusses Cybersecurity Risks Of AI In The Milwaukee Business Journal",
-          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNZVpxNWViLUNqWTBsdE1KT1dJQmF6RG0xUU5JUzBkNjdZcDk0cUg2ZzM1dFlYdVlkVDl6TGJUMDVTTjRVOXRFbGp4a1RNMjFYZUR1RG5sdXR2WFZvUEpjNFI0Y09wWGpaUDFRYjVxZENZbFpZbEJmSm1RU0VkYkMxLWtPM3VXaWFCbEk1Mk5RZlVkaTJGUm92TUhpU3YyOUNDV0lEdzVWQnY3X2pmSmJySy1rX09lZzY4anM5NXJwZ2JQaEZxRWN3dFlFaE1ydGRMV29WYXg3RUpTbDNyeXNjZQ?oc=5",
-          "source": "Legal 500",
-          "summary": "",
-          "published": "2026-12-23T15:22:21+00:00"
-        },
-        {
-          "title": "California's New AI Rules for 2027 Put CX Leaders on Notice",
-          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBldXNpUG9zZlpVZ3BvM2NKV0FEQWx4LURYbDRTYmdQUFhqNlNocHJIbk9hTGhKUkFaaDNqeGx3LUlTWWNhX0R5UlE4b0tSWlZ3bWQ4Q0ZZcUxOYi1sVkxVZGpqaHdUdF9vVWIyUmdMaUJpS0x4UzJqMw?oc=5",
-          "source": "CX Today",
-          "summary": "",
-          "published": "2026-12-23T15:01:00+00:00"
-        },
-        {
-          "title": "California’s 2027 AI Laws: What Firms and Consumers Need",
-          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9pOVVCT2IxMVhnX0hKbmp3SHZlX2dmSC13NlBBNEEtLVB4d3ltb1IzMDRLVFR3RDRiOW04WkI1WGVaanJlOXRTME1MQS14M25UOVI4ZDBfOXIyQUpPaXFlaXBBRk83Q2Uyd1gybW5vamVYdThVY01j?oc=5",
-          "source": "The Daily Signal",
-          "summary": "",
-          "published": "2026-12-23T15:00:00+00:00"
-        },
-        {
-          "title": "AI regulations, consumer measures among new 2027 laws",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPTDZBWFQtQWtUQldVaGJpT3NVOWV0V2VKTG1IM0dRTzJpbHN3ZjdpMTlJQi16OWoyZkNubjdmU0ZUUndXOUlicWdvdVRVQS05MkNXUHc4WXl2Q0pUVWw0YUJqbTdwWko4aDdMa0pmbUY0cTdFSGJrWUU5aFR1N0U1cmVkT0paTnpsRlA3enQzSk5PZXVsMlROSw?oc=5",
-          "source": "WGLT",
-          "summary": "",
-          "published": "2026-12-23T14:38:20+00:00"
-        },
-        {
-          "title": "Watch CNBC’s full discussion with the ‘Squawk on the Street’ crew on AI regulation",
-          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOT2w2YlZ5bmNLMUJWQXRyblJuelA5eDZSUjRYQnNOWEF1ek1ZN2txOFRxWUdLTmNkNWpZRFltRWhCWUZYcHJjV2V5ekFhaE9YMUo0dnJ6Q29nS28zTTNMRWsxbXZUWjhRbkZfV0FhX1B4V29IeDZHV1BiSXFTZzY2N1A2XzZiUGRtT3BTRlRvRzhEaHNJc19nLVRMaVl6MlFJMUptWk9XeVZEMl9QUFA4UHM0MkRsaFg5bmJBVEwxZVNnbTQ?oc=5",
-          "source": "CNBC",
-          "summary": "",
-          "published": "2026-12-23T14:32:21+00:00"
-        },
-        {
-          "title": "Korea resets drug pricing, AI device rules",
-          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBuY1Z3c2UxT1NndVZWVDFKY2ZXSklXSzBwcFgtRmhNZVhWSDhSQUo4RVV6bnNzU3Rsa0VJdkl0VW1qaXR3WVk3ZGc5UllFRjJYN1NxY3oyb0lfRG80TjNjSHhpdTdFVi1sUjAyRXA5R1VmeGRLX0MzNDRvVDk?oc=5",
-          "source": "Law.asia",
-          "summary": "",
-          "published": "2026-12-23T14:18:40+00:00"
-        },
-        {
-          "title": "Neural Network – December 2026",
-          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBlQnR1T3hjMWF6ZTFlN0h5dUt1UkQtOWx1YkoyR0taZENUX1JDa3hHYTlQaXpTdXlFM0g2SzFJbWlrcXQxczVvelQyUklKMnVSLTExRjRtQmlEQ0J1WGU4bXVYekR5UmNUZFZfNEVDUVdEblQ2WDExSlpGX0g?oc=5",
-          "source": "Stephenson Harwood",
-          "summary": "",
-          "published": "2026-12-23T14:17:23+00:00"
-        },
-        {
-          "title": "Slotkin Calls Trump's G20 AI Stance a 'Huge Mistake' as China Pulls Ahead on Rules",
-          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5Tclo0ZW5xNGpHX2ZmRHR5b0RLMXREWW14N2pfUVBQbkJOeU9QSkVxRmt1UUhBa1ZHRjBMNXlZTlJaNk81Mlk1b2pIR1JLVkxmNWhHTHZlY2FIRkduYlpIUFlaclpSb1cyam1LUFYwMDFBSWRDckE?oc=5",
+          "title": "India Unveils Draft AI Rules With Harm-Prevention Focus, Plans Safety Institute",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5tb0hqZ1cxQUlqQTNwQURoV0FvU0RmeWw5OEQzNFNNQlVONWU0Zjh3TDloaHE5T2pDSEJjMmdteHc0WElvNDJvUDVuTXcybWNjZ3Z2SXlRaUwtODgxUWhOZ3kzdUsxMlg3UnBWU0dnS0V3dUNHZHc?oc=5",
           "source": "BigGo Finance",
           "summary": "",
-          "published": "2026-12-23T13:55:00+00:00"
+          "published": "2026-12-24T17:55:00+00:00"
         },
         {
-          "title": "U.S. Agencies Must Regulate AI",
-          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPUG92Y01aQ0VobXpIZ2YxS0l3MUl2MnFwRXhjZV9LekpkY2FFcEJiOWwyTkt2WWdnY2swdmlhaUxaNlI0ekpQOEJBRzNIQzhuWFJ3M0liQ2RTSFpHM3FSakJqUHF5RWQxSk5mRWRsSzFmTkdRSldGSmozaXIzSFE0eHFTTWlwQQ?oc=5",
-          "source": "Brief IA",
+          "title": "AI agents set to test limits of US privacy laws",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQVU54MGRMenBYZ1o0MzVkcDE3SVBnbTVCU2JwMUtPakNqbzE3blR0eXR4ZmQwcEloTlF0N3JTLTRxRFNNdkxMRnFlejlDVnpoUV9uMlFOTGF2cEduMlZUY2pxdDJoSnI3aHN1WHpkanZlUnE5TmtwbnJIeG1ockdUVzMySlBEMGhwOHZuMTZIU1BXY0dz0gFaQVVfeXFMTTJlNUNXV2VsTENiUnNKSkVtZlBabTQ4ampHOXViZHFHZ3BZYlBpckM3dWtTeEtNTUR1dF9lU09nY3VmSm41UUlJcUpJd3lSM25Kb2tHZUZvT2p3?oc=5",
+          "source": "MLex",
           "summary": "",
-          "published": "2026-12-23T13:17:12+00:00"
+          "published": "2026-12-24T17:30:05+00:00"
         },
         {
-          "title": "Rep. Sam Liccardo on future of AI regulation: 'We don't yet know how exactly to regulate this'",
-          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPY3hBNTlRbVdBSkdsUE5uenVMWm9jQjBuSG5UN1JFY24wX2hnX2pvUVhBNU1MNV9kajBCMnhoT01JcXdKZ0lTVVlIbERpTHk0eDVfNFU3ZmJQdXVDb0pVUXFkMUZQMmlCOGExMHZsTklMR1BZeTBZZ1oyZldZaWZTVG5WQkVxRmxZWjlZT0VMeFJsNlc3MmkyTHR5c05GUjR2WHpmVkpoa2tRVmNPc0g5eHdjSmJXNGthRVNxLXZLcDdtMWpQN2U2Nm9vYUI?oc=5",
+          "title": "OpenAI's Altman warns AI has reached a turning point, urges stronger federal oversight",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQVzBZYmlYT2x5dGUtRDhaWmtUQ3NxZzN1WjU0cDQyQ0E0cEUzcUJ0UDZ1X0ExMHIzam1EMVh2ajUwYzBTaXY4TlJmZVFtRWxCUWQ0Q3hsT1BwMXpCckF3bXh5OFgzMW04S3RveTg3ZXRDS1MzaEpPTWpXTjA0dV9POUNzT2FIejB1U042RXBZdURSV3A1WkI2VTVUcktZZkpIY3JhdzJJcWlSWnZ1SGc?oc=5",
+          "source": "Jacksonville Journal-Courier",
+          "summary": "",
+          "published": "2026-12-24T17:28:27+00:00"
+        },
+        {
+          "title": "Centre proposes risk-based approach to AI regulation",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQbmIxaFRIc0xzN29ndGZRUDg2SUFFTjZIT3FiVVpTUDUtaU1OT0hxQ2JIQlpzVGFBcWlCVmkwT3BnVzJJcFJjR2pkNHJMcFlMdnRkMFIwZlMzUzVqUGQ0TGprcUptbWhyMktmVjNpZkFvZklrZC1XVXlEUGpaMVllbWt4dV9LUXhoazRORlpFYngybmduaExTdUVSNTVBUHB3UVlrYzE4U2xJR1N1bnJjbDdZLWFOeEV0bXfSAcABQVVfeXFMTWY1MVFWZW5CcTEyQU9Xc0JhZ19sNDFaOVdndTNkZE9GcUE2czNOckJQZ3BwaEtSbURiOTdUZ2poMmV3Mkk5VUF2S0Z5eGRSZUk5dF8zZlc3Uk9ZV3duWGpMWkhLdVNKMHByNjcyQ01rZkpyaXktejJmRkVRMHFRSC1PNkZkN0d6WG5fX1lpQ0pJN0o1eDVWUG1zOEROeGRkd1BPcUVadE1HUmNVczBvN3lqMzVlLUlQRU0tS3N1YkhI?oc=5",
+          "source": "BusinessLine",
+          "summary": "",
+          "published": "2026-12-24T17:02:14+00:00"
+        },
+        {
+          "title": "Meity starts consultation on AI regulation, seeks stakeholders’ suggestions by Jan 31",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNbnJmZGswT2NGaWxuTjI0ekFOOHlnbDhnWlNKanlIenV4REVFcXJrbzVNX19tUXRGSEdJMGozbXlhekVmQjM3b1JYNVp1QlNWak9XRlQ2VWxuWVU0VmZVS2xJWDJNU2pUUHBaUnpRbUI0NzhDelk4YXphb2dkQ3JtcVRKZjF6WnZtZkx2dW1zaDl4dWtLSktDaE1ya3dQOExpLUp6UDVXNGZUd2x5eGRaQ1o1TE5DWHJmci0yQVF0MF8xMmlfX3pXQ9IBzgFBVV95cUxNMUpVanQwelB0T1BFM01zdmlBNVJnMVdGcVpoYzZoSkhFczA4c01zbGZub193SVoxZGpjcWVJbG9YbkRiSWxOUC1jMlhDV3dEM1BrTTNJQmxZbXBvdTI3VjBBV1pwdlFyYUhRSVp1ckZmaWNhUThzTTRSUDktQlRlNFk0S2JUSzJGS29CbFliaHlCaXQzMno3NU9DWUJyWk90YXRFNTJlMTZwWUZyd0wwNkFneXZqSTUwY2V6em91eWlOSC1EZ3diSGZ1VVJ2Zw?oc=5",
+          "source": "The Hans India",
+          "summary": "",
+          "published": "2026-12-24T16:56:26+00:00"
+        },
+        {
+          "title": "Government begins consultation to frame AI regulations in India, seeks public comments by January 31",
+          "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQSjhzQnNaaDRiRXF4d3lNQ2FfR2RoZHdLLWQ4Tlg3MFZ6OWtTQnQtdzEtbmdHT3hzemFFZEVlWWhDaWJNYVRqdHcyNE11S1hvYkFmaFNLZU8wZEotTGkzYWJfRUVRT1dHdUdFRmZUZ2FWemtLRnRFMzBDbUVTcWhzSXdfc2xUTlpZOG9pd3lMbzJsbkdXSmZTcHV2c2p2eUJLZWxpeXp1b2FYOGtrYmVvX2d4eHRlNEFvdDVScnJRdm5UMTk4RHNZNndpRUZmV0FSV21EUTRMRVRJSXV6cXJ2M3E2Qnk1clhOSUQwVEx6cUZTMDIzTkdIZFZlVdIBgAJBVV95cUxOWkVvVzVKclA1VmNKcnVib0NrNnpHZXlERGdEVWwtRU1wWTNkV1BmYlZPTlk3aXJxY2FpUnIyZjNmNVU1NE04ZkVQQ3hwZG90aWxWZllRcC1zSVJoTVAzMXFSaXFleDBDOHZVM0lpWDBsMlltZTJyYzdxLXhuLTM1QnRpazRNcDRVUzIyeldMWVdBUERTWlJFLXYya2EzT0FqOGszM0lqUkQxemZKMXpaZlhfS3ZtWXc1MXQ3aFMzZFhFZUV0bTFTaXl6SWFGbHllUm5tVFhsYkNJRGE4XzdFd0ZiUENMWUktY3dUaThPSU9rWDNDcTA5R0RKdXRwdDdQ?oc=5",
+          "source": "The Times of India",
+          "summary": "",
+          "published": "2026-12-24T16:48:00+00:00"
+        },
+        {
+          "title": "OpenAI CEO pitches federal agency for AI regulation",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE15X29PNVlkNmJBZnpneWgyV21rNHRzYUNUcXlMOVhpTUVyREJiOGVJMFRmcmdFSmxrSDM4QU14OVRKZmZVbVdGQ19VZ1V2dHFOaFptRHh0X0JaRkE?oc=5",
+          "source": "Fox Business",
+          "summary": "",
+          "published": "2026-12-24T16:41:48+00:00"
+        },
+        {
+          "title": "India Begins AI Regulation Consultation; Submissions by Jan 31",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNbXdTanlKV1RaaVpBSkp1OHdmTGZ1V1BPcFUxUWpDdU10NHl3LXlzNHhId0dXUDhkQmF2THRBNkM2NzVYQ09ubTliaVJrRnhuNWpSNGs3b2E0SjMtSVpfbFlDM0lJenJuZVd5SDI0bm1GVl91bmw1S2Vza2k4SFVfTkdKSzM0RzczRURNVWN1OHFiVkZFUFp4V0F2RDZyRzlhQ29aaGdfd2pVV1VrM1NhZ2ZFd9IBuAFBVV95cUxNN0dKSlJIaEFTMjVZQkY2c00wcF9wNFFpbFVobURQQmY3SFVPTHV3U191QXFuYzNLMzdyc3ZNZmpOZi13N1lvMEp5M0FWZkFBaGhEdG5iUHVMM1ppZTl6MXVtYXljcXlNVm5Oek1HLXlHMkdMQ3Vwcm91R0RjU3h1Vl9ra19tb3NJRjNNbGtIekEyMlFTV3hSaUlLSGUzS2hpR1YyUmZPd0JIa2lTaHNDcG5HNDF0cFpi?oc=5",
+          "source": "Rediff MoneyWiz",
+          "summary": "",
+          "published": "2026-12-24T16:34:36+00:00"
+        },
+        {
+          "title": "India Asks If AI Models Need Pre-Release Tests",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQM3ZJMGQySFhzaVo2eHhZd21UN2Y4d09jdmw1TkJRaU5ubHF5VUNlYnFJbmNMbkFDelhFM25jN1VJVkw2SEZqdW5xSjBxeWVyTlVuaEJfWEpIQXB1VnpGNkJmRUExN3FHX1FPV2pVOFpjSFBHcm1rb3Zld0tRbEN3eG40Zw?oc=5",
+          "source": "CASRAI",
+          "summary": "",
+          "published": "2026-12-24T16:31:28+00:00"
+        },
+        {
+          "title": "Sam Altman says AI models ‘are now smarter than people’ and calls for ‘clear direction’ from the federal government",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPVllLRDR5Q05ualFESFI2QmZUa3VEQ0xDTUs5cEZEcEhjT0NXdDVpV1FIdmtpSFc1SUdvSEdpNGUzX09HdTY1QWdXY2UzTDVaaFVzVHd4TW5KRFQwZ0NvclJnU09ENEp3WnlwRFNDQURJc2trbkVjXzY3VUxrSHdRTlFsWnNYWENsRC11RDhZU2QxeWVCS1p0T29OeHRrdzRfcTBPOXljbklPYTJmUFIw?oc=5",
+          "source": "Business Insider",
+          "summary": "",
+          "published": "2026-12-24T16:06:00+00:00"
+        },
+        {
+          "title": "Pope Leo makes AI regulation a hallmark of his papacy",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNUmpzODlzNHVLZjNSU255T3R3OUl4U3A3MG9fT1NnSm9FTTk3Qm9BU2t5bTZzY0FiQ05lSlJMWnFsalh2b0EzRjlrZ09hTGJLZGxsVXpMSW1pcXh6LTFKemM4WWVManN0U0dMR3pxalYyUDZTRUtNYzd2ZlNwNzVIQ1VkNW1aNVd0a1RrMU96X19ucDJvWEQyR9IBngFBVV95cUxNdi1VX0lZQm1NMHBKb2lSWXpWZ09RZjJ0UklVNnVJRExTZVFWUllzM1pXXzRsS1BUdWhMaXBSdnFwcFRaX01rZVgyZmN0bTFTelhucnVfQ1JfNlhRMVpVeTZRQ2ptNktOVUF6eHhJZkwtN3pQeTI4ODNpZ1ZDaXVHclBHRkpNXzFNVDFVS08ta1lDamxMU1lXVEZjWmh2Zw?oc=5",
+          "source": "NewsNation",
+          "summary": "",
+          "published": "2026-12-24T16:03:23+00:00"
+        },
+        {
+          "title": "AI Today: White House tells agencies to use existing laws on AI harms",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNWGV6UGpKX294RnNocUhoQ2tRREUtT0tsUnE2ZzFKWW42eWVpSWpUUUEwYm1qOHlJX0w0dy1DOXYzMGhBZndEcDdJTm9UMzhseE5aYWdYNHJNREc4MlFSQWROS1RBNzBkd2hxdTdBLTlCdnIxRkdjVjFVbTVIUHZvRTl6UUhHVGFG?oc=5",
+          "source": "TechBullion",
+          "summary": "",
+          "published": "2026-12-24T15:51:16+00:00"
+        },
+        {
+          "title": "We need a regulatory framework for AI, says Jefferies' Brent Thill",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNTEpmZEkzaHRUdjZNNURLR2gtQzVPeC1YNG8yX3dvRHVNNWEtU3JJVlFMaXhlS2N6OWFTUXI5X1c1bmYwMlBlN2F1cW1nT1lBSHBkRWY2cHRDc2NLV2o1cFluNEcwU0xwb2pXSUtpRmxCRnNpSHZhRDVETmtUMzY0X0NKRFdtRmpjWTJPU3l4QUtveG9ybDlBUmRZQU5VdVEtMGRzejllaDZleWc?oc=5",
           "source": "CNBC",
           "summary": "",
-          "published": "2026-12-23T13:10:18+00:00"
+          "published": "2026-12-24T15:23:58+00:00"
         },
         {
-          "title": "Kazakhstan Ranks 48th in Global AI Readiness Index, Oxford Insights Reports",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNTnVlajJaaldaeTNjejk0eWhFZDdnSE9aNW1rS1lSS1c5U0d5OWlpa2RUeEtnbDVyaWJLOG82OEQwYmZrRmpMaUYyalh5OUJrTldRaXNOTGJNWHpqbmNNYVFFTU91WGUxMlVzNW4wVFBTdUZ2QzRueEVUbW9fTjJQZ09iYVRzcmFGMzBkTzVOVzJ0cy1DSzRBV3gxU2JDWHlOQUdGNnhnZXFjWjQ?oc=5",
-          "source": "The Astana Times",
+          "title": "MeitY draft rejects blanket AI regulation, prioritises innovation with safeguards",
+          "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNQVF3R214ZE9kMUVpajVaTUw0LXFzYUhfWGNDN1BJckV4eU56VFpFX1NlSnZROUlnQ2FTQWtWMzZjNDhuT29NT2wyTlhPZ0lpOWs0eVp1bVc1ZkI4SDloaTdKNWIyRzdhb01DTXZrRGVzbnh5Wnp6bzJiTEtacEltN2lKc0ppLUNXR2lTNWwweU44clpHNC1KVmN6OHlRdHduVEpvN1BoZ2hOUzJ1WXlNQ0dQWExHU1BXU2R5WUNfa1BULXhGVDI1bHZSSUptV2tQNEViNGlIbTh2RXgwVFZNX2FySk5BOG51SV95cGFpYmpLQdIB9wFBVV95cUxOZWM5bGtoNEJHOHlfM3NoeVdSMkQ5c25mdjFRM2N1bnMtR2pLdDg1bjNyWW53bmFjTS0xNDBuYmFDTXdlVXljSlRNd3dVaFlJdHVHbk1GTUs2U2Z0V1d4Sm5lejFjTWlTYnVZZVdRZFBYQmlLUkdtQW1ja2c4X2Vqb2ZiVnJhdHo4Um14eGozdmI3ZEVqS0xYdXF1Y29kdVByaDh0SW9raHJhN1QtX180WEdwbUVCVUtzQVJrS2pLeGZKSHNIOTZtcWZuSFYyUkxGR2FDSTE5N3ZzVFh1aklMTVR6eXF6VjlKTENQX0JuLWIxSnJTVEtN?oc=5",
+          "source": "Moneycontrol.com",
           "summary": "",
-          "published": "2026-12-23T12:56:56+00:00"
+          "published": "2026-12-24T15:02:02+00:00"
         },
         {
-          "title": "The push is on for AI regulations and oversight. Who will it protect and who will it benefit?",
-          "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQenZ3TmszOG80NTB5QnM5aloyN2s5WU81UUlma0JTQWpaYU91VUgxSlpfNENoVGZhUU5RWXpjRVhzRVpOeVFwYWRBRnFLM0ZwM01EN1JIWXZoX2FJNk9rZGlMWmhUTzNwc2QtcnF5SEVLQ3gwZHhDNGVXOUh2OWtWazZsV2x3cWNhRGV6a3lXckpYM05QRnREajZHb3lvdEhoWXNyMnRSRVZMWExpVU45M1l2aTZpNFQxZDc2bUtGckxENjluSjdnN0VhdUJ3bVIydGptb1R5eDRsVC1lWEtzdVVIZ0s1UDdQN1VkY2xJS2Q1Zw?oc=5",
-          "source": "NewsBreak: Local News & Alerts",
+          "title": "OpenAI CEO Urges US to Create Federal Agency to Regulate AI",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNSWhmeXhlQUo3TmJQQm5QbEZTZXhDM3c1Vm9ONEtSSGc1VUdjWGg0SlNYWlNSd1RvUnRhVWxYOS1nbXMtQlM0LWVxOElJRW9VcDNsazhGeXczRmVvdnFlNmtrQlRnaXZwSUFyeDVNTG5EX2J0RllvOTlPMGFHY2JHWndfV0NLT1BadUtaUWFZaDZFcGhBLVpOTkZfXzc2cXJwekxManRGa2Jfdw?oc=5",
+          "source": "Bitcoin News",
           "summary": "",
-          "published": "2026-12-23T12:01:03+00:00"
+          "published": "2026-12-24T15:00:24+00:00"
         },
         {
-          "title": "US: Emerging contest over AI regulation and oversight",
-          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1oNmo0T2Z5QmNPNThfcWMwdnVzUllJZUdNcGMtNC1hSmdjTmFEN3hMcnF6MG84YXNZbTZ1SmE1VWxtMkJaMTR2MlUtYlVCVS0taUM5YVNpQkZCaTRCTjhPMlgwelAzUzAxeGJfSW9kUzUyejBaTWlNMg?oc=5",
-          "source": "Digital Watch Observatory",
+          "title": "Should India’s AI Safety Institute Get Powers To Test AI Models Before Launch? Govt Seeks Views",
+          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQZnN1ckNIYVFjb3hjSXloeG5LRnZURE5YWlN2VjhTVHhmYy13aXQ3ME1mZ0RVNVJkUXFwQk9namtQNkZMQWpvME5xekxOVHJBT0VVTWV6ejlkLThxZHZMUXl2ckFfOXZTUzNHTGRNQnp4X3VEeFd3N2pVcjZ3NmNERW0zeXNUNjlQdVNLR3lSYlNxWVBjUE1vUjZuV3hLbUVreVpUakYtdFBaYkRYbnlLU1g4QzU1eFB2UzBfT191d18yekZaUUJ3dEE5cjNaWHhUQWZVdndfMnA?oc=5",
+          "source": "NDTV Profit",
           "summary": "",
-          "published": "2026-12-23T12:00:10+00:00"
+          "published": "2026-12-24T14:55:34+00:00"
         },
         {
-          "title": "Beshear calls for federal AI regulation, negotiations with China",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPQVY0dG1pdC0tVVFfb2U3UmpHUjNIVldSVW85WnlYaXhUbkVsR095WWd4YTBUendvU3JaR2xuc0FjYmFXa3JaQlJ3M0FNSDVZRXlTSU5Fczc3dlc2aVB1N1lFS3FSZ2dJdExPd2l4T0IyZ3UzbU9lYUxGcU9KQWk5T0tVM0JzSnlIMjl1X29mQnVGemt6OUFRTU1xVGduZ3ZDaWJoeg?oc=5",
-          "source": "WDRB",
+          "title": "AI Deciding Your Loan Or Job? India Wants Safeguards For 'Consequential' AI Decisions",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNZW5LcGFKZ29MbmxPdXFONFZPNllCN2J3dnNWbk1mR3BOcGFCS25NaWg4WWEtbDNRRy1ScHJmcVNXanVTbzNDcE5TY2dNaVRTTGxXQkozNXZaaFBDTlJ5bFFrb0lWRUNWRWw4U21XTDNGMWZsdV9iYXJ0SzlIZXY1VUo3MHFDRHo2SXZzYmRQQ3ZJVEh1VTNsb3pvMldJcDFKUzdCT3FBc1o1YlF3emZRQmt5cDVMRk9WSjY0YnpUc3hyX3Bacmp6Rg?oc=5",
+          "source": "NDTV Profit",
           "summary": "",
-          "published": "2026-12-23T11:59:47+00:00"
+          "published": "2026-12-24T14:53:19+00:00"
         },
         {
-          "title": "White House memo discourages burdensome AI rules but leaves the door open",
-          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1VNF9SMmYxdmthelVwaDc1NTBUbmQ4YzBBaGdLRHY3QWZIQkVqVVNiSTVDZWt4ZEJiQWlwMXJCQ2EwdWdkc0F2SXdpN2Jkd2xxR0lLVzdFbVRkTndiY21JTmxqM1hGNEdPR0hpNUc1VXpfampxLWM5NEZUYkY?oc=5",
-          "source": "Crypto Briefing",
+          "title": "How could US chip laws impact China and global trade?",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOUFg1NEI2LWhCMzE2bGlMSzJhWHdVQmpXa1VsWkxlSTFlc0NQdFdFUF8wT1lBbmhsWXRGakotNUNtaVBWWklpb1ZUTUhvMTloY2NrWWpORUd4emNuMlBNZXZUWmJFWnY5YTRHVklIZzJEejVmXzEzRHJmazAtNTVaMkE4d2REZlZBVVZ6U3pRbFhyT2xabmhaYlRR?oc=5",
+          "source": "Citizen Digital",
           "summary": "",
-          "published": "2026-12-23T11:51:29+00:00"
+          "published": "2026-12-24T14:41:00+00:00"
         },
         {
-          "title": "‘Huge Mistake’: Sen. Elissa Slotkim Slams Trump for Missing AI Regulation Opportunity at G20",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQRGRtcW5IZE5zWXZyc25INFJiTDBZdVloSEt0eUpCdG02THBnQnJfamN2UTVOYnlFdkRITjlFbGk3a1pzTExOT1B5XzhDM19aLVh4X0prY1hOUDExU05iVmlRcWZjbkhnMGJlVXVxb2gtd1NxaUk1YmprOFI1R3NmTzlSMmtmZFFVSzhzSFNPMEtkNGlVUklUenVCOGVrSnI2cVF5NGx3?oc=5",
-          "source": "Benzinga",
+          "title": "Keep the garage open: Why we should regulate AI like roads",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB1dW9TbEczRzkwbUxteDF1LXNvVHlVa2tvSkNxRFB0UVRmZVNWcXpsc25yMG44ZS0zYkZrUjZMdVQ1alN0Vlo1N09oQk9DQm5sdkQ4encwYjRPX2lSMW5WbVZ3VnQ3dnNXRHhPekhpcDE1b1ZJT1NTMg?oc=5",
+          "source": "Substack",
           "summary": "",
-          "published": "2026-12-23T11:13:49+00:00"
+          "published": "2026-12-24T14:38:33+00:00"
         },
         {
-          "title": "Fears of out-of-control AI mount as lawmakers head home for holidays without acting",
-          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQc1cySUtjTlRpTjhRSS1KVUhyNkhqbDZFem8wa2pVc1ptNUN6WlZjT0VXSzdBZ1k5bTl6YWVrV3dHbzdqeDFXdldLYXhjSWpBVDF1U3B1ZlNqalFvVGZCOVlDc3BMLXNDOUUwM0oyQnhfUHJ0SmlxOTlMRUFXYXRzQXZ2UkNpdFA4Z0VfdjNzcFN4d0tOcW5QTWxLbGRwZ2RGd2IxemxiZ3ppc1h1T3ZIYjMtMS1qcHZMM2k4RA?oc=5",
-          "source": "Los Angeles Times",
+          "title": "Altman says AI 'models now smarter than people in important ways,' calls for regulation",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQQkJqLXZKWFRwQlU3M1htNUM3US1Uc3BLRExVb1Z3aWwtSFJDMnNsY1Y1dlNGT3A5UkE1d2hBUTRZTHJEQjNJVmVmdWJISVF3LWxPLS1Wall1NTJGa0w2WUhHQU5NbThkeWUwdUhRZGI4Y1VFV2xIRVFYalpMNXNzeHo1d295QQ?oc=5",
+          "source": "Mashable",
           "summary": "",
-          "published": "2026-12-23T11:00:00+00:00"
+          "published": "2026-12-24T14:27:27+00:00"
         },
         {
-          "title": "When AI acts: How the EU is approaching the regulation of agentic AI",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQOWduY0NqUlNRcWJUUjBHaVZKdmJ4d2ZCTl9QOVUtNURtdW55eE9uM2RYdms2enJyajMwTG4waGdzMWs4eTd3QnBTcy1pQmJuWWlfLUZBS0xZVUtVZnZSWElrVXhsaVlJaXRwaHFEQm9qVTZLUGJYTURjby0tQVo3d2RCa0ZlSmQ1cGFsaVQwYm9LeE4tQmo2TDhvTTF4eFZCdU50TzlyQ3UyZDg?oc=5",
-          "source": "Browne Jacobson",
+          "title": "A liberal coalition pledges to make 2028 candidates commit to AI regulation",
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPdzhpcDNPdHVGWTV6bzdNcWpDbkF6a3BUS0xVLXJSUGd4ZXkzalkyYWxqUk91Y0c5Z25sZWFXVlBFd1ptS2w1QjVfbS0yWlh3Z3ZWbWc2RjlpVDVaS29uQVl2eXJ5NUp4UkZoVkliWW5xMlB5ZnZ0YUI3ZXM4REc1bFRVTmppNDdYb2lRWFlTX2owS3hyRG5pVE5QMGtxbldZd3d6RmM1aC1LWV9CbHZxcjdydDUxNFRIdjlRUGtVZzNZTW01MFBWSmRWM2JLTnJoUXNJcERB?oc=5",
+          "source": "The Detroit News",
           "summary": "",
-          "published": "2026-12-23T10:31:36+00:00"
+          "published": "2026-12-24T14:17:00+00:00"
         },
         {
-          "title": "Microsoft, OpenAI, other tech giants push for new AI regulations in US",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTmhxZkZDZzNUVlpjX2M1UUZPdXlGVmlibWZSUXg0OGZ6eUN5SkQ2VVNhMllWd1JjbGUzaTdGSHc2d0VET2VuTkt4TkV5TE10R2FFd3lRdjVSbTh3Z29aa1o0alZDcHVfUU5fdUR2Z2trMURVZTlBWnRhSWdTd3lHWUtHeENTRkJYQXBSYWtfZ2tTT25DSGQ5TmlETkR2Q2dLcXRBZmdBcTJnWlNWNEE?oc=5",
-          "source": "IDNFinancials",
+          "title": "AI regulation risks favoring frontier labs over open models: Dragonfly's Rob Hadick",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPcEliOFYtVHVsVnZZY094S0drVVA5czJYUGdTUFNVR3JWNnhaeWFQWmNwdTJZbHcwU1Q4T0paU0dtcy1mOWVZMmdQaUNQbUdsV0wtS0RzSWRIQTlCdHFjRm1jdl9RMFBhMmdvWHJ2N2ZIOE8yRFhPTERUQ21NWEhyQl85aUY2REdDQnlocnlFemthNVNCSFpJOG9mQWdnaGc3NG1Oc3ZTREZhQ2RRTm1YQ1g4ZFN0RHVuMTVCNnJ3azlnQQ?oc=5",
+          "source": "CNBC",
           "summary": "",
-          "published": "2026-12-23T09:20:00+00:00"
+          "published": "2026-12-24T14:09:30+00:00"
         },
         {
-          "title": "Cross-Sector Group Tackles AI Medtech’s Terminology Gap Ahead Of ISO Standard",
-          "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOZE1NSm9CQ3YxdE5NLU8tUGktMmdaUWxVRDRDRGp0STF4WXJPSUFlYkktYmc2YUU4RjdjV2FCRVdpUHZSOTc3Q0E4S2JBUHd1aERfOUotUGVKTkJyUHNCQmdXNDBkTnFEUFNuanhId21jYU10NzJwWlhreE5zN1hDcUtUcXUzdE0tYkVyNkhTdy1lbGRlZzNfMGhZbGhralAyVExRTE9WaUh5WWFmbWxnV0tMMklSbnYzS2NpNDJhLU1raXhiZTR2Mk1ZTXhZR2xQVXphZFhWWHliUUxtTUhiZG5kQUNIeXpveDlkeE9HTVZ3NUludXBqQk1RMWRYdjMtLThtWA?oc=5",
-          "source": "Medtech Insight",
+          "title": "Sam Altman Proposes U.S. Federal Agency to Regulate Frontier AI",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPQTA2VkVGU3dmWWN6LWo1cUlXZDBsS2VEd3BLVm9mblZfTDE1WGEyVHpRd3Z5MlNvUVFhUHBPUVRMOW9mSHB5LWlEcllfWTl5ZGdvVDduazh0RGRKUlVpNzdaa2stbURxaHRUX3dHRk5CdU9hLWJhNXdZUVBzVzhiMVNNZnBzNEtWMUpLWVZnVDJ2N3QtUkIxZDFrcHhmc250WVI0S0pFQ0dZQ01IV0Z1Z0xickZWY1hNd3NpTm1Jb2VEdw?oc=5",
+          "source": "ClashReport",
           "summary": "",
-          "published": "2026-12-23T09:12:08+00:00"
+          "published": "2026-12-24T13:47:00+00:00"
         },
         {
-          "title": "Washington's plan for policing AI: the laws it already has",
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9QMVNyYUp0TVlmQ3hQSVVOVlNRYmdWLXBsMi16WkZya20ya2pCTlFla1lqVXo4N2Q4MTN5ZEFJMnZvNFlIS243Y1g1ZGhBNnBIUWxmYi1WcTRMMDZ2YjlwOUt3aktxWHdFakJBSUk5RUxLWUx6TGI3VERIZDlEakk?oc=5",
-          "source": "PPC Land",
+          "title": "No AI Law Yet, But Rules For AI Agents On Cards: 7 Key Ideas In MeitY's Consultation Paper",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQT3BCaW5mak5XZFN5WVpDWnByTFhJdVF0N2VuRG1kZ3VIZzJWQlBYOUlacHdPV1pQcHRoaVloODBWaFRteTRkMk5vYzdpdzF5WHBNOWRWLUF4X1paWHNZSm4wYWxDS3NyT3ZKLUtsc2QwMktkTTJsMndGVjJ2MjFNLXA2bEMxSHVMdVR6TXZWMmlveDY2ZTlYMXNMN2dqTFNpN04zZFVPNmlvWjAxUHNWRlA1S0g0dkNJMldJcVJGZnFWZw?oc=5",
+          "source": "NDTV Profit",
           "summary": "",
-          "published": "2026-12-23T08:41:38+00:00"
+          "published": "2026-12-24T13:43:20+00:00"
         },
         {
-          "title": "Philips At RSNA On How The AI Conversation Is Evolving For Providers",
-          "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxONGJZejVtbkFhQXAxTmhVYjVnZk03cXFBWnAteG44UzJoT29wWXNnZTQ4U25NdzVmUmUtNDNwS0VOYjRPNTdxUEZTQXoyZ1RNY3NSZy00NmxXWkxSMWhJaDg4N2N2U0kwUEI5d2YzN2EydlB0dW14dUFxUU5DSmotaVE5VUpJSjgyMjV5VTNielM5cUNNUWFabnFTcm83R1MyRWJOMkw0ZkpEUmV1eFR4OUJTcG5sWmt4SXk3bmY0OFhTVGxROF9rUXFmT0hqVDl0a1dFRUZqZDRoY1phVWFPVE9yYVoweWtGcTE4OHpXUTJwODJqUm5Md0ZVYw?oc=5",
-          "source": "Medtech Insight",
+          "title": "2027 predictions: The year life sciences turns AI into an operating model",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPMmMyLVI0RHAzSUsxMFAzUWdDaXo1ajR2VktGbndMWEJNZU5veHQ5YU9uaDZPZFpoME1JN1VrVEFXSDFwS01iOHJYc3BQRGU3dnV6YnltTkF0TW1iSVVibmowZFJucHVHR2VhM0RZZGFjT0h6bHBkNFoxbS02YmtpMmZtWGh4c2lZblZmSkxCTE1nVy1tdHdVOTdRakxhM0xqckE?oc=5",
+          "source": "PharmaLive",
           "summary": "",
-          "published": "2026-12-23T08:14:28+00:00"
+          "published": "2026-12-24T13:28:27+00:00"
         },
         {
-          "title": "The AI winter is already here",
-          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPcHlzdTFDUzEtNzY1bnJWSnNiaVlZcUVRZkFzWWpCVzdERURnQTdsdXRmSlZ0eFpCOGRsaDhzQnJWZlFETXQ5N1FTTTRmdGllaVUweGR0cFRBMnJEWVhoaEFzcnFybW5BNXhSVDNCMlNjeUozdkZGdEhrRktONmZyb9IBhgFBVV95cUxNRDQzNzZyRk5RUkJtWTNCTG1qdFpVdlJsMVhMRFdyd2RSeUJZOUlFelRYTklKZzNVdU9ZUEh0RXhDVDRvbXBsVUhwek5jWHNqSkxZX3FHYlRtcmtBSkpwMUVGTHVuZXg0OXFaRHh0QU56MEF3NFMtclZsbDRQcHdRWVM0bkdYQQ?oc=5",
-          "source": "The Korea Times",
+          "title": "AI is getting smarter than people, Sam Altman warns — as he pitches new federal guardrails",
+          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNa3VUeGFHVE5FVG9HVUlYTkVoMjQydlctUG9VcVltQnFvZUpOQ2R5NlYxM3dQQUdMYlZyc1pUN096bi0zZG9uT1lqSzd4VmQ3MTdxSzdFSHMwRXJ1MkNtUnp5TmhIbTRXcEZuVFZLZ1VEeVdEb29QUjk4NjRESTdfN0tjcGJqamxmSFdfMjJfa3pyazJxbWQycHZKdW9NcEdtX1lrdk5WWVN0QmpHc2Zrb2k5V0pnbUJnNy1XdUdvM2xSajVZMHQzWXVR?oc=5",
+          "source": "MarketWatch",
           "summary": "",
-          "published": "2026-12-23T05:50:02+00:00"
+          "published": "2026-12-24T13:05:00+00:00"
         },
         {
-          "title": "AI driverless semi trucks in New Mexico could soon be regulated with new legislation",
-          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOY2kzdlZ6Q0J2bnMtQkw1VXctTjJQRnY1OHpxczBGWmZKenpfYW1pU0pLcjlRR1VPUXRxajJTUS12amJUWlVDUGtUaWk2cGJaSEtZREJ3WlJkQ1FSS25HSHZ6Vjk1MThBSzY3QXplWEtKYWJJMlhFSVhUOFBMdzNpMzFJMzZCNFdqR29jYWM5NHpxZlpZSzR1aGVUQjZNbTV2c0tZdWJQSWhXekFTRWU3VVNva0p0THVNOXFTMWNoMmkwWUl1dkhhT3NHMNIB0AFBVV95cUxNS01vUXh5c1J6UVV2WHBzYTZIcEVDQTBTc0lVa1lnaFVrNGxJQnhObWl5cDMwWDNsT3RVSEFVUHpqSGhRcDVsSU9nVEc4Sk1aRkpJWTRybkFJYldFenFXNUo5Vy1WaHM2ZmxfRXRlREFuTmVDd1NPMzhUWUF2d3g4UHpoM1dFSXBra0Y5WW41djRERHY1eEowcXJCWnNiZ3dQYTBfdWx4dVc3Qmp6ZXV5VFltdEZnTmdXclRwX1hmdXU3U2g2eVdHbVptUFpYNjE5?oc=5",
-          "source": "KRQE",
+          "title": "Watch Brian Brenberg calls Sam Altman's AI regulation proposal a 'power grab' - Big Money in the Morning",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOelVyTTFUMFE4UUxvbVhFazJ1NHhIZFRhWFBJbkZEaVh5Z2l2cmw5dmRzRU5rNHFZRVJIcy1Va1kwc2NOZ1ZnUlE0WHdLMnR3ZGZka0xTaWZiSnpnb0pUYm52N2lKM2VmUU5ZVFBXTHFSMkRTdE5NQlVMUWZUOEYwQnFCcUdSZHNvaXB1TF9JekluVU42V0VKYWFGV1k0cVAxZ2N5RU9kVkpwZUJJV0hvS0NMcXBTTHlCbmE2N3JB?oc=5",
+          "source": "FOX One",
           "summary": "",
-          "published": "2026-12-23T05:23:18+00:00"
+          "published": "2026-12-24T12:05:05+00:00"
         },
         {
-          "title": "'Unduly Burdensome Regulation': White House Orders Agencies to Police AI Using Existing Laws as Microsoft, OpenAI, Anthropic Seek Tougher Rules",
-          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNUWktb2FEMkliWTlxUWJ6cmtzM2lldHJaMHpQamxwanBmRF9kemFpa3NMNlp4ZWxHdWJVT21QZ1ZET2R6RFFJcmxzNFF6SVc0bzlzaXNsMXV2XzMwMlB2aTc2VGMxWjRWNW0taWdLZnk5SlU5cXU1a0RIdnVzVTZlZkFqcndtMHNFbXZ1dg?oc=5",
+          "title": "Open AI boss Altman asks Washington for a regulator - Europe already has one",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE4yaGtmOWlVelllblM5ZmxZZGlHWlhIZGVVUmMwaHZjUmJkSVFfUUdJOXlKZVF6WXRDY0RQdno3ZGdoRHpFUDRmQ1dPdElIX0NfdEJnMENHTFQ5Ul85ZjBkLTNCZFp6UTJQeS1XcGZRWS1GU0lrUmVN?oc=5",
           "source": "AOL.com",
           "summary": "",
-          "published": "2026-12-23T05:10:00+00:00"
+          "published": "2026-12-24T11:56:00+00:00"
         },
         {
-          "title": "Commerce Stalled Summer 2025 List of 20-30 Firms, WSJ Says",
-          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOOWdhdEJhT1lhdjA0WWQ4c0VRdkZqLTJLT3hHVFRNa292Z1ZJc0xLZVROOUpkTDRnUDdaLWFYdTdHT3VaZUs2eVRzRnk1clBKN25SNXlhclduNERpNlRNdkxQSGRWTlE5SS15ZFhaZTNITVd5bFh6allRMWRLZ3JyNEt2OHUwZW0yaGdjTw?oc=5",
-          "source": "AI Weekly",
+          "title": "Opinion: How to regulate AI? Climate litigation provides a valuable lesson",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQbWc1YnBlY3U2MUg0NTJoT0FtOWdXdm9MQ002TjhNWGdFaDNMc0s2UUxWNGFIOFNPTWE2SHl4ck1rUnBqWjRCQUswMnRzX2dNWWNzZkp3U1pOV3pESW1IeXRweFhDT0QwWHFyekl5OVNRTUxrSTNVVThSUTBpMkRsTm1sVkd5cmJjaV9KWFhTOUp1ZzA5dzZON3hTX0JNTXdrLXE0aTR1QXNaaWRLOHh0cGNpbDhkak1NOXFpUUFzUnZJWEE?oc=5",
+          "source": "The Globe and Mail",
           "summary": "",
-          "published": "2026-12-23T05:00:16+00:00"
+          "published": "2026-12-24T11:00:00+00:00"
         },
         {
-          "title": "Science on trial: the biotech revolution as a blueprint for AI regulation",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPaG1Va3QyVmw2dDEtS2VUTDJpZlRjMUhkLXZLRFk3d2JQUVYwYzdzajd6OVVZZllTTHlFSHJZTUQwYkJpbUtPN1l3N0FucEFNN0ZaNGhaOW51T3d5WWZDS3MzSjBWdmFQTHd5a3RhNjhvTE9ZMERhTTkxUU94N3kxZno5cV9OQVVFVGhqWk9uZHRmY1JaMG9jbGlObUthTDFn?oc=5",
-          "source": "American Council on Science and Health",
+          "title": "IT Law 2027: These Deadlines Are Coming for Companies",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOdGkzMkFERDMzd3RrWUJaSFIzUHQ4YWtXaTRXSWZwRFJVczFkVFB6N0VWR0NMbmdTRnJ0TURpUHdLWUc4MnhHQ09yR0FxNzg2T1BMNEQ5Ml9mWTFka1RDWHVEU1UyaUFZSGhGRmV1Um1jekdXVmRaeUxZeDE0OXc4d01uQWJFWDl5Mmd1VUhIaw?oc=5",
+          "source": "Basic Tutorials",
           "summary": "",
-          "published": "2026-12-23T05:00:00+00:00"
+          "published": "2026-12-24T10:46:54+00:00"
         },
         {
-          "title": "Lisa Lanham on the Outlook for State AI Laws in 2027",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQYnZoVE1wT3hmTl9FUE5qYUpSc3pQQm9wNHNpZjdqekZXdGc2NmdpWUg5RGJlZ1lsUzZZdjNZMDJ3WWJWaUV6T0ROYVdhU3g0c05id2s3RDB2cTZEWWRxYUxwblNyaDluQ040OFVZTUZkVEprTEl2NUppZEZMWXRrNUZLRGNRQnpFS0dmZWRObHBveDVwWGNSc241bw?oc=5",
-          "source": "Orrick",
+          "title": "“AI Models are now smarter than people”: Sam Altman calls for a federal agency to regulate superintelligence, proposes limits on AI as Trump White House remains reluctant",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQekp1Z0FmdWhYT3BnclhYOXlVSUJfa1hzY2xxVmx3bHNBRmFkNFBzV2dEMlV3aWhTMXo0MVowdTdVTklRaVVQMVE4bWF3NlE2OU04dklHLXV6Y3J6dzVuMVFWUnJiWnBxdHV1aGU1QW1mNTVWU25pQVAyNXNwMFVBRmJ6WlBGZEVSLWtSdUdR0gGbAUFVX3lxTE9KbHlaV1Z0Vkx0OTJXR0duTUEtdmNEVGwzYVJNeWdlNU1Xd3RYWHdCeFFMVjQ1MEwwV3Q0QnlKMHdsNjhwYXZjbU1YVjc3aXFodGRteFhUTTJMQmd2cm5qZ1BjOHdRa09XZGYtZFdKaXk1X095TU5Db3duNVZqQjhJNnNPXzZRSWg1NGw3MksxWWxVVTlSZWlMUl9r?oc=5",
+          "source": "NewsGram",
           "summary": "",
-          "published": "2026-12-23T04:30:05+00:00"
+          "published": "2026-12-24T10:30:06+00:00"
         },
         {
-          "title": "‘Can’t Fool Us Twice’: Anthony Pompliano Warns AI Industry Is Repeating Crypto’s ‘Regulatory Capture’ Playbook",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTUt4X01SUlc4VDJHa3BDLTREY0VNNnYxdnpra2VTNGFTa3BsSUhtRGQwVGV2S1BSNlJpMXRvN1FFSms1clk0S2RwR0xGbklBYzVwQVNuYWJVejNqWkNCaWdack8wbFBWYUduVk04SGhmUDRqRE1GSllIQ1Q5X2Z4MTZxMWtuX0JIdUxmS29mek0?oc=5",
-          "source": "Yahoo Finance",
+          "title": "\"Stop standing in the way of guardrails\": Harry Sisson takes aim at Trump and MAGA over AI regulation after Sam Altman's warning",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQdmdPb3RTVkNYSF8zUnVLVm9YaXRBdDlLVUZCb0FSNWdhVlp3THFLYk5tMVdLU3JvcXJXMm5mVGVMRUdCNzdVUWg1Wlk4MXVVRDhfNzU0MmZ1X0hoM0ZpN2Jla3RVVm01MnZJWUFTLXdfVjlJd2Y2dWZyQXRDd05saWtLS0s?oc=5",
+          "source": "AOL.com",
           "summary": "",
-          "published": "2026-12-23T04:30:00+00:00"
+          "published": "2026-12-24T10:26:32+00:00"
+        },
+        {
+          "title": "No New AI Law Soon, But Deepfakes Aren’t Unregulated: What The Govt Told Lok Sabha",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxONVZsdVBpbUxwZUxjZDdNcDdoVFRORTMtbWY5Q05kNnBXMm9lVTBGZG5NVkFwLTNDZXB5MS04WjZwMGlWb2lwT29QQXJJX0l0VVkwb3EtU0wtS0g3THZEU2F4NzBwUDRSZHRrR2k5RnM5dzg5ODVXV2VkdXBBdnQ2aEQtMml2XzFDMnhUbGdDb21PR3lYMWNsd1pMS19NQmRacW85bm5PMmRGRlZxNEZncG93VThDMEstRUdsN1A4dGtPbEXSAcsBQVVfeXFMUERoYTJuN2R1ZHhDMlRlV0d3QkFaV1RBN2QtUmZ0UUh0VEk1alRyWWU3RExoWkFTemFDd0J1X29GT29YNVNvOWRTRHIzZks2ekNmRjBYcFpsX1RhTFBoMlp3dE43VEVfM0xZRzNISDFLbTA1Uk44ei1KTDRMVTdJaDYyTUtoVjRxMllpN3J1NFNacGVuM0VXc2FxeVg5ZEZoUEVIVE9zOXNtY2FMZ3VVYzJTUkpiV2tTdGFGLTlUVHdnQ0duN0RVdHhVYU0?oc=5",
+          "source": "NDTV Profit",
+          "summary": "",
+          "published": "2026-12-24T10:02:59+00:00"
+        },
+        {
+          "title": "Time to regulate most advanced AI systems at government level: OpenAI CEO",
+          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPU19fT2tCRzJ6dGV2WklnYkpQQlZlaVlmbEVUYzhuYkdpOUF6MnVYUUM5VlZyM0xxaG9La3J6bl9RRU5ldk1nU0tYYlBtOTJFUDM4LVRNazVOdlpWM2x1ZVJpa0hjQmNSNXhJRHNmNnQ3S0NyOUMtY1gwMzZkRmtra3RLdF81RDV0dXUzQWlPZENRXzVuR0gyMm8wU191enFTUE05SzYwVUFxMkNrTElpcDZ1UU1nVEZFOU1XdEhCYWRGNlR0TEsxRjEwbnJrRXA0eC1V0gHYAUFVX3lxTFBkLUU2a2dpVmJtT0hLSlNiQVlYd1drZWZQNGZoOEhreTVMWEhQZ3JJNzhtRnVKNHZ2NVJvaTZVTlNGbGlWeUdtZ0szWWFBQ3F0cGNMN3FQUVZuVnlESHVVcVZjYVJLYUNNWFdSTjUzYVgzZXo4ZlNlWFNxTF8zel9wc2tOaGRIUGpPLTRhdy1sXzdjWm9WaW9KR003TkF1eGJ3bFVacGpka1Y0WktnNThrQUkyRkQxSTAzRFhkdXduVFllMm1UOEZrQVprR0FITzhJSk9IYnVNSA?oc=5",
+          "source": "cfo.economictimes.indiatimes.com",
+          "summary": "",
+          "published": "2026-12-24T10:02:12+00:00"
+        },
+        {
+          "title": "The Catholic Church is moving on AI regulation. So are its top universities and hospitals.",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNbk5qMGo3aTFSY2NscTFKS3NtVEROWWlsWTZYdFNuTlZsSTJsLXBlR3FTZ0JRaDBnRmczVjVXblloSmNOOGZpaGlBQmV6NldLc2laM1lOM2FUZmp5N2pSYWtYSHowT2ZPaFpPNm5zTDYtd2FjZ1B1UGFhenBIeUxmZWtSRnB2M1lOQWVzRDRkaE4?oc=5",
+          "source": "Politico",
+          "summary": "",
+          "published": "2026-12-24T10:00:00+00:00"
+        },
+        {
+          "title": "Sam Altman wants to regulate AI. But he also wants to write the rules",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9BVHdrX0N2eWNrdXJCem1JMTJzN1ZBLUdNY3lqREhLdV9jaUQ2NlhoT3VOMkhRSEY0MTRGQVhWRHVseHlSX1VwODRBY0duSDNGM2l5VDlTbm8xcFJnd1g4QzBLMTdhRU5vdVE?oc=5",
+          "source": "CTech",
+          "summary": "",
+          "published": "2026-12-24T09:55:00+00:00"
+        },
+        {
+          "title": "“This is a critical moment”. Altman called on the US government to create an agency to limit AI",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5hMlVfYUFCNFhkTnBPbVZJMndIYl9EZkFyZlozYWtNd2VDSGxpYmFWWkRCSHhtTmlrcmVsM094Yk9zYWpQRjhTb2hNOXhzc3E5enFlN3VNS3I1WmFqWE44cy1XWDE?oc=5",
+          "source": "Dev.ua",
+          "summary": "",
+          "published": "2026-12-24T09:39:00+00:00"
+        },
+        {
+          "title": "Sam Altman calls for new US federal agency to oversee AI safety",
+          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNRkhSTVZiejc3eERfZ2hXN29NNkliRnJ4cmNNdUp1NTFKMnNUaE1RVEpZMzZWWWd1Y21ncmNLS0hGeW1OX3Y4ZnpJNWlXa1dSV2xWTlhUNjlnREhFbk9vMDVDbF9lT2JRMzQtbTIwQzNlNzY1ZWRjSXUyaTRGUXVKN0RKZmNTbXBJVWJsYm16cmFfMDlfVURKLWVleGkwZ1V3RlJFQzJlUEQzSnBlZXFXWS1VUW5JZkVhLVA4emdVVTBFSkpleU5RZXNUcW0ySmpGNmJF0gHYAUFVX3lxTFBPUVRZeTkzUDctWGplX2JvZkxLSm5EYktKZW02a3lTVlVZS2Npc1h6elpMUWszYy1yUFN3TnkwX05mMEpHU3A4NUlvYXM1Y3NGWm5xWFZWREFCczFpUDdONmhGYTFyT3dhMjh1b3ZYUVpVSDMybWpEZVpZdEY5amd3R0hZeTNkWm5tbnAtM3MzM3FBazZDbmVwOHd6OVR5bm9CdnZBTnpxV05wVERkZWc5YnVPMkZYQXdzWER0YVVzOGxjNXhOcXJkM1pkRUVmTzN1S082RXVKZw?oc=5",
+          "source": "ET Enterprise AI",
+          "summary": "",
+          "published": "2026-12-24T09:17:08+00:00"
+        },
+        {
+          "title": "Altman unveils plan for US federal agency to cap the most advanced AI",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNS1IyZHR1VGdRcGpjcDFWdXliTDRXMlZJSWlNNzJrQlVacjJmM20wOGRMb2RabkNlRVlXdDhlRmhCWWtBM0RYODVhMlZidlhIUWhvWlUzb21wTkxyMjJBR0ZFdjhDX0xMSkljSU5yRllhcnNkR1ptd01jTFVkVDZxa3JmTWxkblU0b0Z5NFd0MDY1ZW5rZ1Bv?oc=5",
+          "source": "Pasquale Pillitteri",
+          "summary": "",
+          "published": "2026-12-24T08:18:09+00:00"
         }
       ]
     }
